@@ -7,6 +7,7 @@ import ArticleBody from '@/components/ArticleBody';
 import Breadcrumb from '@/components/Breadcrumb';
 import { getPublishedArticle, getPublishedArticles } from '@/lib/articles';
 import { SITE_URL } from '@/lib/site';
+import { authorRole } from '@/data/authors';
 
 // Artikel terjadwal muncul tanpa deploy ulang (lihat lib/articles.ts)
 export const revalidate = 3600;
@@ -67,10 +68,14 @@ export default async function ArtikelDetail({ params }: PageProps) {
     "@type": "Article",
     "headline": article.title,
     "image": `${SITE_URL}${article.image}`,
-    "author": {
-      "@type": "Person",
-      "name": article.author
-    },
+    "author": authorRole(article.author)
+      ? {
+          "@type": "Person",
+          "name": article.author,
+          "jobTitle": authorRole(article.author),
+          "worksFor": { "@type": "EducationalOrganization", "name": "Pesantren Tadabbur Al-Qur'an Amsa001", "url": SITE_URL }
+        }
+      : { "@type": "Organization", "name": article.author },
     "publisher": {
       "@type": "Organization",
       "name": "PTQ Amsa001",

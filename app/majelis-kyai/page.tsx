@@ -4,6 +4,7 @@ import Footer from '@/components/Footer';
 import BackToTop from '@/components/BackToTop';
 import type { Metadata } from 'next';
 import Breadcrumb from '@/components/Breadcrumb';
+import HeaderDecor from '@/components/HeaderDecor';
 
 export const metadata: Metadata = {
   title: "Majelis Kyai | PTQ Amsa001",
@@ -18,8 +19,9 @@ export default function MajelisKyai() {
       <BackToTop />
       
       {/* Hero Section */}
-      <section className="pt-24 pb-16 bg-gradient-to-br from-blue-800 to-blue-900">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="relative overflow-hidden pt-24 pb-16 bg-gradient-to-br from-blue-800 to-blue-900">
+        <HeaderDecor />
+        <div className="parallax-isi relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <Breadcrumb items={[{ name: 'Majelis Kyai', path: '/majelis-kyai' }]} />
           <h1 className="text-4xl md:text-5xl font-bold text-white text-center mb-6">
             Majelis Kyai
@@ -72,14 +74,14 @@ export default function MajelisKyai() {
                   <div className="relative w-32 h-32 rounded-full mx-auto mb-6 overflow-hidden border-4 border-blue-600 shadow-lg">
                     <Image 
                       src="/kyai/kyai-zubaidi.jpg" 
-                      alt="Kyai Drs. Zubaidi, MM."
+                      alt="KH. Drs. Zubaidi, MM."
                       fill
                       className="object-cover scale-125"
                       sizes="128px"
                     />
                   </div>
                   <h3 className="text-xl md:text-2xl font-bold text-blue-900 mb-2">
-                    Kyai Drs. Zubaidi, MM.
+                    KH. Drs. Zubaidi, MM.
                   </h3>
                   <div className="inline-block bg-yellow-400 text-blue-900 px-4 py-2 rounded-full text-sm font-semibold mb-4">
                     Kepala Sekolah

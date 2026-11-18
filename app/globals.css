@@ -110,3 +110,114 @@
 .prose a:hover {
   border-bottom-color: #2563eb;
 }
+
+/* ===== Animasi (semua mati bila pengunjung memilih "kurangi animasi") ===== */
+
+/* Muncul dari bawah saat terlihat: components/Reveal.tsx.
+   Hanya disembunyikan bila JavaScript aktif, jadi isi tidak pernah hilang. */
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  [data-reveal] {
+    transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+
+  [data-reveal]:not([data-shown]) {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+
+  [data-float][data-shown] {
+    animation: melayang 5s ease-in-out 0.9s infinite;
+  }
+}
+
+/* Muncul dari bawah sekali saat halaman dibuka, untuk elemen yang langsung
+   terlihat (banner PSB di /pendaftaran-santri-baru). Murni CSS, tidak menunggu
+   JavaScript, jadi tampilan utama di mata Google hanya tertunda sesaat. */
+@media (prefers-reduced-motion: no-preference) {
+  .muncul-naik {
+    animation: muncul-naik 0.8s ease-out both;
+  }
+}
+
+@keyframes muncul-naik {
+  from { opacity: 0; transform: translateY(28px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes melayang {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* Parallax header: dikerjakan browser sendiri saat menggulir, tanpa JavaScript.
+   Browser yang belum mendukung cukup menampilkan header diam. */
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .parallax-bg {
+      animation: parallax-latar linear both;
+      animation-timeline: scroll(root);
+      animation-range: 0 100vh;
+    }
+
+    .parallax-isi {
+      animation: parallax-isi linear both;
+      animation-timeline: scroll(root);
+      animation-range: 0 70vh;
+    }
+  }
+}
+
+@keyframes parallax-latar {
+  to { transform: translateY(35%); }
+}
+
+@keyframes parallax-isi {
+  to { transform: translateY(70px); opacity: 0.4; }
+}
+
+/* Layar tunggu (components/PemuatHalaman.tsx): muncul setelah jeda singkat supaya tidak
+   berkedip bila halaman cepat siap */
+.pemuat {
+  animation: muncul 0.3s ease-out 0.3s both;
+}
+
+.pemuat-cincin {
+  animation: putar 1.4s linear infinite;
+}
+
+.pemuat-cincin-dalam {
+  animation: putar 2.2s linear infinite reverse;
+}
+
+.pemuat-logo {
+  animation: denyut 2s ease-in-out infinite;
+}
+
+/* Pindah halaman: halaman baru memudar masuk (app/template.tsx) */
+.halaman-masuk {
+  animation: muncul 0.45s ease-out both;
+}
+
+@keyframes putar {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes denyut {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.75; transform: scale(0.94); }
+}
+
+@keyframes muncul {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pemuat-cincin,
+  .pemuat-cincin-dalam,
+  .pemuat-logo,
+  .halaman-masuk {
+    animation: none;
+  }
+}

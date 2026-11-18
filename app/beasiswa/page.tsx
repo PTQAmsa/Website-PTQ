@@ -4,6 +4,7 @@ import BackToTop from '@/components/BackToTop';
 import { URL_FORMULIR_PENDAFTARAN } from '@/lib/config/psb';
 import type { Metadata } from 'next';
 import Breadcrumb from '@/components/Breadcrumb';
+import HeaderDecor from '@/components/HeaderDecor';
 
 export const metadata: Metadata = {
   title: "Beasiswa Yatim & Dhuafa | PTQ Amsa001",
@@ -18,8 +19,9 @@ export default function Beasiswa() {
       <BackToTop />
       
       {/* Hero Section */}
-      <section className="pt-24 pb-16 bg-gradient-to-br from-blue-800 to-blue-900">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="relative overflow-hidden pt-24 pb-16 bg-gradient-to-br from-blue-800 to-blue-900">
+        <HeaderDecor />
+        <div className="parallax-isi relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <Breadcrumb items={[{ name: 'Beasiswa', path: '/beasiswa' }]} />
           <h1 className="text-4xl md:text-5xl font-bold text-white text-center mb-6">
             Program Beasiswa

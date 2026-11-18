@@ -1,5 +1,6 @@
 import type { Article } from '@/data/articles';
 import { formatArticleDate } from '@/lib/articles';
+import { authorRole } from '@/data/authors';
 
 /**
  * Isi artikel (kategori, tanggal, judul, gambar, konten, tag).
@@ -10,7 +11,7 @@ export default function ArticleBody({ article }: { article: Article }) {
   return (
     <>
       {/* Category & Date */}
-      <div className="flex items-center gap-4 mb-6">
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-2 mb-6">
         <span className="bg-yellow-400 text-blue-900 px-4 py-1 rounded-full text-sm font-bold">
           {article.category}
         </span>
@@ -18,7 +19,10 @@ export default function ArticleBody({ article }: { article: Article }) {
           {formatArticleDate(article.publishedAt)}
         </time>
         <span className="text-gray-500">•</span>
-        <span className="text-gray-500">{article.author}</span>
+        <span className="text-gray-500">
+          {article.author}
+          {authorRole(article.author) && <>, {authorRole(article.author)}</>}
+        </span>
       </div>
 
       {/* Title */}

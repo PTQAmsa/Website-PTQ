@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import Reveal from './Reveal';
 export default function Programs() {
   const programs = [
     {
@@ -80,51 +81,55 @@ export default function Programs() {
         <div className="w-24 h-1 bg-yellow-400 mx-auto mb-12"></div>
         <div className="grid md:grid-cols-3 gap-8 mb-16">
           {programs.map((program, index) => (
-            <div key={index} className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition border-t-4 border-blue-600">
-              <div className="text-5xl mb-4">{program.icon}</div>
-              <h3 className="text-xl font-bold mb-3 text-blue-800">{program.title}</h3>
-              <p className="text-gray-600 leading-relaxed">{program.description}</p>
-            </div>
+            <Reveal key={index} delay={index * 150}>
+              <div className="h-full bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition border-t-4 border-blue-600">
+                <div className="text-5xl mb-4">{program.icon}</div>
+                <h3 className="text-xl font-bold mb-3 text-blue-800">{program.title}</h3>
+                <p className="text-gray-600 leading-relaxed">{program.description}</p>
+              </div>
+            </Reveal>
           ))}
         </div>
 
-        <div className="bg-blue-700 text-white p-10 rounded-2xl shadow-xl">
+        <Reveal className="bg-blue-700 text-white p-10 rounded-2xl shadow-xl">
           <h2 className="text-3xl font-bold text-center mb-4">
             Ekstrakurikuler
           </h2>
           <div className="w-24 h-1 bg-yellow-400 mx-auto mb-8"></div>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
             {ekstrakurikuler.map((ekskul, index) => (
-              <div key={index} className="group relative overflow-hidden rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300">
-                {/* Image Container */}
-                <div className="relative aspect-square">
-                  {/* Image 1 - Default */}
-                  <Image
-                    src={ekskul.image1}
-                    alt={`${ekskul.name} 1`}
-                    fill
-                    className="object-cover transition-opacity duration-500 group-hover:opacity-0"
-                    sizes="(max-width: 768px) 50vw, 20vw"
-                  />
-                  {/* Image 2 - On Hover */}
-                  <Image
-                    src={ekskul.image2}
-                    alt={`${ekskul.name} 2`}
-                    fill
-                    className="object-cover transition-opacity duration-500 opacity-0 group-hover:opacity-100"
-                    sizes="(max-width: 768px) 50vw, 20vw"
-                  />
-                  {/* Overlay */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-blue-900/90 via-blue-900/50 to-transparent"></div>
+              <Reveal key={index} delay={(index % 5) * 100}>
+                <div className="group relative overflow-hidden rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300">
+                  {/* Image Container */}
+                  <div className="relative aspect-square">
+                    {/* Image 1 - Default */}
+                    <Image
+                      src={ekskul.image1}
+                      alt={`${ekskul.name} 1`}
+                      fill
+                      className="object-cover transition-opacity duration-500 group-hover:opacity-0"
+                      sizes="(max-width: 768px) 50vw, 20vw"
+                    />
+                    {/* Image 2 - On Hover */}
+                    <Image
+                      src={ekskul.image2}
+                      alt={`${ekskul.name} 2`}
+                      fill
+                      className="object-cover transition-opacity duration-500 opacity-0 group-hover:opacity-100"
+                      sizes="(max-width: 768px) 50vw, 20vw"
+                    />
+                    {/* Overlay */}
+                    <div className="absolute inset-0 bg-gradient-to-t from-blue-900/90 via-blue-900/50 to-transparent"></div>
+                  </div>
+                  {/* Text */}
+                  <div className="absolute bottom-0 left-0 right-0 p-4 text-center">
+                    <div className="text-sm font-bold text-white drop-shadow-lg">{ekskul.name}</div>
+                  </div>
                 </div>
-                {/* Text */}
-                <div className="absolute bottom-0 left-0 right-0 p-4 text-center">
-                  <div className="text-sm font-bold text-white drop-shadow-lg">{ekskul.name}</div>
-                </div>
-              </div>
+              </Reveal>
             ))}
           </div>
-        </div>
+        </Reveal>
       </div>
     </section>
   );

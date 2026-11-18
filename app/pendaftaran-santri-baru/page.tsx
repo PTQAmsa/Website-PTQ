@@ -21,7 +21,7 @@ export default function PendaftaranSantriBaru() {
 
       {/* Hero Banner Section */}
       <section className="relative pt-24 pb-11 md:pt-32 md:pb-10 bg-gradient-to-br from-blue-800 via-blue-900 to-blue-950 overflow-hidden">
-        <div className="absolute inset-0 opacity-10">
+        <div className="parallax-bg absolute inset-0 opacity-10">
           <div className="absolute top-0 left-0 w-64 h-64 bg-yellow-400 rounded-full blur-3xl"></div>
           <div className="absolute bottom-0 right-0 w-96 h-96 bg-blue-400 rounded-full blur-3xl"></div>
           <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full h-full">
@@ -35,13 +35,13 @@ export default function PendaftaranSantriBaru() {
             </svg>
           </div>
         </div>
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div className="parallax-isi relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <Breadcrumb items={[{ name: 'Pendaftaran Santri Baru', path: '/pendaftaran-santri-baru' }]} />
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-4 md:mb-6">
             Pendaftaran Santri Baru
           </h1>
           <p className="text-xl md:text-2xl lg:text-3xl text-yellow-400 font-semibold mb-4">
-            Tahun Ajaran 2027-2028 M / 1448-1449 H
+            Tahun Ajaran 2027-2028 M / 1449-1450 H
           </p>
           <p className="text-base md:text-lg text-blue-100 max-w-3xl mx-auto">
             Bergabunglah bersama kami di Pesantren Tadabbur Al-Qur&apos;an Amsa001 Gadog
@@ -53,7 +53,7 @@ export default function PendaftaranSantriBaru() {
 
       {/* Banner PSB 2027 */}
       <section className="bg-white px-4 pt-10 pb-2">
-        <div className="max-w-7xl mx-auto">
+        <div className="muncul-naik max-w-7xl mx-auto">
           <Image
             src="/banner-psb-2027.jpg"
             alt="Banner Penerimaan Santri Baru 2027-2028 PTQ Amsa001"

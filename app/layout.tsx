@@ -4,6 +4,7 @@ import "./globals.css";
 import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 import WhatsAppFloat from '../components/WhatsAppFloat';
+import PemuatHalaman from '../components/PemuatHalaman';
 
 const plusJakartaSans = Plus_Jakarta_Sans({ subsets: ["latin"] });
 
@@ -13,9 +14,9 @@ const DESKRIPSI =
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.ptqamsa.id"),
-  title: "PTQ Amsa001 | Pesantren Tadabbur Al-Qur'an Terbaik di Bogor",
+  title: "Pesantren Tahfidz & Tadabbur Putra-Putri di Bogor | PTQ Amsa001",
   description: DESKRIPSI,
-  keywords: ["pesantren bogor", "tahfidz quran bogor", "ptq amsa001", "tadabbur alquran", "pondok pesantren bogor", "pesantren terbaik bogor"],
+  keywords: ["pesantren bogor", "tahfidz quran bogor", "ptq amsa001", "tadabbur alquran", "pondok pesantren bogor", "pesantren gadog", "pesantren megamendung"],
   authors: [{ name: "PTQ Amsa001" }],
   openGraph: {
     title: "PTQ Amsa001 - Pesantren Tadabbur Al-Qur'an",
@@ -102,7 +103,7 @@ export default function RootLayout({
                 "https://www.youtube.com/@pesantrentadabburalquranamsa",
                 "https://www.facebook.com/profile.php?id=61595199511907"
               ],
-              "foundingDate": "2001",
+              "foundingDate": "2021",
               "founder": {
                 "@type": "Person",
                 "name": "KH. Drs. Aminullah Tsamud"
@@ -127,6 +128,7 @@ export default function RootLayout({
       <body className={plusJakartaSans.className}>
         {children}
         <WhatsAppFloat />
+        <PemuatHalaman />
         <Analytics />
         <SpeedInsights />
       </body>

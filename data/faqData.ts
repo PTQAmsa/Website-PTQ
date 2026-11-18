@@ -48,7 +48,7 @@ const faqData: FaqCategory[] = [
     questions: [
       {
         q: "Fasilitas apa saja yang tersedia?",
-        a: "Asrama putra & putri, makan 3x sehari, laundry, lab komputer, perpustakaan digital, kolam renang, lapangan futsal/voli/basket, lapangan badminton, gym, perpustakaan, air ph+ 24 jam, serta gazebo khusus putra & putri untuk penjengukan.",
+        a: "Asrama putra & putri, makan 3x sehari, laundry, lab komputer, perpustakaan digital, lapangan futsal/voli/basket, lapangan badminton, gym, perpustakaan, air ph+ 24 jam, serta gazebo khusus putra & putri untuk penjengukan.",
       },
       {
         q: "Bagaimana kondisi asrama santri?",
@@ -108,7 +108,7 @@ const faqData: FaqCategory[] = [
       },
       {
         q: "Bagaimana cara mendaftar?",
-        a: "Daftar bisa melalui online (bisa klik disini) ataupun datang langsung ke pesantren (offline). Bisa hubungi admin via WhatsApp untuk jadwalkan waktu survei lokasi.",
+        a: "Daftar bisa secara online lewat formulir di halaman Pendaftaran Santri Baru (www.ptqamsa.id/pendaftaran-santri-baru) ataupun datang langsung ke pesantren (offline). Bisa hubungi admin via WhatsApp +62 856-9225-3516 untuk jadwalkan waktu survei lokasi.",
       },
       {
         q: "Apa saja tes masuk pesantren PTQ Amsa?",
@@ -186,5 +186,28 @@ const faqData: FaqCategory[] = [
     ],
   },
 ];
+
+/**
+ * Versi teks dari jawaban yang di halaman FAQ ditampilkan sebagai tabel/daftar
+ * (lihat components/FAQSearch.tsx). Dipakai untuk data FAQ bagi Google dan AI
+ * serta llms.txt, jadi isinya harus sama dengan tampilan di halaman.
+ */
+const JAWABAN_TEKS: Record<string, string> = {
+  BIAYA_PENDAFTARAN:
+    "Pembiayaan awal: biaya pendaftaran Rp200.000 (bayar online/transfer atau langsung di pesantren), lemari, kasur, bantal, selimut dan sprei Rp1.000.000, wakaf pembangunan Rp5.000.000 (bisa dicicil 2x). Iuran bulanan: SPP Rp600.000, makan Rp550.000, laundry Rp200.000, total Rp1.350.000 per bulan.",
+  SYARAT_PENDAFTARAN:
+    "Muslim/muslimah berusia 11–15 tahun; berijazah SD/MI atau SMP/MTs; mampu membaca Al-Qur'an dengan baik dan benar; latar belakang pribadi, keluarga dan sosial yang baik; memiliki motivasi untuk menuntut ilmu, menghafal Al-Qur'an, dan belajar.",
+  DOKUMEN_DIPERLUKAN:
+    "Fotokopi Kartu Keluarga (KK), fotokopi akta kelahiran, fotokopi ijazah/SKHUN terakhir, pas foto 3x4 (3 lembar), dan surat keterangan sehat dari dokter (opsional).",
+  LOKASI_AKSES:
+    "Jl. Cikopo Selatan (Pasirmuncang), Gg. Yulias, Desa Gadog, Kec. Megamendung, Kab. Bogor, Jawa Barat. Dari Jakarta, keluar tol Puncak Gadog (Vimala Hills), lalu belok kanan ke arah jalur alternatif Taman Safari Cisarua.",
+  MI_TEST:
+    "Tes Multiple Intelligence (MI) mengenali kekuatan dan potensi setiap santri di delapan bidang: linguistik, logika-matematika, visual-spasial, musik, kinestetik, interpersonal, intrapersonal, dan naturalis. Hasilnya kami pakai untuk memahami gaya belajar dan bakat santri, sehingga bimbingan bisa lebih tepat sasaran dan tidak hanya berfokus pada akademik umum.",
+};
+
+/** Jawaban dalam bentuk teks biasa (tanpa tabel/tautan). */
+export function jawabanTeks(item: FaqItem): string {
+  return JAWABAN_TEKS[item.a] ?? item.a;
+}
 
 export default faqData;

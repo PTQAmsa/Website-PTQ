@@ -24,9 +24,9 @@ export default function Hero() {
   }, [currentImage, images.length]);
 
   return (
-    <section className="relative h-screen flex items-center justify-center bg-gradient-to-br from-blue-700 via-blue-600 to-blue-800">
+    <section className="relative overflow-hidden h-screen flex items-center justify-center bg-gradient-to-br from-blue-700 via-blue-600 to-blue-800">
       {/* Background Images with Slideshow */}
-      <div className="absolute inset-0">
+      <div className="parallax-bg absolute inset-0">
         {images.map((image, index) => (
           <div
             key={index}
@@ -53,7 +53,7 @@ export default function Hero() {
       {/* Pattern Overlay */}
       <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC4wNSI+PHBhdGggZD0iTTM2IDE0YzMuMzEgMCA2LTIuNjkgNi02cy0yLjY5LTYtNi02LTYgMi42OS02IDYgMi42OSA2IDYgNnptMC00YzEuMSAwIDItLjkgMi0ycy0uOS0yLTItMi0yIC45LTIgMiAuOSAyIDIgMnoiLz48L2c+PC9nPjwvc3ZnPg==')] opacity-20"></div>
       
-      <div className="relative z-10 text-center text-white px-4 max-w-5xl mx-auto">
+      <div className="parallax-isi relative z-10 text-center text-white px-4 max-w-5xl mx-auto">
         <h1 className="mb-4 opacity-95 font-bold drop-shadow-md">
           <span className="block text-3xl md:text-7xl">Penerimaan Santri Baru</span>
           <span className="mt-2 block text-xl md:text-4xl font-semibold">Pesantren Tadabbur Al-Qur&apos;an Amsa001</span>
@@ -65,7 +65,7 @@ export default function Hero() {
           Muadalah Mu&apos;allimien (SMP-SMA Sederajat)
         </p>
         <p className="text-xl md:text-4xl mb-8 opacity-90 max-w-3xl mx-auto drop-shadow-md font-semibold">
-          Tahun Ajaran 2027-2028 M / 1448-1449 H
+          Tahun Ajaran 2027-2028 M / 1449-1450 H
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <a href="/tentang-pesantren" className="bg-yellow-400 text-blue-900 px-8 py-3 rounded-full font-bold hover:bg-yellow-300 transition shadow-lg">

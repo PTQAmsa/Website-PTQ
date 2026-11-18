@@ -7,6 +7,7 @@ import Image from 'next/image';
 import { formatArticleDate, getPublishedArticles } from '@/lib/articles';
 import { SITE_URL } from '@/lib/site';
 import Breadcrumb from '@/components/Breadcrumb';
+import HeaderDecor from '@/components/HeaderDecor';
 
 // Artikel terjadwal muncul tanpa deploy ulang (lihat lib/articles.ts)
 export const revalidate = 3600;
@@ -27,8 +28,9 @@ export default function Artikel() {
       <BackToTop />
       
       {/* Hero Section */}
-      <section className="pt-24 pb-16 bg-gradient-to-br from-blue-800 to-blue-900">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="relative overflow-hidden pt-24 pb-16 bg-gradient-to-br from-blue-800 to-blue-900">
+        <HeaderDecor />
+        <div className="parallax-isi relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <Breadcrumb items={[{ name: 'Artikel', path: '/artikel' }]} />
           <h1 className="text-4xl md:text-5xl font-bold text-white text-center mb-6">
             Artikel & Berita
@@ -99,14 +101,6 @@ export default function Artikel() {
                   className="bg-blue-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-blue-700 transition"
                 >
                   Instagram @ptqamsa001
-                </a>
-                <a
-                  href="https://www.youtube.com/@pesantrentadabburalquranamsa"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="bg-white text-blue-900 border-2 border-blue-300 px-8 py-3 rounded-full font-semibold hover:border-blue-600 transition"
-                >
-                  YouTube
                 </a>
               </div>
             </div>

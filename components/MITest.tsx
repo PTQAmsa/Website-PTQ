@@ -38,14 +38,16 @@ export default function MITest({ breadcrumb }: { breadcrumb?: ReactNode }) {
     <>
       {/* Banner */}
       <div className="relative w-full h-[400px] overflow-hidden">
-        <Image
-          src="/banner-tes-MI.webp"
-          alt="Tes Bakat Multiple Intelligence PTQ Amsa001"
-          fill
-          priority
-          className="object-cover object-center"
-          sizes="100vw"
-        />
+        <div className="parallax-bg absolute inset-0">
+          <Image
+            src="/banner-tes-MI.webp"
+            alt="Tes Bakat Multiple Intelligence PTQ Amsa001"
+            fill
+            priority
+            className="object-cover object-center"
+            sizes="100vw"
+          />
+        </div>
         <div className="absolute inset-0 bg-blue-900/50 flex flex-col items-center justify-center text-white text-center px-4">
           {breadcrumb}
           <span className="bg-yellow-400 text-blue-900 text-m font-bold px-3 py-1 rounded-full mb-4 uppercase tracking-wide">

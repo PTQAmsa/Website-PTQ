@@ -1,8 +1,9 @@
 import Image from 'next/image';
+import Reveal from './Reveal';
 export default function PSBBanner() {
   return (
     <section className="pt-12 pb-6 px-4 bg-white">
-      <div className="max-w-7xl mx-auto">
+      <Reveal float className="max-w-7xl mx-auto">
         <a 
           href="/pendaftaran-santri-baru"
           className="block relative overflow-hidden rounded-2xl shadow-2xl hover:shadow-3xl transition-all duration-300 transform hover:scale-[1.02] group"
@@ -24,7 +25,7 @@ export default function PSBBanner() {
             </div>
           </div>
         </a>
-      </div>
+      </Reveal>
     </section>
   );
 }

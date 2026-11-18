@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { URL_FORMULIR_PENDAFTARAN } from '@/lib/config/psb';
+import Reveal from './Reveal';
 
 type Mode = 'online' | 'offline';
 
@@ -36,7 +37,7 @@ const stepsOnline = [
     number: 4,
     title: 'Tes Masuk (Online/Offline)',
     description:
-      'Calon santri akan dites: membaca Al-Qur\'an, tes akademik dasar, tes psikologi (Multiple Intelligence), dan sesi wawancara',
+      'Calon santri akan dites: membaca Al-Qur\'an, tes akademik dasar, dan tes psikologi (Multiple Intelligence)',
   },
   {
     number: 5,
@@ -77,7 +78,7 @@ const stepsOffline = [
     number: 4,
     title: 'Tes Masuk (Online/Offline)',
     description:
-      'Calon santri akan dites: membaca Al-Qur\'an, tes akademik dasar, tes psikologi (Multiple Intelligence), dan sesi wawancara',
+      'Calon santri akan dites: membaca Al-Qur\'an, tes akademik dasar, dan tes psikologi (Multiple Intelligence)',
   },
   {
     number: 5,
@@ -126,8 +127,9 @@ export default function AlurPendaftaran({ hideCTA = false }: { hideCTA?: boolean
           <div className="hidden md:block absolute top-8 left-[10%] right-[10%] h-0.5 bg-blue-200 z-0" />
 
           <div className="grid grid-cols-1 md:grid-cols-5 gap-6 relative z-10">
-            {steps.map((step) => (
-              <div key={step.number} className="flex flex-col items-center text-center">
+            {steps.map((step, i) => (
+              // key per mode: saat pindah Online/Offline langkah dipasang ulang dan muncul lagi berurutan
+              <Reveal key={`${mode}-${step.number}`} delay={i * 150} className="flex flex-col items-center text-center">
                 <div className="bg-yellow-400 text-blue-900 w-16 h-16 rounded-full flex items-center justify-center mb-4 text-2xl font-bold shadow-md">
                   {step.number}
                 </div>
@@ -135,7 +137,7 @@ export default function AlurPendaftaran({ hideCTA = false }: { hideCTA?: boolean
                   {step.title}
                 </h3>
                 <p className="text-gray-600 text-xs leading-relaxed">{step.description}</p>
-              </div>
+              </Reveal>
             ))}
           </div>
         </div>

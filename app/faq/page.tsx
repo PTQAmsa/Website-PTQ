@@ -3,6 +3,21 @@ import Navbar from '../../components/Navbar';
 import Footer from '../../components/Footer';
 import FAQSearch from '../../components/FAQSearch';
 import Breadcrumb from '@/components/Breadcrumb';
+import HeaderDecor from '@/components/HeaderDecor';
+import faqData, { jawabanTeks } from '@/data/faqData';
+
+// Daftar tanya-jawab untuk Google dan mesin AI (isi sama dengan halaman)
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqData.flatMap((cat) =>
+    cat.questions.map((item) => ({
+      '@type': 'Question',
+      name: item.q,
+      acceptedAnswer: { '@type': 'Answer', text: jawabanTeks(item) },
+    })),
+  ),
+};
 
 export const metadata: Metadata = {
   title: 'Tanya Jawab Seputar Pesantren (FAQ) | PTQ Amsa001',
@@ -14,9 +29,15 @@ export default function FAQPage() {
   return (
     <>
       <Navbar />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, '\\u003c') }}
+      />
       <main className="min-h-screen bg-gray-50">
         {/* Header biru */}
-        <section className="bg-gradient-to-br from-blue-800 to-blue-900 pt-32 pb-16 px-4 text-white text-center">
+        <section className="relative overflow-hidden bg-gradient-to-br from-blue-800 to-blue-900 pt-32 pb-16 px-4 text-white text-center">
+          <HeaderDecor />
+          <div className="parallax-isi relative">
           <Breadcrumb items={[{ name: 'FAQ', path: '/faq' }]} />
           <h1 className="text-4xl md:text-5xl font-bold mb-4">
             FAQ - Pertanyaan yang Sering Diajukan
@@ -28,6 +49,7 @@ export default function FAQPage() {
             Temukan jawaban atas pertanyaan umum seputar PTQ Amsa001
           </p>
           <div className="w-24 h-1 bg-yellow-400 mx-auto mt-6" />
+          </div>
         </section>
 
         {/* Search bar + FAQ list */}
