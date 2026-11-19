@@ -39,7 +39,7 @@ export const articles: Article[] = [
       <blockquote>"Apabila manusia itu meninggal dunia maka terputuslah amalnya kecuali tiga perkara: sedekah jariyah, ilmu yang bermanfaat, dan anak saleh yang mendoakan orang tuanya." (HR. Muslim)</blockquote>
       <p>Website, aplikasi belajar, atau konten yang membantu orang memahami agama bisa menjadi ilmu yang manfaatnya terus berjalan, bahkan setelah pembuatnya tiada.</p>
       <p>Syekh Muhammad Abduh pernah mengatakan: <em>"Al-Islam mahjubun bil muslimin."</em> Islam tertutup oleh perilaku orang Islam sendiri.</p>
-      <p>Salah satu pelajarannya untuk kita: kalau umat Islam tertinggal dalam ilmu dan teknologi, keindahan Islam ikut tertutupi. Santri perlu unggul, bukan untuk gengsi, tetapi supaya martabat Islam terjaga.</p>
+      <p>Salah satu pelajarannya untuk kita: kalau umat Islam tertinggal dalam ilmu dan teknologi, keindahan Islam ikut tertutupi. Santri perlu unggul supaya martabat Islam ikut terjaga.</p>
       <h3>Santri yang kami harapkan</h3>
       <p>Ilmu agama menjaga hati tetap rendah dan takut kepada Allah. Teknologi memberi tangan yang lebih panjang untuk menolong sesama. Santri masa kini, menurut saya, adalah santri yang <strong>berdzikir seperti sufi dan berpikir seperti teknokrat</strong>.</p>
       <p>Kalau Ayah dan Bunda ingin tahu lebih jauh cara kami mendidik santri, silakan mampir ke halaman <a href="/tentang-pesantren">Tentang Pesantren</a>.</p>
@@ -47,7 +47,7 @@ export const articles: Article[] = [
     image: '/artikel/Artikel-1.jpeg',
     author: 'Bez',
     publishedAt: '2026-01-11',
-    updatedAt: '2026-11-18',
+    updatedAt: '2026-11-19',
     category: 'Pendidikan',
     tags: ['santri digital', 'pendidikan islam', 'adab menuntut ilmu']
   },
@@ -57,7 +57,7 @@ export const articles: Article[] = [
     slug: 'tips-menyiapkan-mental-anak-masuk-pesantren',
     excerpt: 'Melepas anak mondok itu campur aduk rasanya. Beberapa hal sederhana ini bisa Ayah dan Bunda lakukan di rumah agar anak berangkat dengan hati yang siap.',
     content: `
-      <p>Melepas anak ke pesantren itu rasanya campur aduk. Ada bangga, ada haru, dan biasanya terselip sedikit cemas. Itu wajar. Yang membantu adalah persiapan sejak beberapa bulan sebelumnya, bukan hanya di minggu terakhir menjelang berangkat.</p>
+      <p>Melepas anak ke pesantren itu rasanya campur aduk. Ada bangga, ada haru, dan biasanya terselip sedikit cemas. Itu wajar. Yang membantu adalah persiapan yang dicicil sejak beberapa bulan sebelum berangkat.</p>
       <p>Anak yang mentalnya sudah disiapkan di rumah umumnya lebih mudah beradaptasi di asrama. Berikut beberapa hal yang bisa Ayah dan Bunda mulai dari sekarang.</p>
       <h3>Ceritakan pesantren dengan nada yang menyenangkan</h3>
       <p>Jangan pernah menjadikan pesantren sebagai ancaman, misalnya "Kalau nakal terus, nanti Ayah masukkan pondok!" Kalimat seperti itu membuat anak merasa dibuang. Ceritakan pesantren sebagai tempat menemukan sahabat, belajar Al-Qur'an dengan lebih tenang, dan mencoba banyak hal baru.</p>
@@ -86,12 +86,12 @@ export const articles: Article[] = [
       <p>Rasulullah ﷺ juga mengingatkan bahwa keluarga adalah amanah:</p>
       <blockquote>"Setiap kalian adalah pemimpin, dan setiap kalian akan dimintai pertanggungjawaban atas yang dipimpinnya... Seorang laki-laki adalah pemimpin bagi keluarganya dan ia akan dimintai pertanggungjawaban atas mereka. Seorang perempuan adalah pemimpin di rumah suaminya dan atas anak-anaknya, dan ia akan dimintai pertanggungjawaban atas mereka..." (HR. Bukhari dan Muslim)</blockquote>
       <p>Menyiapkan mental dan agama anak sebelum mondok termasuk amanah itu, dan kelak akan ditanyakan.</p>
-      <p>Melepas anak memang berat di awal. Tetapi dengan persiapan yang baik, anak tidak merasa "dibuang". Ia merasa <strong>diutus</strong> untuk menuntut ilmu. Bila masih ada pertanyaan seputar kehidupan di pondok, beberapa jawabannya sudah kami kumpulkan di halaman <a href="/faq">FAQ</a>.</p>
+      <p>Melepas anak memang berat di awal. Tetapi dengan persiapan yang baik, anak tidak merasa "dibuang". Ia merasa diutus untuk menuntut ilmu. Bila masih ada pertanyaan seputar kehidupan di pondok, beberapa jawabannya sudah kami kumpulkan di halaman <a href="/faq">FAQ</a>.</p>
     `,
     image: '/artikel/Artikel-2.jpg',
     author: 'Bez',
     publishedAt: '2026-01-21',
-    updatedAt: '2026-11-18',
+    updatedAt: '2026-11-19',
     category: 'Parenting',
     tags: ['persiapan mondok', 'tips orang tua', 'santri baru']
   },
@@ -106,7 +106,7 @@ export const articles: Article[] = [
       <h3>Sepertiga malam: bangun untuk tahajud</h3>
       <p>Ketika kebanyakan orang masih tidur, santri sudah bangun. Bangun di sepertiga malam terakhir melatih disiplin yang tidak main-main, karena melawan kantuk adalah perjuangan tersendiri. Lebih dari itu, inilah waktu untuk mendekat kepada Allah (<em>taqarrub</em>), waktu ketika doa-doa dipanjatkan dengan harapan besar dikabulkan.</p>
       <h3>Selepas Subuh: waktu yang segar untuk ilmu</h3>
-      <p>Setelah shalat Subuh berjamaah, santri langsung masuk ke kegiatan <em>tholabul 'ilmi</em>. Ada yang menyetor hafalan Al-Qur'an, ada yang mengaji, lalu berlanjut ke pelajaran umum. Pagi hari pikiran masih jernih, sehingga hafalan dan pelajaran lebih mudah masuk. Waktu fajar yang berkah dipakai untuk menanam ilmu.</p>
+      <p>Setelah shalat Subuh berjamaah, santri langsung masuk ke kegiatan <em>tholabul 'ilmi</em>. Ada yang menyetor hafalan Al-Qur'an, ada yang mengaji, lalu berlanjut ke pelajaran umum. Pagi hari pikiran masih jernih, sehingga hafalan dan pelajaran lebih mudah masuk.</p>
       <p>Rasulullah ﷺ menjanjikan kemudahan bagi para penuntut ilmu:</p>
       <blockquote>"Barang siapa menempuh suatu jalan untuk mencari ilmu, Allah akan mudahkan baginya jalan menuju surga." (HR. Muslim)</blockquote>
       <h3>Siang dan sore: istirahat, olahraga, ekstrakurikuler</h3>
@@ -122,7 +122,7 @@ export const articles: Article[] = [
     image: '/artikel/Artikel-3.jpg',
     author: 'Bez',
     publishedAt: '2026-01-30',
-    updatedAt: '2026-11-18',
+    updatedAt: '2026-11-19',
     category: 'Kehidupan Santri',
     tags: ['kehidupan santri', 'ibadah harian', 'adab menuntut ilmu']
   },
@@ -146,7 +146,7 @@ export const articles: Article[] = [
       <p>Kerja bakti di pesantren adalah bentuk sederhana dari ayat ini: bekerja sama agar tempat tinggal dan tempat ibadah tetap bersih dan nyaman.</p>
       <p>Urusan kebersihan bahkan disebut sebagai bagian dari iman:</p>
       <blockquote>"Iman itu ada tujuh puluh sekian cabang... yang paling rendah adalah menyingkirkan gangguan dari jalanan." (HR. Muslim)</blockquote>
-      <p>Jadi ketika santri menyapu halaman, yang ia kerjakan bukan sekadar bersih-bersih, melainkan salah satu cabang iman.</p>
+      <p>Jadi ketika santri menyapu halaman, ia sedang mengamalkan salah satu cabang iman.</p>
       <h3>Bekal untuk hidup bermasyarakat</h3>
       <p>Antre dan kerja bakti tidak masuk rapor, tetapi bekasnya terbawa sampai dewasa. Anak yang terbiasa antre belajar berlaku adil. Anak yang terbiasa kerja bakti tumbuh menjadi orang yang ringan tangan dan mau turun langsung ketika ada masalah di sekitarnya.</p>
       <p>Ayah dan Bunda bisa mulai melatihnya dari rumah: ajak anak menunggu giliran dengan sabar, dan libatkan ia dalam pekerjaan rumah tangga. Bekal kecil ini akan memudahkannya saat mulai mondok. Informasi tentang penerimaan santri baru ada di halaman <a href="/pendaftaran-santri-baru">Pendaftaran Santri Baru</a>.</p>
@@ -154,7 +154,7 @@ export const articles: Article[] = [
     image: '/artikel/Artikel-4.jpg',
     author: 'Bez',
     publishedAt: '2026-02-10',
-    updatedAt: '2026-11-18',
+    updatedAt: '2026-11-19',
     category: 'Kehidupan Santri',
     tags: ['kehidupan santri', 'kemandirian', 'pendidikan karakter']
   },
@@ -165,13 +165,13 @@ export const articles: Article[] = [
     excerpt: 'Orang tua bekerja keras demi pendidikan anak. Pesantren memberi bekal akhlak dan kemandirian untuk dunia, sekaligus amal yang terus mengalir untuk akhirat.',
     content: `
       <p>Setiap orang tua ingin yang terbaik untuk masa depan anaknya. Kita bekerja dari pagi sampai malam supaya anak bisa sekolah di tempat yang layak. Tetapi ada satu pertanyaan yang jarang kita ajukan: apakah pendidikan yang kita pilih juga menyiapkan anak untuk akhirat, bukan hanya untuk dunia?</p>
-      <p>Pesantren berusaha menjawab keduanya sekaligus. Bekal dunia tetap diberikan, bekal akhirat tidak ditinggalkan.</p>
+      <p>Pesantren berusaha menyiapkan keduanya sekaligus.</p>
       <h3>Bekal dunia: karakter yang tahan banting</h3>
       <p>Kecerdasan saja tidak cukup. Dunia kerja dan usaha mencari orang yang jujur, bisa dipercaya, dan tidak mudah patah ketika menghadapi kesulitan.</p>
       <p>Di pesantren, anak dilatih mengurus dirinya sendiri sejak dini: bangun tepat waktu, menjaga barang, mengatur uang saku, hidup rukun dengan teman sekamar. Ia juga diajarkan bahwa adab didahulukan sebelum ilmu. Orang yang beradab akan dihargai di mana pun ia berada, di masyarakat maupun di tempat kerja.</p>
       <p>Pelajaran umum pun tetap berjalan. Di PTQ Amsa001, santri belajar dengan kurikulum Gontor dan Kurikulum Merdeka, mendapat pelajaran bahasa Arab dan Inggris, dan ijazah Mu'adalah Mu'allimien-nya diakui Kemenag.</p>
       <h3>Bekal akhirat: pahala yang terus mengalir</h3>
-      <p>Bagian inilah yang nilainya tidak pernah habis. Anak yang saleh dan paham agama adalah harta orang tua yang paling berharga ketika mereka sudah tiada. Ayat yang ia hafal, shalat yang ia jaga, dan doa yang ia panjatkan untuk ayah ibunya menjadi <strong>cahaya di alam barzakh</strong>.</p>
+      <p>Bagian inilah yang nilainya tidak pernah habis. Anak yang saleh dan paham agama adalah harta orang tua yang paling berharga ketika mereka sudah tiada. Ayat yang ia hafal, shalat yang ia jaga, dan doa yang ia panjatkan untuk ayah ibunya menjadi cahaya baginya di alam barzakh.</p>
       <h3>Dalil yang menjadi pegangan</h3>
       <p>Allah memerintahkan orang beriman untuk menjaga keluarganya:</p>
       <blockquote>"Wahai orang-orang yang beriman! Peliharalah dirimu dan keluargamu dari api neraka..." (QS. At-Tahrim: 6)</blockquote>
@@ -189,7 +189,7 @@ export const articles: Article[] = [
     image: '/artikel/Artikel-5.jpg',
     author: 'Bez',
     publishedAt: '2026-02-20',
-    updatedAt: '2026-11-18',
+    updatedAt: '2026-11-19',
     category: 'Parenting',
     tags: ['tips orang tua', 'adab menuntut ilmu', 'pendidikan islam']
   },
@@ -199,7 +199,7 @@ export const articles: Article[] = [
     slug: 'beda-tahfidz-dan-tadabbur',
     excerpt: 'Tahfidz menjaga lafaz Al-Qur\'an dalam ingatan, tadabbur menghadirkan maknanya dalam perilaku. Begini bedanya dan cara santri menjalani keduanya.',
     content: `
-      <p>Salah satu pertanyaan yang sering kami terima dari orang tua calon santri: sebaiknya anak fokus menghafal Al-Qur'an, atau fokus memahami isinya? Pertanyaan yang wajar, karena dua kata ini sama-sama sering muncul di brosur pesantren. Jawaban kami, tidak perlu memilih. <strong>Tahfidz dan tadabbur saling menguatkan</strong>, dan santri paling beruntung bila menjalani keduanya.</p>
+      <p>Salah satu pertanyaan yang sering kami terima dari orang tua calon santri: sebaiknya anak fokus menghafal Al-Qur'an, atau fokus memahami isinya? Pertanyaan yang wajar, karena dua kata ini sama-sama sering muncul di brosur pesantren. Jawaban kami, tidak perlu memilih. Tahfidz dan tadabbur saling menguatkan, dan santri paling beruntung bila menjalani keduanya.</p>
       <h3>Tahfidz: menjaga lafaz di dalam dada</h3>
       <p><em>Tahfidz</em> berasal dari kata Arab <em>hafizha</em>, artinya menjaga atau menghafal. Di pesantren, tahfidz berarti menghafal ayat demi ayat secara bertahap dengan bacaan yang benar sesuai kaidah tajwid, lalu menyetorkannya kepada guru.</p>
       <p>Lewat hafalan, Allah menjaga kitab-Nya di dalam dada hamba-hamba-Nya:</p>
@@ -233,7 +233,7 @@ export const articles: Article[] = [
       <p>Allah sendiri menjanjikan kemudahan bagi siapa saja yang mau mempelajari kitab-Nya:</p>
       <blockquote>"Dan sungguh, telah Kami mudahkan Al-Qur'an untuk peringatan, maka adakah orang yang mau mengambil pelajaran?" (QS. Al-Qamar: 17)</blockquote>
       <h3>Satu pertanyaan kecil dari rumah</h3>
-      <p>Wajar bila Ayah dan Bunda bangga saat hafalan anak bertambah. Sesekali, coba tanyakan juga, <em>"Ayat yang kamu hafal hari ini tentang apa, Nak?"</em> Pertanyaan sederhana ini membiasakan anak tidak berhenti di hafalan, tetapi ikut mencari maknanya.</p>
+      <p>Wajar bila Ayah dan Bunda bangga saat hafalan anak bertambah. Sesekali, coba tanyakan juga, <em>"Ayat yang kamu hafal hari ini tentang apa, Nak?"</em> Pertanyaan sederhana ini membiasakan anak mencari makna dari ayat yang ia hafal.</p>
       <p>Rasulullah ﷺ bersabda, <em>"Sebaik-baik kalian adalah orang yang belajar Al-Qur'an dan mengajarkannya."</em> (HR. Bukhari). Belajar Al-Qur'an mencakup membacanya dengan benar, menghafalnya, memahami maknanya, dan mengamalkannya.</p>
       <h3>Tahfidz dan tadabbur di PTQ Amsa001</h3>
       <p>Kata "tadabbur" memang ada di nama kami: Pesantren Tadabbur Al-Qur'an (PTQ) Amsa001 di Gadog, Megamendung, Bogor. Kami mengutamakan kualitas hafalan dan pemahaman makna, bukan banyaknya juz. Target hafalan santri 1 juz per tahun. Setiap hari santri menyetorkan hafalan kepada ustadz/ustadzah pembimbing, mengikuti murajaah terjadwal bersama musyrif/musyrifah, dan belajar bahasa Arab sebagai bekal memahami Al-Qur'an.</p>
@@ -243,7 +243,7 @@ export const articles: Article[] = [
     image: '/artikel/Artikel-6.jpg',
     author: 'Raihan',
     publishedAt: '2026-11-09',
-    updatedAt: '2026-11-18',
+    updatedAt: '2026-11-19',
     category: 'Tahfidz & Tadabbur',
     tags: ['tahfidz', 'tadabbur', 'murajaah', 'bahasa arab', 'pendidikan islam']
   },
@@ -257,7 +257,7 @@ export const articles: Article[] = [
 
       <p>Saya cukup sering ditanya wali santri soal ini, dan jawaban saya hampir selalu sama: tahan dulu. Rindu rumah, atau <em>homesick</em>, wajar dialami santri baru. Yang lebih menentukan adalah sikap orang tua ketika menerimanya.</p>
 
-      <h3>Wajar Kalau Anak Rindu Rumah</h3>
+      <h3>Wajar kalau anak rindu rumah</h3>
       <p>Anak yang menangis minta pulang tidak berarti lemah, dan tidak berarti Ayah dan Bunda salah memilih pesantren. Dalam hitungan hari ia harus tidur di kamar baru, bangun lebih pagi, makan bersama banyak teman, dan mengurus semuanya sendiri. Perubahan sebanyak itu pasti terasa, apalagi di pekan-pekan pertama.</p>
 
       <p>Para sahabat Nabi pun pernah merasakannya. Setelah hijrah ke Madinah, Abu Bakar dan Bilal jatuh sakit, dan Bilal melantunkan syair kerinduannya kepada Makkah. Rasulullah ﷺ tidak mencela perasaan itu. Beliau justru berdoa:</p>
@@ -266,7 +266,7 @@ export const articles: Article[] = [
 
       <p>Rindu tidak perlu dimarahi. Cukup didampingi dan didoakan, sampai hati anak pelan-pelan mencintai tempat barunya.</p>
 
-      <h3>Saat Telepon Itu Datang</h3>
+      <h3>Saat telepon itu datang</h3>
       <p>Hal pertama justru soal diri kita sendiri. Anak peka dengan nada suara orang tuanya. Kalau Ayah atau Bunda ikut panik, apalagi ikut menangis, anak menangkap pesan bahwa keadaannya memang gawat. Tarik napas dulu, lalu bicara dengan suara yang tenang dan hangat.</p>
 
       <p>Setelah itu, dengarkan. Biarkan ia bercerita sampai selesai sebelum memberi nasihat. Akui perasaannya, misalnya: <em>"Ummi tahu kamu kangen rumah. Ummi juga kangen kamu."</em> Anak yang merasa didengar biasanya lebih cepat reda daripada anak yang langsung diceramahi.</p>
@@ -279,20 +279,20 @@ export const articles: Article[] = [
 
       <p>Ingatkan juga untuk berdoa dan berdzikir, terutama sebelum tidur. Allah berfirman: <em>"Ingatlah, hanya dengan mengingat Allah hati menjadi tenteram."</em> (QS. Ar-Ra'd: 28). Rasa rindunya boleh ia titipkan kepada Allah.</p>
 
-      <h3>Tanyakan Juga kepada Musyrif/Musyrifah</h3>
+      <h3>Tanyakan juga kepada musyrif/musyrifah</h3>
       <p>Musyrif dan musyrifah melihat keseharian anak secara langsung. Sering kali anak yang menangis di telepon ternyata sudah bercanda dengan temannya beberapa jam kemudian. Kabar dari mereka membantu Ayah dan Bunda melihat keadaan dengan lebih utuh, tidak hanya dari satu percakapan yang emosional.</p>
 
       <p>Dan tentu, terus doakan. Saat anak jauh dari pandangan, doa orang tua adalah penjagaan terbaik untuknya.</p>
 
-      <h3>Yang Sebaiknya Ditahan</h3>
+      <h3>Yang sebaiknya ditahan</h3>
       <ul>
-      <li>Mengejek atau membandingkan, seperti <em>"Kamu cengeng, lihat temanmu saja betah."</em> Kalimat begini melukai, tidak menguatkan.</li>
+      <li>Mengejek atau membandingkan, seperti <em>"Kamu cengeng, lihat temanmu saja betah."</em> Kalimat seperti ini melukai hati anak.</li>
       <li>Menjenguk di luar jadwal. Kunjungan yang terlalu sering bisa membuat adaptasi anak mulai lagi dari awal.</li>
       <li>Menampakkan keraguan di depan anak. Kalau orang tua terlihat ragu dengan pilihan pesantren, anak ikut ragu. Kekhawatiran itu lebih baik dibicarakan dengan pihak pesantren.</li>
       <li>Menuruti semua permintaan karena tidak tega. Rasa iba itu wajar, tetapi keputusan tetap perlu diambil dengan kepala dingin.</li>
       </ul>
 
-      <h3>Kapan Perlu Lebih Waspada?</h3>
+      <h3>Kapan perlu lebih waspada?</h3>
       <p>Biasanya rasa rindu mereda dengan sendirinya, seiring anak punya sahabat dan terbiasa dengan jadwal harian. Tapi segera hubungi pihak pesantren bila:</p>
       <ul>
       <li>anak mengeluh sakit yang tidak kunjung membaik, atau sulit makan dan tidur dalam waktu lama;</li>
@@ -301,10 +301,10 @@ export const articles: Article[] = [
       </ul>
       <p>Untuk hal-hal seperti ini, jangan menunggu. Sampaikan kepada musyrif/musyrifah atau wali kelas supaya jalan keluarnya dicari bersama.</p>
 
-      <h3>Masa Ini Akan Lewat</h3>
+      <h3>Masa ini akan lewat</h3>
       <p>Allah SWT berfirman, <em>"Maka sesungguhnya beserta kesulitan ada kemudahan. Sesungguhnya beserta kesulitan ada kemudahan."</em> (QS. Al-Insyirah: 5–6). Tidak sedikit santri yang di bulan pertama menangis minta pulang, lalu di akhir tahun justru berat berpisah dengan teman dan gurunya. Bagian yang berat ini termasuk proses anak belajar mandiri.</p>
 
-      <h3>Pendampingan Santri Baru di PTQ Amsa001</h3>
+      <h3>Pendampingan santri baru di PTQ Amsa001</h3>
       <p>Di PTQ Amsa001, santri baru didampingi musyrif/musyrifah dan kakak kelas selama masa adaptasi. Para asatidz dan asatidzah tinggal di lingkungan pesantren, jadi santri diawasi selama 24 jam. Orang tua bisa berbicara dengan anak lewat telepon pesantren pada jadwal yang sudah ditentukan, bertemu langsung pada hari penjengukan, dan mengikuti kabar kegiatan di grup WhatsApp walisantri.</p>
 
       <p>Ada pertanyaan lain soal kehidupan santri? Mungkin jawabannya sudah ada di halaman <a href="/faq">FAQ</a>. Kalau belum, Ayah dan Bunda bisa bertanya langsung ke admin kami. Semoga Allah menenangkan hati anak-anak kita dan membuat mereka betah menuntut ilmu.</p>
@@ -314,7 +314,7 @@ export const articles: Article[] = [
     image: '/artikel/Artikel-7.jpg',
     author: 'HB',
     publishedAt: '2026-11-16',
-    updatedAt: '2026-11-18',
+    updatedAt: '2026-11-19',
     category: 'Parenting',
     tags: ['santri baru', 'tips orang tua', 'kehidupan santri', 'kemandirian']
   },
@@ -328,7 +328,7 @@ export const articles: Article[] = [
 
       <p>Daftar di bawah ini bisa jadi pegangan. Kalau panitia penerimaan santri baru sudah memberi daftar resmi, ikuti daftar itu lebih dulu, karena aturan dan fasilitas tiap pesantren berbeda.</p>
 
-      <h3>Perlengkapan Ibadah</h3>
+      <h3>Perlengkapan ibadah</h3>
       <ul>
       <li>Mushaf Al-Qur'an dengan cetakan yang jelas dan nyaman dibaca</li>
       <li>Sarung (santri putra) atau mukena (santri putri)</li>
@@ -350,7 +350,7 @@ export const articles: Article[] = [
       </ul>
       <p>Bawa secukupnya saja. Baju yang terlalu banyak malah membuat anak kerepotan merapikan lemarinya sendiri.</p>
 
-      <h3>Perlengkapan Mandi dan Kebersihan</h3>
+      <h3>Perlengkapan mandi dan kebersihan</h3>
       <ul>
       <li>Sabun, sampo, sikat gigi, dan pasta gigi</li>
       <li>Handuk, lebih baik dua supaya bisa bergantian</li>
@@ -360,7 +360,7 @@ export const articles: Article[] = [
       </ul>
       <p>Rasulullah ﷺ bersabda, <em>"Bersuci itu sebagian dari iman."</em> (HR. Muslim). Dengan alat mandi yang lengkap, anak bisa menjaga kebersihan dirinya sejak hari pertama.</p>
 
-      <h3>Alat Belajar</h3>
+      <h3>Alat belajar</h3>
       <ul>
       <li>Pulpen, pensil, penghapus, dan penggaris</li>
       <li>Buku tulis secukupnya</li>
@@ -368,7 +368,7 @@ export const articles: Article[] = [
       <li>Tas kecil untuk membawa buku ke kelas atau masjid</li>
       </ul>
 
-      <h3>Obat dan Catatan Kesehatan</h3>
+      <h3>Obat dan catatan kesehatan</h3>
       <ul>
       <li>Obat pribadi, terutama bila anak punya asma, alergi, atau kondisi khusus lain</li>
       <li>Catatan riwayat kesehatan dan alergi anak</li>
@@ -376,7 +376,7 @@ export const articles: Article[] = [
       </ul>
       <p>Kalau anak harus minum obat rutin, <strong>sampaikan kepada pengurus atau musyrif/musyrifah sejak hari pertama</strong>, lengkap dengan aturan pakainya. Jangan menunggu anak sendiri yang bercerita.</p>
 
-      <h3>Barang Kecil yang Sering Terlupa</h3>
+      <h3>Barang kecil yang sering terlupa</h3>
       <ul>
       <li>Botol minum</li>
       <li>Gembok kecil untuk lemari</li>
@@ -385,13 +385,13 @@ export const articles: Article[] = [
       <li>Berkas yang diminta panitia, kalau masih ada yang belum diserahkan</li>
       </ul>
 
-      <h3>Koper yang Sanggup Dibawa Anak Sendiri</h3>
+      <h3>Koper yang sanggup dibawa anak sendiri</h3>
       <p>Pilih koper beroda atau tas yang ukurannya sesuai tenaga anak. Di asrama, dialah yang akan membongkar, merapikan, dan nanti mengemas lagi barangnya. Satu koper sedang ditambah satu tas kecil biasanya cukup. Kalau barangnya tidak muat, yang perlu dikurangi daftar bawaannya, bukan kopernya yang ditambah.</p>
 
-      <h3>Tulis Nama di Semua Barang</h3>
+      <h3>Tulis nama di semua barang</h3>
       <p>Ini sering terlewat. Tulis nama anak di baju, handuk, sandal, sampai botol minum. Di asrama banyak barang yang mirip, dan label nama mencegah barang tertukar atau hilang. Anak juga belajar bertanggung jawab atas miliknya sendiri.</p>
 
-      <h3>Yang Lebih Baik Ditinggal di Rumah</h3>
+      <h3>Yang lebih baik ditinggal di rumah</h3>
       <ul>
       <li>Perhiasan dan barang mewah. Mudah hilang, dan bisa menimbulkan rasa iri di antara santri.</li>
       <li>Uang tunai dalam jumlah besar. Ikuti saja aturan uang saku dari pesantren.</li>
@@ -399,12 +399,12 @@ export const articles: Article[] = [
       <li>HP dan barang elektronik bila pesantren tidak mengizinkan. Tanyakan sejak awal supaya anak tidak kecewa di hari pertama.</li>
       </ul>
 
-      <h3>Berkemas Bersama Anak</h3>
+      <h3>Berkemas bersama anak</h3>
       <p>Sebaiknya jangan dikemas sendirian oleh orang tua. Ajak anak menyusun koper, mencentang daftar satu per satu, dan melipat bajunya sendiri. Ini latihan kemandirian pertamanya sebelum benar-benar tinggal di asrama. Ia juga jadi tahu letak barang-barangnya, jadi tidak bingung saat membongkar koper nanti.</p>
 
       <p>Isi koper memang perlu disiapkan, tapi bekal yang lebih penting adalah niat yang lurus dan hati yang siap. Allah SWT berfirman, <em>"...Bawalah bekal, karena sesungguhnya sebaik-baik bekal adalah takwa..."</em> (QS. Al-Baqarah: 197). Lepas anak dengan doa dan restu.</p>
 
-      <h3>Catatan untuk Calon Santri PTQ Amsa001</h3>
+      <h3>Catatan untuk calon santri PTQ Amsa001</h3>
       <p>Kalau ananda akan mondok di PTQ Amsa001, beberapa hal ini bisa membuat koper lebih ringan:</p>
       <ul>
       <li>Lemari, kasur, bantal, selimut, dan sprei sudah disediakan pesantren lewat biaya perlengkapan, jadi tidak perlu dibawa dari rumah.</li>
@@ -433,14 +433,14 @@ export const articles: Article[] = [
 
       <p>Untungnya, kebanyakan masalah kesehatan santri bisa dicegah dengan kebiasaan sederhana. Kebiasaan itu paling baik mulai dilatih di rumah, beberapa minggu sebelum anak berangkat.</p>
 
-      <h3>Badan Sehat, Belajar dan Ibadah Lebih Ringan</h3>
+      <h3>Badan sehat, belajar dan ibadah lebih ringan</h3>
       <p>Rasulullah ﷺ bersabda:</p>
 
       <blockquote>"Mukmin yang kuat lebih baik dan lebih dicintai Allah daripada mukmin yang lemah, dan pada keduanya ada kebaikan." (HR. Muslim)</blockquote>
 
       <p>Para ulama menjelaskan, kekuatan yang dimaksud terutama kekuatan iman dan tekad dalam kebaikan. Tapi badan yang sehat jelas membantu tekad itu terwujud. Santri yang cukup tidur lebih segar saat menghafal, lebih fokus di kelas, dan lebih ringan bangun untuk Subuh berjamaah.</p>
 
-      <h3>Masalah yang Umum di Asrama</h3>
+      <h3>Masalah yang umum di asrama</h3>
       <p>Tinggal bersama banyak teman itu menyenangkan, tapi ada beberapa masalah kesehatan yang lazim muncul di asrama mana pun:</p>
       <ul>
       <li>Kurang tidur, karena belum terbiasa dengan jadwal yang dimulai sejak dini hari.</li>
@@ -450,8 +450,8 @@ export const articles: Article[] = [
       <li>Kelelahan, terutama di minggu-minggu awal adaptasi.</li>
       </ul>
 
-      <h3>Kebiasaan yang Perlu Dibekalkan</h3>
-      <p><strong>Tidur dan bangun teratur.</strong> Beberapa minggu sebelum mondok, biasakan anak tidur lebih awal dan bangun sebelum Subuh. Badannya tidak akan kaget dengan jadwal pesantren.</p>
+      <h3>Kebiasaan yang perlu dibekalkan</h3>
+      <p>Beberapa minggu sebelum mondok, biasakan anak tidur lebih awal dan bangun sebelum Subuh. Badannya tidak akan kaget dengan jadwal pesantren.</p>
 
       <p>Soal makan, latih anak menghabiskan apa yang tersedia, termasuk sayur. Jajan boleh sesekali, asal tidak menggantikan makan utama. Allah SWT berfirman, <em>"...makan dan minumlah, tetapi jangan berlebihan. Sungguh, Allah tidak menyukai orang yang berlebih-lebihan."</em> (QS. Al-A'raf: 31). Takarannya pun sudah diajarkan Rasulullah ﷺ: <em>"Tidaklah anak Adam memenuhi wadah yang lebih buruk daripada perutnya. Cukuplah bagi anak Adam beberapa suap yang menegakkan punggungnya. Jika harus lebih, maka sepertiga untuk makanannya, sepertiga untuk minumannya, dan sepertiga untuk napasnya."</em> (HR. Tirmidzi, ia berkata: hasan sahih)</p>
 
@@ -461,9 +461,9 @@ export const articles: Article[] = [
 
       <p>Anak juga perlu tetap bergerak. Olahraga membuat badan bugar, tidur lebih nyenyak, dan kepala lebih segar untuk menghafal.</p>
 
-      <p>Terakhir, dan ini yang sering terlupa: ajari anak berani bilang kalau sakit. Sebagian anak memilih diam karena malu atau takut merepotkan. Tegaskan bahwa melapor ke musyrif/musyrifah saat badan tidak enak itu tindakan yang benar, bukan tanda cengeng.</p>
+      <p>Satu hal yang sering terlupa: ajari anak berani bilang kalau sakit. Sebagian anak memilih diam karena malu atau takut merepotkan. Tegaskan bahwa melapor ke musyrif/musyrifah saat badan tidak enak itu tindakan yang benar, bukan tanda cengeng.</p>
 
-      <h3>Peran Orang Tua</h3>
+      <h3>Peran orang tua</h3>
       <ul>
       <li>Beri tahu pesantren bila anak punya alergi, asma, atau kondisi lain yang perlu diperhatikan. Surat keterangan sehat dari dokter juga membantu.</li>
       <li>Bekali obat pribadi dengan aturan pakai yang jelas, dan titipkan ke pengurus bila anak harus minum obat rutin.</li>
@@ -472,10 +472,10 @@ export const articles: Article[] = [
       <li>Tetap tenang kalau anak sakit ringan. Batuk atau pilek itu biasa. Komunikasikan dengan musyrif/musyrifah lalu percayakan penanganannya. Bila sakitnya berat atau tidak kunjung membaik, segera atur penanganan medis bersama pihak pesantren.</li>
       </ul>
 
-      <h3>Ikhtiar, Lalu Tawakal</h3>
+      <h3>Ikhtiar, lalu tawakal</h3>
       <p>Menjaga kesehatan itu ikhtiar. Kesembuhan tetap datang dari Allah. Ajak anak mensyukuri nikmat sehat, karena nikmat ini sering baru terasa mahal ketika hilang.</p>
 
-      <h3>Kesehatan Santri di PTQ Amsa001</h3>
+      <h3>Kesehatan santri di PTQ Amsa001</h3>
       <p>Di PTQ Amsa001, santri makan tiga kali sehari dan pakaiannya dicuci lewat layanan laundry, jadi urusan makan dan baju bersih lebih terjaga. Air minumnya air ber-pH 8 ke atas. Lingkungan pesantren di Gadog, Megamendung, sejuk dan asri, dengan fasilitas olahraga seperti gym, lapangan futsal, basket, voli, badminton, sepak takraw, dan tenis meja. Energi santri juga tersalurkan lewat ekstrakurikuler seperti beladiri, panahan, futsal, dan pramuka. Para asatidz tinggal di lingkungan pesantren dan mengawasi santri selama 24 jam.</p>
 
       <p>Mau tahu lebih banyak tentang fasilitas dan keseharian santri? Silakan baca halaman <a href="/faq">FAQ</a> atau jadwalkan kunjungan ke pesantren. Semoga Allah menjaga kesehatan anak-anak kita.</p>
@@ -485,7 +485,7 @@ export const articles: Article[] = [
     image: '/artikel/Artikel-9.jpg',
     author: 'HB',
     publishedAt: '2026-11-05',
-    updatedAt: '2026-11-18',
+    updatedAt: '2026-11-19',
     category: 'Kehidupan Santri',
     tags: ['kesehatan santri', 'kehidupan santri', 'kemandirian', 'tips orang tua']
   },
@@ -497,16 +497,16 @@ export const articles: Article[] = [
     content: `
       <p><em>"Anak saya baru lulus SD, sudah siap mondok belum, ya?"</em> Pertanyaan ini sering saya dengar, terutama menjelang musim pendaftaran santri baru. Ada keluarga yang memondokkan anak sejak SD, ada juga yang menunggu sampai SMP atau SMA.</p>
 
-      <p>Usia memang perlu diperhatikan. Tapi dari yang saya lihat, <strong>kesiapan anak lebih menentukan daripada angka usianya.</strong> Dua anak yang sama-sama 12 tahun bisa berbeda jauh kesiapannya.</p>
+      <p>Usia memang perlu diperhatikan. Tapi dari yang saya lihat, kesiapan anak lebih menentukan daripada angka usianya. Dua anak yang sama-sama 12 tahun bisa berbeda jauh kesiapannya.</p>
 
-      <h3>Islam Mendidik Anak Secara Bertahap</h3>
+      <h3>Islam mendidik anak secara bertahap</h3>
       <p>Rasulullah ﷺ bersabda:</p>
 
       <blockquote>"Perintahkanlah anak-anak kalian untuk shalat ketika mereka berusia tujuh tahun..." (HR. Abu Dawud, dinilai hasan oleh para ulama hadits)</blockquote>
 
       <p>Pembiasaan ibadah dimulai jauh sebelum anak baligh. Dalam hadits yang sama, Nabi ﷺ juga memerintahkan agar tempat tidur anak-anak dipisahkan ketika mereka berusia sepuluh tahun. Langkah demi langkah seperti ini yang nantinya menjadi bekal ketika anak mulai hidup lebih mandiri, termasuk saat mondok.</p>
 
-      <h3>Tanda-Tanda Anak Sudah Siap</h3>
+      <h3>Tanda-tanda anak sudah siap</h3>
       <p>Yang paling awal: anak mau, atau setidaknya terbuka diajak bicara soal mondok. Ia tidak harus langsung bersemangat, asal tidak merasa dipaksa. Mondok yang dimulai dengan keterpaksaan biasanya lebih berat dijalani.</p>
 
       <p>Tanda-tanda lainnya bisa Ayah dan Bunda amati di rumah:</p>
@@ -521,12 +521,12 @@ export const articles: Article[] = [
 
       <p>Tidak semuanya harus sempurna. Kalau sebagian besar sudah tampak, insya Allah sisanya tumbuh di pesantren dengan pendampingan yang baik.</p>
 
-      <h3>Kalau Anak Masih Perlu Waktu</h3>
+      <h3>Kalau anak masih perlu waktu</h3>
       <p>Ada beberapa keadaan yang menandakan anak perlu persiapan lebih lama. Misalnya anak menolak keras dan belum mau diajak bicara sama sekali, masih sangat bergantung pada orang tua untuk urusan sehari-hari, atau punya kondisi kesehatan khusus yang belum tertangani.</p>
 
       <p>Satu lagi yang perlu hati-hati: memilih mondok sebagai hukuman atas kenakalan anak. Anak yang merasa "dibuang" ke pesantren akan sulit menerima lingkungan barunya. Pesantren itu tempat menuntut ilmu, bukan tempat hukuman.</p>
 
-      <h3>Menyiapkan Anak Pelan-Pelan</h3>
+      <h3>Menyiapkan anak pelan-pelan</h3>
       <ol>
       <li>Ajak anak berkunjung ke pesantren. Melihat langsung asrama, masjid, dan kegiatan santri membuat bayangannya lebih nyata dan tidak menakutkan.</li>
       <li>Latih kemandirian dari sekarang lewat tanggung jawab kecil di rumah, seperti menyiapkan bajunya sendiri dan merapikan kamar.</li>
@@ -534,16 +534,16 @@ export const articles: Article[] = [
       <li>Libatkan anak dalam keputusan. Dengarkan kekhawatirannya dan jawab dengan jujur.</li>
       </ol>
 
-      <p>Tips lebih lengkapnya ada di artikel <a href="/artikel/tips-menyiapkan-mental-anak-masuk-pesantren">Tips Menyiapkan Mental Anak Sebelum Masuk Pesantren</a>.</p>
+      <p>Tips lebih lengkapnya ada di artikel <a href="/artikel/tips-menyiapkan-mental-anak-masuk-pesantren">Cara Menyiapkan Mental Anak Sebelum Mondok di Pesantren</a>.</p>
 
-      <h3>Orang Tua Juga Perlu Siap</h3>
+      <h3>Orang tua juga perlu siap</h3>
       <p>Sering kali yang paling berat justru orang tuanya. Melepas anak untuk menuntut ilmu butuh keikhlasan dan doa. Al-Qur'an mengabadikan doa Nabi Ibrahim 'alaihissalam ketika menempatkan keluarganya di dekat Baitullah:</p>
 
       <blockquote>"Ya Tuhan kami, sesungguhnya aku telah menempatkan sebagian keturunanku di lembah yang tidak mempunyai tanam-tanaman di dekat rumah-Mu (Baitullah) yang dihormati, ya Tuhan kami, (yang demikian itu) agar mereka melaksanakan salat..." (QS. Ibrahim: 37)</blockquote>
 
       <p>Nabi Ibrahim tidak sekadar melepas. Beliau juga mendoakan. Begitu pula orang tua santri: mengantar anak ke tempat ilmu, lalu menitipkannya kepada Allah di setiap doa.</p>
 
-      <h3>Usia Santri Baru di PTQ Amsa001</h3>
+      <h3>Usia santri baru di PTQ Amsa001</h3>
       <p>PTQ Amsa001 menerima calon santri putra dan putri berusia 11–15 tahun, lulusan SD/MI atau SMP/MTs, yang mampu membaca Al-Qur'an dengan baik dan benar. Saat tes masuk, calon santri juga mengikuti tes <em>Multiple Intelligence</em> (MI) untuk mengenali bakat dan gaya belajarnya, supaya pendampingan di pesantren lebih tepat. Selama masa adaptasi, santri baru didampingi musyrif/musyrifah dan kakak kelas.</p>
 
       <p>Masih ragu apakah ananda sudah siap? Silakan berkunjung dan berbincang langsung dengan kami. Persyaratan lengkapnya ada di halaman <a href="/pendaftaran-santri-baru">Pendaftaran Santri Baru</a>.</p>
@@ -553,7 +553,7 @@ export const articles: Article[] = [
     image: '/artikel/Artikel-10.jpg',
     author: 'Bez',
     publishedAt: '2026-11-07',
-    updatedAt: '2026-11-18',
+    updatedAt: '2026-11-19',
     category: 'Parenting',
     tags: ['persiapan mondok', 'santri baru', 'tips orang tua', 'kemandirian']
   },
@@ -567,21 +567,21 @@ export const articles: Article[] = [
 
       <p>Sebagian orang tua mungkin bertanya, bukankah anak dikirim ke pesantren supaya pintar? Kenapa yang didahulukan malah adab?</p>
 
-      <h3>Yang Dimaksud dengan Adab</h3>
+      <h3>Yang dimaksud dengan adab</h3>
       <p>Adab adalah sikap dan perilaku yang pantas, yang lahir dari hati yang tahu menempatkan sesuatu pada tempatnya. Wujudnya macam-macam: cara berbicara, cara duduk di majelis ilmu, cara memperlakukan mushaf dan kitab, cara menghormati guru dan menyayangi teman.</p>
 
       <p>Akhlak yang mulia bahkan menjadi salah satu tujuan diutusnya Rasulullah ﷺ. Beliau bersabda:</p>
 
       <blockquote>"Sesungguhnya aku diutus untuk menyempurnakan akhlak yang baik." (HR. Ahmad dan Al-Bukhari dalam Al-Adab Al-Mufrad)</blockquote>
 
-      <h3>Kenapa Didahulukan</h3>
+      <h3>Kenapa didahulukan</h3>
       <p>Ilmu lebih mudah masuk ke hati yang rendah hati. Murid yang menghormati gurunya mau mendengarkan sungguh-sungguh, mau dikoreksi, dan tidak merasa paling tahu. Di kelas, perbedaannya terasa sekali antara santri yang duduk menyimak dengan santri yang sibuk membantah.</p>
 
       <p>Sebaliknya, kepintaran tanpa adab mudah berubah menjadi sombong. Suka meremehkan orang, berdebat bukan untuk mencari kebenaran tapi untuk menang.</p>
 
       <p>Adab juga menjaga keberkahan ilmu. Ilmu yang berkah itu yang bermanfaat, diamalkan, dan membuat pemiliknya makin dekat kepada Allah. Abdullah bin Al-Mubarak, ulama besar generasi tabi'ut tabi'in, pernah berkata, <em>"Kita lebih membutuhkan sedikit adab daripada banyak ilmu."</em> (Dinukil oleh Ibnul Qayyim dalam <em>Madarij As-Salikin</em>)</p>
 
-      <h3>Teladan dari Al-Qur'an, Hadits, dan Para Ulama</h3>
+      <h3>Teladan dari Al-Qur'an, hadits, dan para ulama</h3>
       <p>Lihat bagaimana Nabi Musa 'alaihissalam meminta izin kepada Khidir. Seorang nabi yang mulia, ketika hendak belajar kepada hamba Allah yang saleh, tetap meminta dengan santun:</p>
 
       <blockquote>"Musa berkata kepadanya, 'Bolehkah aku mengikutimu agar engkau mengajarkan kepadaku (ilmu yang benar) yang telah diajarkan kepadamu (untuk menjadi) petunjuk?'" (QS. Al-Kahf: 66)</blockquote>
@@ -590,7 +590,7 @@ export const articles: Article[] = [
 
       <p>Kisah yang paling sering saya ceritakan ke santri adalah pesan ibunda Imam Malik. Ketika Imam Malik masih kecil, ibunya memakaikan sorban di kepalanya lalu berpesan, <em>"Pergilah kepada Rabi'ah, pelajarilah adabnya sebelum ilmunya."</em> Rabi'ah adalah salah satu guru besar di Madinah pada masa itu. Kisah ini dicatat oleh Al-Qadhi 'Iyadh dalam <em>Tartib Al-Madarik</em>. Anak kecil itu kemudian tumbuh menjadi ulama besar Madinah, penulis <em>Al-Muwaththa'</em>, dan guru Imam Syafi'i.</p>
 
-      <h3>Seperti Apa Adab Santri Sehari-hari?</h3>
+      <h3>Seperti apa adab santri sehari-hari?</h3>
       <ul>
       <li>Datang ke majelis ilmu tepat waktu, berpakaian rapi, dan dalam keadaan suci.</li>
       <li>Duduk dengan sopan dan menyimak saat guru menjelaskan, tanpa memotong pembicaraan.</li>
@@ -601,7 +601,7 @@ export const articles: Article[] = [
       <li>Menjaga kebersihan diri, kamar, dan lingkungan pesantren.</li>
       </ul>
 
-      <h3>Adab Dimulai dari Rumah</h3>
+      <h3>Adab dimulai dari rumah</h3>
       <p>Pesantren melanjutkan pendidikan adab, tapi bahannya pertama kali disiapkan di rumah. Anak lebih banyak meniru apa yang ia lihat daripada apa yang ia dengar, jadi teladan orang tua paling berpengaruh. Biasakan kata-kata baik di rumah: salam, tolong, maaf, terima kasih. Pujilah perilakunya, tidak hanya nilainya, misalnya saat ia jujur, sopan, atau mau mengalah.</p>
 
       <p>Ada satu hal yang ingin saya titipkan khusus. <strong>Jangan merendahkan guru di depan anak.</strong> Kalau ada keberatan terhadap pesantren atau guru, sampaikan langsung kepada pihak pesantren. Rasa hormat anak kepada gurunya ikut menentukan berkah ilmunya, dan rasa hormat itu mudah runtuh oleh satu komentar orang tua di meja makan.</p>
@@ -609,14 +609,14 @@ export const articles: Article[] = [
       <h3>Adab di PTQ Amsa001</h3>
       <p>Visi PTQ Amsa001 adalah mencetak generasi Qur'ani yang berakhlak mulia, berprestasi, dan bermanfaat bagi umat. Salah satu misinya membentuk karakter santri yang berakhlakul karimah sesuai tuntunan Al-Qur'an dan As-Sunnah. Nilai Qur'ani, akhlak mulia, disiplin, dan berprestasi menjadi pegangan santri sehari-hari, dari majelis ilmu sampai kehidupan di asrama.</p>
 
-      <p>Visi dan misi lengkapnya ada di halaman <a href="/visi-misi">Visi dan Misi</a>. Soal adab dalam keseharian asrama, baca juga <a href="/artikel/membangun-karakter-mandiri-budaya-antre-gotong-royong">Membangun Karakter Mandiri Melalui Budaya Antre dan Gotong Royong</a>. Semoga Allah mengaruniakan kepada anak-anak kita ilmu yang bermanfaat dan adab yang indah.</p>
+      <p>Visi dan misi lengkapnya ada di halaman <a href="/visi-misi">Visi dan Misi</a>. Soal adab dalam keseharian asrama, baca juga <a href="/artikel/membangun-karakter-mandiri-budaya-antre-gotong-royong">Belajar Mandiri di Pesantren lewat Antre dan Kerja Bakti</a>. Semoga Allah mengaruniakan kepada anak-anak kita ilmu yang bermanfaat dan adab yang indah.</p>
 
       <p><em>Foto: Wahyu / Pexels</em></p>
     `,
     image: '/artikel/Artikel-11.jpg',
     author: 'Raihan',
     publishedAt: '2026-11-12',
-    updatedAt: '2026-11-18',
+    updatedAt: '2026-11-19',
     category: 'Pendidikan',
     tags: ['adab menuntut ilmu', 'pendidikan karakter', 'kisah teladan', 'pendidikan islam']
   },
@@ -628,7 +628,7 @@ export const articles: Article[] = [
     content: `
       <p>Banyak orang tua ingin anaknya cepat menambah hafalan. Itu wajar, karena menghafal Al-Qur'an cita-cita yang mulia. Tapi hampir semua guru Al-Qur'an akan memberi nasihat yang sama: <strong>betulkan bacaannya dulu, baru perbanyak hafalannya.</strong> Proses membetulkan bacaan inilah yang disebut <em>tahsin</em>.</p>
 
-      <h3>Sekilas tentang Tahsin</h3>
+      <h3>Sekilas tentang tahsin</h3>
       <p><em>Tahsin</em> berasal dari bahasa Arab yang artinya memperbaiki atau memperindah. Dalam belajar Al-Qur'an, tahsin berarti memperbaiki bacaan supaya sesuai kaidah tajwid. Yang diperbaiki antara lain:</p>
       <ul>
       <li>makharijul huruf, yaitu tempat keluarnya huruf;</li>
@@ -641,14 +641,14 @@ export const articles: Article[] = [
 
       <blockquote>"...dan bacalah Al-Qur'an itu dengan perlahan-lahan (tartil)." (QS. Al-Muzzammil: 4)</blockquote>
 
-      <h3>Hafalan Merekam Bacaan Apa Adanya</h3>
+      <h3>Hafalan merekam bacaan apa adanya</h3>
       <p>Apa yang dihafal akan diulang ribuan kali, saat murajaah maupun saat shalat. Kalau bacaannya keliru sejak awal, kekeliruan itu ikut tertanam dan makin sulit dicabut. Dari pengalaman mengajar, membetulkan hafalan yang terlanjur salah sering lebih berat daripada belajar benar dari awal.</p>
 
       <p>Ada alasan yang lebih serius: salah ucap bisa mengubah makna. Dalam bahasa Arab, beda satu huruf bisa beda arti. <em>Qalb</em> (قلب) berarti hati, sedangkan <em>kalb</em> (كلب) berarti anjing. <em>'Aliim</em> (عليم) berarti Maha Mengetahui, sedangkan <em>aliim</em> (أليم) berarti pedih. Karena itu Imam Ibnul Jazari, dalam matan tajwidnya yang terkenal, menulis bahwa menerapkan tajwid adalah keharusan, dan siapa yang tidak memperbaiki bacaan Al-Qur'annya berdosa. Para ulama menjelaskan, yang paling wajib dihindari adalah kesalahan yang jelas dan dapat mengubah makna.</p>
 
       <p>Bacaan yang sudah benar juga memudahkan setoran. Guru bisa fokus menyimak kelancaran hafalan, tidak terus-menerus berhenti untuk membetulkan huruf. Anak pun lebih percaya diri. Dan anak yang bacaannya bagus biasanya lebih menikmati Al-Qur'an. Rasa nikmat itu yang membuatnya mau terus menghafal.</p>
 
-      <h3>Kesalahan yang Sering Muncul pada Anak</h3>
+      <h3>Kesalahan yang sering muncul pada anak</h3>
       <ul>
       <li>Huruf yang bunyinya mirip tertukar, misalnya ح dengan ه, ع dengan ء, ث dengan س, ذ dengan ز, serta ق dengan ك.</li>
       <li>Panjang-pendek tidak konsisten. Bacaan mad dipanjangkan di satu tempat, dipendekkan di tempat lain.</li>
@@ -657,19 +657,19 @@ export const articles: Article[] = [
       </ul>
       <p>Kesalahan seperti ini wajar saat belajar. Justru itu sebabnya tahsin didahulukan, supaya kesalahan ketahuan dan dibetulkan sebelum ikut terhafal.</p>
 
-      <h3>Harus Belajar Langsung kepada Guru</h3>
+      <h3>Harus belajar langsung kepada guru</h3>
       <p>Al-Qur'an diajarkan dengan cara <em>talaqqi</em>: guru membaca, murid menirukan, guru membetulkan. Cara ini sudah berjalan sejak masa Nabi ﷺ. Pada setiap malam di bulan Ramadhan, Malaikat Jibril menemui Rasulullah ﷺ untuk bertadarus Al-Qur'an bersama beliau. (HR. Bukhari)</p>
 
       <p>Jadi tahsin tidak cukup dengan menonton video. Anak perlu guru yang menyimak bacaannya langsung dan menunjukkan di mana salahnya.</p>
 
-      <h3>Apakah Harus Menunggu Bacaan Sempurna?</h3>
+      <h3>Apakah harus menunggu bacaan sempurna?</h3>
       <p>Tidak. Tahsin dan tahfidz bisa berjalan bersamaan. Anak yang masih memperbaiki bacaan tetap boleh menghafal surah-surah pendek, asal setiap hafalannya disimak dan dibetulkan guru. Yang perlu dihindari adalah mengejar jumlah hafalan sementara bacaan dasarnya belum benar.</p>
 
       <p>Untuk anak yang masih terbata-bata, ada kabar gembira dari Rasulullah ﷺ:</p>
 
       <blockquote>"Orang yang mahir membaca Al-Qur'an bersama para malaikat yang mulia lagi taat. Adapun orang yang membaca Al-Qur'an dengan terbata-bata dan merasa kesulitan, ia mendapat dua pahala." (HR. Muslim)</blockquote>
 
-      <h3>Yang Bisa Dilakukan Orang Tua</h3>
+      <h3>Yang bisa dilakukan orang tua</h3>
       <ul>
       <li>Carikan guru yang mumpuni dan rutin menyimak bacaan anak.</li>
       <li>Perdengarkan murattal dari qari yang bacaannya baik dan tartil, supaya telinga anak terbiasa dengan bacaan yang benar.</li>
@@ -678,10 +678,10 @@ export const articles: Article[] = [
       <li>Hargai kemajuan kecil, misalnya saat anak akhirnya bisa mengucapkan satu huruf yang tadinya sulit.</li>
       </ul>
 
-      <h3>Tahsin dan Tahfidz di PTQ Amsa001</h3>
+      <h3>Tahsin dan tahfidz di PTQ Amsa001</h3>
       <p>Di PTQ Amsa001, bacaan Al-Qur'an calon santri diuji saat tes masuk, karena bacaan adalah dasar hafalan. Target hafalannya 1 juz per tahun, dengan fokus pada kualitas bacaan dan pemahaman makna, bukan kejar banyak. Setiap hari santri menyetorkan hafalan kepada ustadz/ustadzah, lalu mengulangnya dalam murajaah terjadwal bersama musyrif/musyrifah. Dengan begitu bacaan dan hafalannya terus disimak dan dibetulkan.</p>
 
-      <p>Ingin tahu beda menghafal dan memahami Al-Qur'an? Baca juga <a href="/artikel/beda-tahfidz-dan-tadabbur">Beda Tahfidz dan Tadabbur: Mengapa Santri Perlu Keduanya</a>. Informasi pendaftaran ada di halaman <a href="/pendaftaran-santri-baru">Pendaftaran Santri Baru</a>.</p>
+      <p>Ingin tahu beda menghafal dan memahami Al-Qur'an? Baca juga <a href="/artikel/beda-tahfidz-dan-tadabbur">Beda Tahfidz dan Tadabbur, dan Kenapa Santri Butuh Keduanya</a>. Informasi pendaftaran ada di halaman <a href="/pendaftaran-santri-baru">Pendaftaran Santri Baru</a>.</p>
 
       <p><em>Foto: Qamar Rehman / Pexels</em></p>
     `,
@@ -701,14 +701,14 @@ export const articles: Article[] = [
 
       <p>Dalam bahasa agama, ikatan seperti ini disebut <em>ukhuwah</em>, persaudaraan yang diikat oleh iman.</p>
 
-      <h3>Persaudaraan yang Disebut dalam Al-Qur'an</h3>
+      <h3>Persaudaraan yang disebut dalam Al-Qur'an</h3>
       <p>Allah SWT berfirman:</p>
 
       <blockquote>"Sesungguhnya orang-orang mukmin itu bersaudara, karena itu damaikanlah antara kedua saudaramu (yang berselisih) dan bertakwalah kepada Allah agar kamu mendapat rahmat." (QS. Al-Hujurat: 10)</blockquote>
 
       <p>Akrab saja belum tentu ukhuwah. Ukhuwah artinya peduli, menolong dalam kebaikan, dan menjaga saudaranya seperti menjaga diri sendiri. Rasulullah ﷺ bersabda, <em>"Tidak sempurna iman salah seorang di antara kalian hingga ia mencintai untuk saudaranya apa yang ia cintai untuk dirinya sendiri."</em> (HR. Bukhari dan Muslim)</p>
 
-      <h3>Teman yang Ikut Menjaga Hafalan</h3>
+      <h3>Teman yang ikut menjaga hafalan</h3>
       <p>Di asrama, peran teman terasa sekali bagi santri yang sedang menghafal.</p>
       <ul>
       <li>Sebelum setoran ke ustadz, santri biasanya saling menyimak dan membetulkan hafalan temannya.</li>
@@ -717,19 +717,19 @@ export const articles: Article[] = [
       <li>Melihat teman rajin, santri ikut terdorong. Allah SWT berfirman, <em>"...Maka berlomba-lombalah kamu dalam kebaikan..."</em> (QS. Al-Baqarah: 148)</li>
       </ul>
 
-      <h3>Lingkungan Menentukan Siapa Teman Anak</h3>
+      <h3>Lingkungan menentukan siapa teman anak</h3>
       <p>Teman ikut membentuk kepribadian. Rasulullah ﷺ memberi perumpamaan yang mudah dipahami anak-anak:</p>
 
       <blockquote>"Perumpamaan teman yang baik dan teman yang buruk adalah seperti penjual minyak wangi dan pandai besi. Penjual minyak wangi bisa memberimu minyak wangi, atau engkau membeli darinya, atau setidaknya engkau mendapat bau harum darinya. Adapun pandai besi bisa membakar pakaianmu, atau setidaknya engkau mendapat bau tidak sedap darinya." (HR. Bukhari dan Muslim)</blockquote>
 
       <p>Di pesantren, anak dikelilingi teman yang sama-sama belajar Al-Qur'an dan menjaga shalat. Bagi kami, ini salah satu nikmat terbesar dari mondok.</p>
 
-      <h3>Belajar Mengalah, Memaafkan, dan Berdamai</h3>
+      <h3>Belajar mengalah, memaafkan, dan berdamai</h3>
       <p>Hidup bersama mengajarkan hal-hal yang sulit didapat dari buku: berbagi, mengalah, memaafkan, menahan diri, dan peka pada kesulitan orang lain. Perselisihan kecil pasti ada. Justru di situ santri belajar menyelesaikan masalah dengan baik. Mendengarkan, meminta maaf, lalu berdamai.</p>
 
       <p>Tapi ukhuwah tidak berarti membiarkan perilaku buruk. Mengejek, mengucilkan, atau menyakiti teman bukan candaan biasa. Ajarkan anak untuk tidak melakukannya, dan untuk <strong>segera melapor kepada musyrif/musyrifah</strong> bila ia atau temannya diperlakukan seperti itu.</p>
 
-      <h3>Kebiasaan Kecil yang Merawat Persaudaraan</h3>
+      <h3>Kebiasaan kecil yang merawat persaudaraan</h3>
       <p>Ukhuwah tumbuh dari hal-hal kecil yang dilakukan terus-menerus. Sebagian diajarkan langsung oleh Rasulullah ﷺ.</p>
 
       <p>Salah satunya menebarkan salam. Rasulullah ﷺ bersabda, <em>"Maukah aku tunjukkan kepada kalian sesuatu yang jika kalian lakukan, kalian akan saling mencintai? Sebarkanlah salam di antara kalian."</em> (HR. Muslim)</p>
@@ -738,17 +738,17 @@ export const articles: Article[] = [
 
       <p>Sisanya sederhana. Menjenguk teman yang sakit dan membantunya mengejar pelajaran yang tertinggal. Meminjamkan alat tulis. Berbagi camilan kiriman dari rumah.</p>
 
-      <h3>Yang Bisa Dilakukan Orang Tua</h3>
+      <h3>Yang bisa dilakukan orang tua</h3>
       <p>Saat menelepon atau menjenguk, tanyakan tentang teman-temannya. Siapa yang paling dekat, apa yang mereka kerjakan bersama, siapa yang suka membantunya murajaah. Pertanyaan seperti ini sering membuka cerita yang tidak keluar kalau kita hanya bertanya soal pelajaran.</p>
 
       <p>Untuk perselisihan ringan, tidak perlu langsung turun tangan. Dengarkan ceritanya, lalu beri anak kesempatan menyelesaikannya sendiri. Lain halnya bila ia bercerita tentang perlakuan yang menyakitkan atau terjadi berulang kali. Yang seperti itu segera sampaikan kepada pihak pesantren.</p>
 
       <p>Satu lagi: kenali sesama walisantri. Persaudaraan anak-anak biasanya makin erat kalau orang tuanya juga saling kenal.</p>
 
-      <h3>Persahabatan yang Dinaungi Allah</h3>
+      <h3>Persahabatan yang dinaungi Allah</h3>
       <p>Rasulullah ﷺ menyebutkan tujuh golongan yang akan dinaungi Allah pada hari ketika tidak ada naungan selain naungan-Nya. Salah satunya adalah <em>"dua orang yang saling mencintai karena Allah, mereka berkumpul karena-Nya dan berpisah karena-Nya."</em> (HR. Bukhari dan Muslim). Mudah-mudahan persahabatan anak-anak kita di pondok termasuk yang seperti itu.</p>
 
-      <h3>Kebersamaan Santri di PTQ Amsa001</h3>
+      <h3>Kebersamaan santri di PTQ Amsa001</h3>
       <p>Di PTQ Amsa001, santri baru didampingi musyrif/musyrifah dan kakak kelas sejak masa adaptasi. Kebersamaan juga tumbuh di lapangan dan di kegiatan ekstrakurikuler seperti pramuka, beladiri, futsal, panahan, dan khitobah. Lewat pramuka, santri kami pernah mewakili Indonesia di World Moslem Student Jamboree. Orang tua pun saling terhubung lewat grup WhatsApp walisantri.</p>
 
       <p>Kalau ananda masih belajar menyesuaikan diri dengan teman-teman barunya, tulisan kami tentang <a href="/artikel/anak-menangis-ingin-pulang-dari-pondok">anak yang menangis ingin pulang dari pondok</a> mungkin bisa membantu. Semoga Allah mengikat hati anak-anak kita dalam persaudaraan yang tulus.</p>
@@ -772,14 +772,14 @@ export const articles: Article[] = [
       <h3>Sekilas tentang PTQ Amsa001</h3>
       <p>PTQ Amsa001 berdiri tahun 2021 di Gadog, Megamendung, Kabupaten Bogor, dan menerima santri putra maupun putri. Saat ini ada sekitar 80 santri. Jenjangnya setingkat SMP/MTs sampai SMA/MA melalui program Mu'adalah Mu'allimien yang ijazahnya diakui Kementerian Agama. Kurikulumnya memadukan kurikulum Gontor dan Kurikulum Merdeka, ditambah program tahfidz dan tadabbur Al-Qur'an. Cerita lengkapnya ada di halaman <a href="/tentang-pesantren">Tentang Pesantren</a>.</p>
 
-      <h3>Jadwal Pendaftaran</h3>
+      <h3>Jadwal pendaftaran</h3>
       <ul>
       <li>Gelombang 1: Desember–Februari</li>
       <li>Gelombang 2: Maret–April</li>
       <li>Gelombang 3: Mei–Juni</li>
       </ul>
 
-      <h3>Syarat Pendaftaran</h3>
+      <h3>Syarat pendaftaran</h3>
       <ul>
       <li>Muslim/muslimah, berusia 11–15 tahun</li>
       <li>Berijazah SD/MI atau SMP/MTs</li>
@@ -788,7 +788,7 @@ export const articles: Article[] = [
       <li>Punya kemauan untuk menuntut ilmu, menghafal Al-Qur'an, dan belajar</li>
       </ul>
 
-      <h3>Dokumen yang Perlu Disiapkan</h3>
+      <h3>Dokumen yang perlu disiapkan</h3>
       <ul>
       <li>Fotokopi Kartu Keluarga (KK)</li>
       <li>Fotokopi Akta Kelahiran</li>
@@ -797,7 +797,7 @@ export const articles: Article[] = [
       <li>Surat keterangan sehat dari dokter (opsional)</li>
       </ul>
 
-      <h3>Alur Pendaftaran</h3>
+      <h3>Alur pendaftaran</h3>
       <p>Ayah dan Bunda bisa mendaftar secara online atau datang langsung ke pesantren. Urutannya begini:</p>
       <ol>
       <li>Isi formulir pendaftaran, lewat <a href="/pendaftaran-santri-baru#formulir">formulir online PTQ Amsa001</a> atau langsung di pesantren.</li>
@@ -807,7 +807,7 @@ export const articles: Article[] = [
       <li>Bila diterima, santri bersiap masuk pesantren. Daftar ulang tidak dipungut biaya.</li>
       </ol>
 
-      <h3>Materi Tes Masuk</h3>
+      <h3>Materi tes masuk</h3>
       <p>Tes masuk dipakai untuk mengenal kemampuan dan potensi calon santri. Materinya:</p>
       <ul>
       <li>Bacaan Al-Qur'an</li>
@@ -819,7 +819,7 @@ export const articles: Article[] = [
 
       <p>Tes MI membantu kami mengenali jenis kecerdasan dan gaya belajar tiap anak, misalnya linguistik, logika-matematika, visual-spasial, kinestetik, atau interpersonal, supaya bimbingannya lebih pas. Penjelasannya ada di halaman <a href="/tes-bakat">Tes MI</a>.</p>
 
-      <h3>Rincian Biaya</h3>
+      <h3>Rincian biaya</h3>
       <p>Rincian di bawah ini berlaku saat artikel ini terbit.</p>
 
       <p>Biaya awal:</p>
@@ -839,18 +839,18 @@ export const articles: Article[] = [
 
       <p>Daftar ulang bebas biaya. Untuk anak yatim dan dhuafa ada <a href="/beasiswa">program beasiswa</a> berupa potongan SPP 50% dan bebas wakaf pembangunan; detail persyaratannya bisa ditanyakan ke admin. Keringanan lain bisa dibicarakan langsung dengan kyai saat berkunjung ke pesantren. Rincian biaya terbaru selalu kami perbarui di halaman <a href="/faq">FAQ</a>.</p>
 
-      <h3>Survei Lokasi</h3>
+      <h3>Survei lokasi</h3>
       <p>Survei tidak wajib, tapi kami anjurkan. Ayah, Bunda, dan calon santri bisa melihat sendiri asrama, kelas, dan suasana pesantren sebelum memutuskan. Kunjungan dibuka setiap hari pada jam kerja. Hubungi admin dulu untuk mengatur jadwal.</p>
 
       <p><strong>Alamat:</strong> <a href="https://maps.app.goo.gl/wRXtbTF7QazFSKWH6" target="_blank" rel="noopener noreferrer">Jl. Cikopo Selatan (Pasirmuncang), Gg. Yulias, Desa Gadog, Kec. Megamendung, Kab. Bogor, Jawa Barat</a>. Dari Jakarta, keluar tol Puncak Gadog (Vimala Hills), lalu belok kanan ke arah jalur alternatif Taman Safari Cisarua.</p>
 
-      <h3>Kontak Pendaftaran</h3>
+      <h3>Kontak pendaftaran</h3>
       <ul>
       <li>WhatsApp: <a href="https://wa.me/6285692253516" target="_blank" rel="noopener noreferrer">+62 856-9225-3516</a></li>
       <li>Email: <a href="mailto:pesantrentaddaburquran@gmail.com">pesantrentaddaburquran@gmail.com</a></li>
       </ul>
 
-      <h3>Pertanyaan yang Sering Diajukan</h3>
+      <h3>Pertanyaan yang sering diajukan</h3>
       <p><em>Apakah ijazah PTQ Amsa001 diakui?</em> Ya. Program Mu'adalah Mu'allimien di PTQ Amsa001 setingkat SMP/MTs dan SMA/MA, dan ijazahnya diakui Kementerian Agama. Ijazah ini bisa dipakai untuk melanjutkan ke perguruan tinggi.</p>
 
       <p><em>Apakah santri boleh membawa HP?</em> Tidak. Santri tidak membawa HP atau gadget selama di pesantren supaya fokus belajar. Orang tua bisa berbicara dengan anak lewat telepon pesantren pada jadwal tertentu, dan kabar kegiatan dibagikan di grup WhatsApp walisantri.</p>
@@ -861,7 +861,7 @@ export const articles: Article[] = [
 
       <p>Pertanyaan lain bisa Ayah dan Bunda temukan di halaman <a href="/faq">FAQ</a>.</p>
 
-      <h3>Supaya Pendaftaran Lancar</h3>
+      <h3>Supaya pendaftaran lancar</h3>
       <p>Siapkan dokumen sejak awal, terutama fotokopi ijazah atau SKHUN. Ajak juga anak berdiskusi dan ikut survei, karena keputusan yang diambil bersama membuat anak lebih siap. Soal kesiapan ini kami bahas di tulisan tentang <a href="/artikel/usia-berapa-anak-siap-mondok">usia dan tanda anak siap mondok</a>.</p>
 
       <p>Sebelum tes, latih bacaan Al-Qur'an anak. Alasannya ada di tulisan <a href="/artikel/kenapa-tahsin-sebelum-menghafal-al-quran">kenapa tahsin didahulukan sebelum menghafal</a>. Untuk perlengkapan, <a href="/artikel/checklist-barang-bawaan-santri-baru">checklist barang bawaan santri baru</a> bisa dijadikan pegangan.</p>
@@ -884,14 +884,14 @@ export const articles: Article[] = [
     content: `
       <p><em>"Anak teman saya sudah hafal lima juz, kok anak saya baru satu juz?"</em> Pertanyaan seperti ini cukup sering saya dengar dari wali santri. Wajar saja. Banyak program tahfidz memasang target besar, dan orang tua jadi ikut bertanya: sebenarnya berapa target yang masuk akal untuk anak?</p>
 
-      <p>Jawabannya berbeda untuk tiap anak. Tapi ada satu pegangan yang dipakai banyak guru Al-Qur'an: <strong>hafalan yang baik adalah yang terjaga, bukan yang paling banyak.</strong></p>
+      <p>Jawabannya berbeda untuk tiap anak. Tapi ada satu pegangan yang dipakai banyak guru Al-Qur'an: hafalan yang baik adalah hafalan yang terjaga, walaupun jumlahnya belum banyak.</p>
 
-      <h3>Menambah Itu Cepat, Menjaga Itu Berat</h3>
+      <h3>Menambah itu cepat, menjaga itu berat</h3>
       <p>Menambah hafalan baru relatif cepat. Yang berat justru menjaganya. Setiap halaman baru berarti tambahan murajaah setiap hari. Kalau target menambah dipasang terlalu tinggi, waktu murajaah habis, lalu hafalan lama lepas satu per satu.</p>
 
       <p>Jadi saat menghitung target, hitung juga beban murajaahnya.</p>
 
-      <h3>Hal-hal yang Memengaruhi Target</h3>
+      <h3>Hal-hal yang memengaruhi target</h3>
       <p>Yang paling awal adalah kualitas bacaan. Anak yang bacaannya sudah benar biasanya lebih lancar menghafal. Anak yang masih belajar tahsin butuh waktu untuk memperbaiki bacaannya dulu.</p>
 
       <p>Usia juga berpengaruh. Anak SD umumnya cocok dengan porsi kecil tapi sering, sedangkan anak SMP biasanya sudah bisa fokus lebih lama.</p>
@@ -900,7 +900,7 @@ export const articles: Article[] = [
 
       <p>Setoran yang rutin disimak guru membuat hafalan lebih kuat, dan murajaah yang konsisten menentukan apakah hafalan itu bertahan. Terakhir, motivasi. Anak yang menghafal karena cinta bertahan lebih lama daripada anak yang menghafal karena takut.</p>
 
-      <h3>Ziyadah dan Dua Macam Murajaah</h3>
+      <h3>Ziyadah dan dua macam murajaah</h3>
       <p>Di banyak program tahfidz, waktu menghafal dibagi menjadi tiga bagian:</p>
       <ol>
       <li><em>Ziyadah</em>, yaitu menambah hafalan baru.</li>
@@ -909,17 +909,17 @@ export const articles: Article[] = [
       </ol>
       <p>Target bisa disebut realistis kalau masih menyisakan waktu cukup untuk dua jenis murajaah itu. Kalau hampir semua waktu habis untuk ziyadah, itu tanda targetnya perlu diturunkan.</p>
 
-      <h3>Sedikit, Asal Rutin</h3>
+      <h3>Sedikit, asal rutin</h3>
       <p>Rasulullah ﷺ bersabda:</p>
 
       <blockquote>"Amalan yang paling dicintai Allah adalah yang paling rutin dikerjakan, meskipun sedikit." (HR. Bukhari dan Muslim)</blockquote>
 
       <p>Lima baris yang dihafal dengan mantap setiap hari lebih bernilai daripada satu halaman yang dipaksakan lalu lupa. Allah pun tidak membebani hamba-Nya di luar kemampuan: <em>"Allah tidak membebani seseorang melainkan sesuai dengan kesanggupannya."</em> (QS. Al-Baqarah: 286)</p>
 
-      <h3>Para Sahabat pun Tidak Terburu-buru</h3>
+      <h3>Para sahabat pun tidak terburu-buru</h3>
       <p>Para sahabat Nabi ﷺ mempelajari Al-Qur'an sambil memahami dan mengamalkannya. Imam Malik dalam <em>Al-Muwaththa'</em> menyebutkan riwayat bahwa Abdullah bin Umar radhiyallahu 'anhuma menghabiskan delapan tahun untuk mempelajari surah Al-Baqarah. Yang beliau kejar adalah ilmu dan amal di dalamnya, bukan kecepatan.</p>
 
-      <h3>Tanda Target Terlalu Tinggi</h3>
+      <h3>Tanda target terlalu tinggi</h3>
       <ul>
       <li>Hafalan baru cepat hilang dan sering tersendat saat disimak.</li>
       <li>Bacaan jadi tergesa-gesa dan tidak lagi tartil.</li>
@@ -927,7 +927,7 @@ export const articles: Article[] = [
       <li>Waktu murajaah selalu terlewat karena habis untuk menambah hafalan baru.</li>
       </ul>
 
-      <h3>Tanda Target Sudah Pas</h3>
+      <h3>Tanda target sudah pas</h3>
       <ul>
       <li>Anak lancar saat disimak, baik hafalan baru maupun hafalan lama.</li>
       <li>Anak bisa membaca hafalannya di dalam shalat.</li>
@@ -935,14 +935,14 @@ export const articles: Article[] = [
       <li>Anak mulai mengenal makna ayat-ayat yang ia hafal.</li>
       </ul>
 
-      <h3>Yang Bisa Ayah dan Bunda Lakukan</h3>
+      <h3>Yang bisa Ayah dan Bunda lakukan</h3>
       <p>Hindari membandingkan anak dengan anak lain. Ini memang tidak mudah, tapi setiap anak punya kemampuan dan waktunya sendiri.</p>
 
       <p>Coba ubah sedikit pertanyaan saat menelepon anak. Daripada <em>"Sudah berapa juz?"</em>, tanyakan <em>"Hafalanmu sudah lancar?"</em> Yang diukur kelancarannya, bukan hanya jumlahnya.</p>
 
-      <p>Kalau ragu soal target, bicarakan dengan guru. Ustadz atau ustadzah yang menyimak setiap hari paling tahu kemampuan anak. Dan setiap kali ada surah yang sudah lancar, syukuri bersama anak. Itu juga pencapaian.</p>
+      <p>Kalau ragu soal target, bicarakan dengan guru. Ustadz atau ustadzah yang menyimak setiap hari paling tahu kemampuan anak. Dan setiap kali ada surah yang sudah lancar, syukuri bersama anak, karena itu juga pencapaian.</p>
 
-      <h3>Target Hafalan di PTQ Amsa001</h3>
+      <h3>Target hafalan di PTQ Amsa001</h3>
       <p>Di PTQ Amsa001, target hafalan kami 1 juz per tahun. Kami lebih mementingkan kualitas hafalan dan pemahaman maknanya daripada jumlah. Setiap hari santri menyetorkan hafalan kepada ustadz/ustadzah, lalu mengikuti murajaah terjadwal bersama musyrif/musyrifah, sambil menjalani pendidikan formal setingkat SMP sampai SMA.</p>
 
       <p>Pendekatan ini sejalan dengan semangat tadabbur yang kami tulis di artikel <a href="/artikel/beda-tahfidz-dan-tadabbur">tentang beda tahfidz dan tadabbur</a>. Semoga Allah menjadikan hafalan anak-anak kita kuat, terjaga, dan membawa berkah.</p>
@@ -969,15 +969,15 @@ export const articles: Article[] = [
 
       <p>Kabar baiknya, dengan sedikit rencana, liburan malah bisa jadi waktu yang menyenangkan untuk menguatkan hafalan bersama keluarga.</p>
 
-      <h3>Sepakati Rencananya di Awal Liburan</h3>
+      <h3>Sepakati rencananya di awal liburan</h3>
       <p>Ajak anak menyusun rencana murajaah sebelum pulang atau di hari pertama liburan. Kalau sempat, minta juga saran dari ustadz atau musyrif pembimbingnya.</p>
 
       <p>Fokusnya murajaah, bukan menambah hafalan baru. Yang sudah ada dijaga dulu. Target hariannya dibuat ringan dan jelas, misalnya beberapa halaman sehari sesuai jumlah hafalan anak. Waktunya juga tetap, misalnya setelah Subuh dan setelah Maghrib, supaya anak tidak perlu diingatkan terus.</p>
 
-      <h3>Tips Murajaah di Rumah</h3>
+      <h3>Tips murajaah di rumah</h3>
       <ul>
       <li>Bawa ritme pondok ke rumah. Anak sudah biasa bangun pagi dan murajaah setelah shalat. Pertahankan kebiasaan itu, meski porsinya lebih santai.</li>
-      <li><strong>Orang tua bisa jadi penyimak.</strong> Ayah dan Bunda tidak harus hafal Al-Qur'an untuk menyimak. Cukup buka mushaf dan ikuti bacaan anak. Anak merasa dihargai, dan orang tua ikut mendapat kebaikan dari mendengarkan Al-Qur'an.</li>
+      <li>Orang tua bisa jadi penyimak. Ayah dan Bunda tidak harus hafal Al-Qur'an untuk menyimak. Cukup buka mushaf dan ikuti bacaan anak. Anak merasa dihargai, dan orang tua ikut mendapat kebaikan dari mendengarkan Al-Qur'an.</li>
       <li>Dorong anak membaca surah yang ia hafal di dalam shalat, baik shalat wajib maupun shalat sunnah seperti tahajud dan dhuha. Ini cara murajaah yang paling alami.</li>
       <li>Adakan "setoran keluarga" kecil setelah Maghrib. Anak membaca hafalannya, adik-adiknya ikut mendengarkan atau membaca surah pendek yang mereka hafal.</li>
       <li>Sediakan buku kecil untuk mencatat halaman yang sudah dimurajaah setiap hari. Catatan ini bisa ditunjukkan kepada guru saat kembali ke pondok.</li>
@@ -985,7 +985,7 @@ export const articles: Article[] = [
       <li>Pujian, pelukan, atau hadiah kecil saat target tercapai jauh lebih manjur daripada omelan.</li>
       </ul>
 
-      <h3>Contoh Jadwal Murajaah Liburan</h3>
+      <h3>Contoh jadwal murajaah liburan</h3>
       <p>Setiap keluarga bisa menyesuaikan. Sebagai gambaran saja:</p>
       <ul>
       <li>Setelah Subuh, 20–30 menit: murajaah hafalan lama secara bergiliran.</li>
@@ -995,20 +995,20 @@ export const articles: Article[] = [
       </ul>
       <p>Jadwal sederhana yang menyenangkan lebih awet dijalani berminggu-minggu daripada jadwal padat yang cuma bertahan beberapa hari.</p>
 
-      <h3>Rumah yang Hidup dengan Al-Qur'an</h3>
+      <h3>Rumah yang hidup dengan Al-Qur'an</h3>
       <p>Rasulullah ﷺ bersabda:</p>
 
       <blockquote>"Janganlah kalian jadikan rumah-rumah kalian seperti kuburan. Sesungguhnya setan lari dari rumah yang di dalamnya dibacakan surah Al-Baqarah." (HR. Muslim)</blockquote>
 
       <p>Anak yang pulang membawa hafalan adalah kesempatan untuk menghidupkan rumah dengan bacaan Al-Qur'an. Suara murajaahnya bisa jadi pengingat bagi seisi rumah untuk ikut membaca.</p>
 
-      <h3>Tetap Sisakan Waktu untuk Istirahat</h3>
+      <h3>Tetap sisakan waktu untuk istirahat</h3>
       <p>Menjaga hafalan tidak berarti liburan penuh target yang menekan. Anak juga perlu istirahat, bermain, mengunjungi kerabat, dan membantu di rumah. Dengan begitu ia kembali ke pondok dengan hati segar dan hafalan yang tetap terjaga.</p>
 
-      <h3>Kalau Hafalan Terlanjur Melemah</h3>
+      <h3>Kalau hafalan terlanjur melemah</h3>
       <p>Jangan panik, apalagi memarahi anak. Mulai lagi dari surah atau juz yang paling sering ia baca, sedikit demi sedikit. Setelah kembali ke pondok, sampaikan kondisinya kepada musyrif atau ustadz pembimbing supaya anak bisa dibantu.</p>
 
-      <h3>Ritme Murajaah di PTQ Amsa001</h3>
+      <h3>Ritme murajaah di PTQ Amsa001</h3>
       <p>Di PTQ Amsa001, santri terbiasa setoran setiap hari kepada ustadz/ustadzah dan murajaah terjadwal bersama musyrif/musyrifah. Selama liburan, giliran orang tua yang ikut menjaga ritme itu di rumah. Kabar dan informasi dari pesantren tetap bisa diikuti lewat grup WhatsApp walisantri.</p>
 
       <p>Ingin tahu target hafalan yang sehat untuk anak? Silakan baca tulisan kami tentang <a href="/artikel/target-hafalan-realistis-anak-sd-smp">target hafalan yang realistis untuk anak SD dan SMP</a>. Selamat berlibur bersama keluarga.</p>
@@ -1031,16 +1031,16 @@ export const articles: Article[] = [
 
       <p>Gadget bukan musuh. Tapi tanpa aturan, ia bisa menghapus kebiasaan baik yang sudah susah payah dibangun di pondok.</p>
 
-      <h3>Kenapa Perlu Ada Aturan</h3>
+      <h3>Kenapa perlu ada aturan</h3>
       <p>Yang paling cepat terasa biasanya rutinitas ibadah dan murajaah. Waktu yang di pondok dipakai untuk murajaah, di rumah tergeser oleh tontonan dan permainan. Begadang di depan layar juga membuat anak susah bangun Subuh.</p>
 
       <p>Lalu soal konten. Tanpa pendampingan, anak bisa melihat tontonan yang tidak pantas. Dan semakin bebas gadget selama liburan, semakin berat masa peralihan saat anak kembali mondok.</p>
 
       <p>Rasulullah ﷺ bersabda, <em>"Dua nikmat yang banyak manusia tertipu di dalamnya: kesehatan dan waktu luang."</em> (HR. Bukhari). Liburan adalah waktu luang yang berharga. Sayang kalau habis begitu saja di depan layar.</p>
 
-      <h3>Langkah yang Bisa Dicoba di Rumah</h3>
+      <h3>Langkah yang bisa dicoba di rumah</h3>
       <ol>
-      <li><strong>Buat kesepakatan di awal liburan.</strong> Bicarakan bersama anak berapa lama, kapan, dan untuk apa gadget dipakai. Aturan yang disepakati bersama lebih mudah dijalankan daripada larangan mendadak.</li>
+      <li>Buat kesepakatan di awal liburan. Bicarakan bersama anak berapa lama, kapan, dan untuk apa gadget dipakai. Aturan yang disepakati bersama lebih mudah dijalankan daripada larangan mendadak.</li>
       <li>Tentukan waktu dan tempat bebas gadget: saat makan bersama, menjelang tidur, waktu shalat, dan waktu murajaah. Malam hari, gadget disimpan di luar kamar tidur.</li>
       <li>Siapkan kegiatan pengganti. Anak yang tidak punya kegiatan akan kembali ke layar. Ajak berolahraga, berkebun, memasak, membaca buku, berkunjung ke kerabat, atau belajar keterampilan baru.</li>
       <li>Dampingi dan kenali kontennya. Pakai gadget di ruang keluarga, aktifkan fitur kontrol orang tua, dan sesekali ikut menonton atau bermain bersama anak.</li>
@@ -1049,7 +1049,7 @@ export const articles: Article[] = [
       <li>Kurangi bertahap menjelang kembali ke pondok. Beberapa hari sebelum liburan selesai, kurangi waktu layar pelan-pelan supaya anak tidak kaget.</li>
       </ol>
 
-      <h3>Contoh Kesepakatan Gadget Keluarga</h3>
+      <h3>Contoh kesepakatan gadget keluarga</h3>
       <p>Kesepakatan ini bisa ditulis bersama anak lalu ditempel di tempat yang mudah terlihat. Misalnya:</p>
       <ul>
       <li>Gadget dipakai setelah shalat dan murajaah hari itu selesai.</li>
@@ -1060,17 +1060,17 @@ export const articles: Article[] = [
       </ul>
       <p>Libatkan anak saat menulisnya. Aturan yang ikut ia tulis akan terasa sebagai miliknya sendiri.</p>
 
-      <h3>Pendengaran dan Penglihatan Itu Amanah</h3>
+      <h3>Pendengaran dan penglihatan itu amanah</h3>
       <p>Allah SWT berfirman:</p>
 
       <blockquote>"Dan janganlah kamu mengikuti sesuatu yang tidak kamu ketahui. Karena pendengaran, penglihatan, dan hati nurani, semua itu akan diminta pertanggungjawabannya." (QS. Al-Isra': 36)</blockquote>
 
       <p>Ayat ini bisa jadi bahan obrolan yang menyentuh dengan anak: apa yang kita tonton dan dengar kelak dimintai pertanggungjawaban. Harapannya, anak belajar mengatur dirinya sendiri, tidak hanya patuh karena dilarang.</p>
 
-      <h3>Kalau Anak Sulit Lepas dari Gadget</h3>
+      <h3>Kalau anak sulit lepas dari gadget</h3>
       <p>Bila anak marah berlebihan saat dibatasi, diam-diam menyembunyikan aktivitasnya, atau terus begadang, ajak bicara dengan tenang tanpa menghakimi. Cari tahu apa yang membuatnya begitu tertarik, lalu susun kesepakatan baru bersama. Kalau kekhawatiran berlanjut, jangan ragu berkonsultasi dengan pihak pesantren atau tenaga profesional.</p>
 
-      <h3>Santri dan Teknologi di PTQ Amsa001</h3>
+      <h3>Santri dan teknologi di PTQ Amsa001</h3>
       <p>Di PTQ Amsa001, santri tidak membawa HP atau gadget supaya fokus belajar dan terhindar dari gangguan dunia maya. Para asatidz tinggal di pesantren dan mengawasi santri 24 jam. Meski begitu, santri tidak dijauhkan dari teknologi. Ada lab komputer dan perpustakaan digital yang dipakai untuk belajar di bawah pengawasan guru.</p>
 
       <p>Tentang keseimbangan ilmu agama dan teknologi, Ayah dan Bunda bisa membaca <a href="/artikel/keseimbangan-ilmu-agama-dan-teknologi">tulisan kami tentang ilmu agama dan teknologi</a>. Untuk urusan hafalan selama di rumah, ada juga <a href="/artikel/menjaga-hafalan-anak-selama-liburan">panduan menjaga hafalan anak selama liburan</a>. Selamat menikmati liburan bersama keluarga.</p>
@@ -1091,12 +1091,12 @@ export const articles: Article[] = [
     content: `
       <p>Sebagian besar muslim di Indonesia mengikuti mazhab fikih Imam Syafi'i. Cara kita berwudhu, shalat, dan berpuasa banyak dipengaruhi ilmu beliau. Yang jarang diceritakan, ulama sebesar ini tumbuh sebagai anak yatim yang hidup serba kekurangan, dan sudah hafal Al-Qur'an ketika masih kecil.</p>
 
-      <h3>Yatim dan Miskin di Makkah</h3>
+      <h3>Yatim dan miskin di Makkah</h3>
       <p>Nama lengkap beliau Muhammad bin Idris Asy-Syafi'i. Beliau lahir di Gaza, Palestina, pada tahun 150 Hijriah, tahun yang sama dengan wafatnya Imam Abu Hanifah. Ayahnya wafat ketika beliau masih kecil, dan ibunya membesarkannya seorang diri. Saat beliau berumur sekitar dua tahun, sang ibu membawanya pindah ke Makkah, kota asal keluarga besar ayahnya. Di kota itulah beliau tumbuh dekat dengan para ulama.</p>
 
       <p>Keluarga mereka miskin sekali. Imam Syafi'i pernah bercerita bahwa ibunya tidak punya apa-apa untuk membayar guru. Gurunya akhirnya mau mengajar karena Syafi'i kecil sering menggantikannya mengajar anak-anak lain saat sang guru berhalangan. Kertas pun tak terbeli, jadi beliau menulis pelajaran di atas tulang dan bahan seadanya.</p>
 
-      <h3>Hafal Al-Qur'an di Usia Tujuh Tahun</h3>
+      <h3>Hafal Al-Qur'an di usia tujuh tahun</h3>
       <p>Dalam riwayat yang masyhur, Imam Syafi'i berkata, <em>"Aku telah hafal Al-Qur'an ketika berusia tujuh tahun, dan hafal Al-Muwaththa' ketika berusia sepuluh tahun."</em> <em>Al-Muwaththa'</em> adalah kitab hadits karya Imam Malik bin Anas, ulama besar Madinah.</p>
 
       <p>Selain menghafal, beliau serius mempelajari bahasa Arab yang fasih. Cukup lama beliau tinggal bersama suku Hudzail di pedalaman, suku yang terkenal dengan kefasihan bahasanya, untuk mempelajari syair dan bahasa mereka. Di sana pula beliau berlatih memanah sampai mahir. Beliau pernah berkata bahwa cita-citanya ada pada dua hal: memanah dan menuntut ilmu.</p>
@@ -1108,23 +1108,23 @@ export const articles: Article[] = [
 
       <p>Kisah ini dinukil oleh Ibnul Qayyim dalam kitab <em>Al-Jawab Al-Kafi</em>. Kelak, Imam Syafi'i menjadi salah satu imam mazhab yang ilmunya tersebar ke seluruh dunia. Beliau wafat di Mesir pada tahun 204 Hijriah.</p>
 
-      <h3>Hafalan dan Hati yang Bersih</h3>
+      <h3>Hafalan dan hati yang bersih</h3>
       <p>Dalam syair terkenal yang dinisbatkan kepadanya, Imam Syafi'i bercerita:</p>
 
       <blockquote>"Aku mengadu kepada Waki' tentang buruknya hafalanku, maka ia menasihatiku agar meninggalkan maksiat. Ia mengabarkan kepadaku bahwa ilmu adalah cahaya, dan cahaya Allah tidak diberikan kepada pelaku maksiat."</blockquote>
 
-      <p>Waki' bin Al-Jarrah adalah ulama hadits besar pada masanya. Pesan syair ini sederhana tapi dalam: hafalan tidak hanya soal kecerdasan, tapi juga soal hati yang bersih.</p>
+      <p>Waki' bin Al-Jarrah adalah ulama hadits besar pada masanya. Pesannya mudah ditangkap: kuat lemahnya hafalan ikut dipengaruhi bersih tidaknya hati.</p>
 
-      <h3>Yang Bisa Kita Petik</h3>
+      <h3>Yang bisa kita petik</h3>
       <p>Di balik Imam Syafi'i ada seorang ibu yang berjuang sendirian, rela pindah kota, dan memastikan anaknya dekat dengan ilmu dan ulama. Bagi kita para orang tua, bagian kisah ini mungkin yang paling menyentuh.</p>
 
       <p>Keterbatasan juga tidak menghalangi beliau. Yatim dan miskin, tapi kesungguhan dan lingkungan yang baik membawanya jauh. Imam Malik memuji kecerdasannya sekaligus menasihatinya menjaga hati, tanda bahwa ilmu dan adab memang harus berjalan bersama. Hidupnya pun seimbang: menghafal Al-Qur'an, mendalami bahasa Arab, dan mahir memanah.</p>
 
-      <p>Satu catatan untuk orang tua: <strong>jadikan kisah ini inspirasi, bukan tekanan.</strong> Tidak semua anak harus hafal Al-Qur'an di usia tujuh tahun. Imam Syafi'i memang sosok yang luar biasa. Ambil semangat dan kesungguhannya, lalu sesuaikan target dengan kemampuan anak.</p>
+      <p>Satu catatan untuk orang tua: jadikan kisah ini inspirasi, jangan jadi tekanan untuk anak. Tidak semua anak harus hafal Al-Qur'an di usia tujuh tahun. Imam Syafi'i memang sosok yang luar biasa. Ambil semangat dan kesungguhannya, lalu sesuaikan target dengan kemampuan anak.</p>
 
       <p>Rasulullah ﷺ bersabda, <em>"Barang siapa yang Allah kehendaki kebaikan baginya, Allah akan memahamkannya dalam urusan agama."</em> (HR. Bukhari dan Muslim). Semoga anak-anak kita termasuk orang yang Allah kehendaki kebaikan itu.</p>
 
-      <h3>Semangat yang Sama di PTQ Amsa001</h3>
+      <h3>Semangat yang sama di PTQ Amsa001</h3>
       <p>Di PTQ Amsa001, santri menghafal Al-Qur'an dengan target yang terukur, belajar memahami maknanya, belajar bahasa Arab, dan menyalurkan energinya lewat berbagai kegiatan, termasuk panahan. Kami berharap mereka tumbuh dengan semangat yang dicontohkan Imam Syafi'i: cinta Al-Qur'an, haus ilmu, dan indah adabnya.</p>
 
       <p>Untuk menentukan target hafalan yang sehat bagi anak, silakan baca <a href="/artikel/target-hafalan-realistis-anak-sd-smp">tulisan kami tentang target hafalan yang realistis</a>.</p>
@@ -1147,14 +1147,14 @@ export const articles: Article[] = [
 
       <p>Tahun ajaran baru baru dimulai Juli. Tapi kebanyakan pesantren sudah membuka pendaftaran jauh sebelumnya. Jadi kalau Ayah dan Bunda mulai mencari sekarang, waktunya justru pas.</p>
 
-      <h3>Memilih Tempat Belajar Termasuk Menjaga Keluarga</h3>
+      <h3>Memilih tempat belajar termasuk menjaga keluarga</h3>
       <p>Allah Ta'ala berfirman:</p>
 
       <blockquote>"Wahai orang-orang yang beriman! Peliharalah dirimu dan keluargamu dari api neraka..." (QS. At-Tahrim: 6)</blockquote>
 
       <p>Menjaga anak salah satunya dengan memastikan ia tumbuh dekat dengan Al-Qur'an, dengan ilmu, dan dengan orang-orang saleh. Karena itu, memilih pesantren tidak bisa disamakan dengan urusan administrasi biasa. Ia bagian dari amanah yang kelak dimintai pertanggungjawaban.</p>
 
-      <h3>Apa Bedanya Daftar Desember dengan Daftar Mei?</h3>
+      <h3>Apa bedanya daftar Desember dengan daftar Mei?</h3>
       <p>Saya cukup sering ditanya wali santri soal ini. Bisa jadi kursinya masih ada di bulan Mei. Bedanya terletak pada waktu yang dimiliki anak dan keluarga untuk bersiap.</p>
 
       <ul>
@@ -1166,19 +1166,19 @@ export const articles: Article[] = [
 
       <p>Ada satu lagi yang sering terlupa, yaitu hasil tes masuk. Kalau dari tes ternyata bacaan Al-Qur'an anak masih perlu dibenahi, masih ada beberapa bulan untuk belajar sebelum mulai mondok. Kelonggaran seperti ini tidak dimiliki pendaftar di gelombang terakhir.</p>
 
-      <h3>Daftar Awal Tetap dengan Musyawarah</h3>
+      <h3>Daftar awal tetap dengan musyawarah</h3>
       <p>Mendaftar lebih awal tidak sama dengan terburu-buru. Musyawarah dengan anak dan istikharah tetap perlu. Sahabat Jabir bin Abdillah radhiyallahu 'anhu berkata:</p>
 
       <blockquote>"Rasulullah ﷺ mengajarkan kepada kami istikharah dalam segala urusan, sebagaimana beliau mengajarkan surah dari Al-Qur'an." (HR. Bukhari)</blockquote>
 
       <p>Ajak anak bicara. Tanyakan apa harapannya, dan apa yang ia khawatirkan. Anak yang dilibatkan sejak awal biasanya lebih siap menjalani hari-harinya di pondok. Kalau Ayah dan Bunda masih ragu soal kesiapan anak, tulisan tentang <a href="/artikel/usia-berapa-anak-siap-mondok">usia yang pas untuk mulai mondok</a> bisa jadi bahan pertimbangan.</p>
 
-      <h3>Jadwal Pendaftaran PTQ Amsa001</h3>
+      <h3>Jadwal pendaftaran PTQ Amsa001</h3>
       <p>Pendaftaran santri baru PTQ Amsa001 tahun ajaran 2027/2028 dibuka dalam tiga gelombang:</p>
       <ul>
-      <li><strong>Gelombang 1:</strong> Desember sampai Februari</li>
-      <li><strong>Gelombang 2:</strong> Maret sampai April</li>
-      <li><strong>Gelombang 3:</strong> Mei sampai Juni</li>
+      <li>Gelombang 1: Desember sampai Februari</li>
+      <li>Gelombang 2: Maret sampai April</li>
+      <li>Gelombang 3: Mei sampai Juni</li>
       </ul>
 
       <p>Caranya tidak rumit. Isi formulir singkat secara online, lalu bayar biaya pendaftaran Rp200.000 lewat transfer atau langsung di pesantren. Setelah itu admin akan menghubungi lewat WhatsApp dan mengirim tautan untuk melengkapi data dan dokumen. Berikutnya calon santri mengikuti tes masuk, bisa online atau offline. Yang diujikan bacaan Al-Qur'an, fiqih dasar, pengetahuan agama, tes akademik, dan tes <em>Multiple Intelligence</em>.</p>
@@ -1205,14 +1205,14 @@ export const articles: Article[] = [
 
       <p>Foto dan brosur hanya menunjukkan sisi yang ingin ditampilkan. Untuk benar-benar mengenal sebuah pesantren, Ayah dan Bunda tetap perlu bertanya langsung.</p>
 
-      <h3>Lingkungan Ikut Membentuk Anak</h3>
+      <h3>Lingkungan ikut membentuk anak</h3>
       <p>Rasulullah ﷺ memberi perumpamaan yang jelas tentang pengaruh teman:</p>
 
       <blockquote>"Perumpamaan teman yang saleh dan teman yang buruk seperti penjual minyak wangi dan pandai besi. Penjual minyak wangi mungkin memberimu minyak wangi, atau engkau membeli darinya, atau setidaknya engkau mencium bau harum darinya. Adapun pandai besi, mungkin ia membakar pakaianmu, atau engkau mencium bau tidak sedap darinya." (HR. Bukhari dan Muslim)</blockquote>
 
       <p>Di pesantren, hampir seluruh waktu anak dihabiskan bersama teman dan gurunya. Jadi saat memilih pesantren, sebenarnya Ayah dan Bunda sedang memilih lingkungan yang ikut membentuk akhlaknya.</p>
 
-      <h3>Daftar Pertanyaan untuk Dibawa Saat Survei</h3>
+      <h3>Daftar pertanyaan untuk dibawa saat survei</h3>
       <p>Tidak harus ditanyakan semuanya dalam satu kali kunjungan. Tapi sebaiknya semua sudah terjawab sebelum Ayah dan Bunda memutuskan.</p>
       <ol>
       <li>Siapa kyai pengasuh dan para ustadznya? Seperti apa latar belakang keilmuan mereka, dan apakah para guru tinggal di pesantren bersama santri?</li>
@@ -1225,11 +1225,11 @@ export const articles: Article[] = [
       <li>Berapa rincian biaya lengkapnya? Jangan berhenti di biaya masuk. Tanyakan iuran bulanan dan biaya lain yang mungkin muncul, supaya tidak ada kejutan belakangan.</li>
       </ol>
 
-      <p>Ada satu pertanyaan lagi, dan yang ini bukan untuk pesantren: <strong>apakah anak merasa cocok?</strong> Ajak ia melihat langsung, lalu dengarkan pendapatnya. Anak yang ikut memilih biasanya lebih mudah betah.</p>
+      <p>Ada satu pertanyaan lagi, dan yang ini untuk anak sendiri: apakah ia merasa cocok? Ajak ia melihat langsung, lalu dengarkan pendapatnya. Anak yang ikut memilih biasanya lebih mudah betah.</p>
 
       <p>Catat jawaban dari setiap pesantren yang dikunjungi. Dengan catatan, membandingkan beberapa pilihan jadi lebih mudah dan tidak hanya mengandalkan kesan.</p>
 
-      <h3>Kalau Pertanyaan Itu Diajukan ke Kami</h3>
+      <h3>Kalau pertanyaan itu diajukan ke kami</h3>
       <p>Sebagai guru di PTQ Amsa001, saya cukup sering mendengar pertanyaan-pertanyaan di atas dari calon wali santri. Ringkasnya, begini jawaban kami:</p>
       <ul>
       <li>Kurikulum: Mu'adalah Mu'allimien yang ijazahnya diakui Kementerian Agama, memadukan kurikulum Gontor dengan Kurikulum Merdeka. Ada pelajaran umum seperti Matematika, Biologi, Fisika, dan Geografi, juga bahasa Arab dan Inggris, dengan sistem pembelajaran berbasis proyek.</li>
@@ -1241,7 +1241,7 @@ export const articles: Article[] = [
 
       <p>Jadwal penjengukan, rincian biaya, dan jawaban untuk pertanyaan lainnya bisa dibaca di halaman <a href="/faq">Tanya Jawab (FAQ)</a>.</p>
 
-      <h3>Setelah Bertanya, Bermusyawarahlah</h3>
+      <h3>Setelah bertanya, bermusyawarahlah</h3>
       <p>Kalau informasinya sudah terkumpul, duduklah bersama pasangan dan anak. Timbang pelan-pelan, lalu serahkan keputusannya kepada Allah lewat shalat istikharah. Bagi yang baru mulai mencari, ada juga tulisan tentang <a href="/artikel/daftar-pesantren-lebih-awal-gelombang-1">untungnya mendaftar pesantren lebih awal</a>.</p>
 
       <p>Silakan tanyakan apa saja kepada kami, lewat WhatsApp atau saat berkunjung langsung ke PTQ Amsa001 di Gadog, Bogor.</p>
@@ -1264,7 +1264,7 @@ export const articles: Article[] = [
 
       <p>Hanya saja, survei yang berguna butuh sedikit persiapan. Datang, berkeliling sebentar, lalu pulang biasanya tidak memberi banyak bahan untuk memutuskan.</p>
 
-      <h3>Sebelum Berangkat</h3>
+      <h3>Sebelum berangkat</h3>
       <p>Hubungi admin pesantren dan sampaikan rencana kunjungan. Dengan begitu ada yang siap menemani dan menjawab pertanyaan. Datang dengan membuat janji juga bagian dari adab bertamu. Allah Ta'ala berfirman:</p>
 
       <blockquote>"Wahai orang-orang yang beriman! Janganlah kamu memasuki rumah yang bukan rumahmu sebelum meminta izin dan memberi salam kepada penghuninya..." (QS. An-Nur: 27)</blockquote>
@@ -1275,7 +1275,7 @@ export const articles: Article[] = [
 
       <p>Satu lagi, siapkan hati anak. Jelaskan bahwa kunjungan ini untuk melihat-lihat, bukan untuk langsung ditinggal. Anak yang tidak merasa tertekan akan lebih jujur menilai.</p>
 
-      <h3>Yang Perlu Diperhatikan di Lokasi</h3>
+      <h3>Yang perlu diperhatikan di lokasi</h3>
       <ul>
       <li>Suasana ibadah. Kalau sempat, ikut shalat berjamaah. Lihat apakah santri datang tepat waktu dan bagaimana suasana selepas shalat.</li>
       <li>Kamar dan kamar mandi. Di sinilah anak menghabiskan banyak waktunya. Perhatikan kerapian, kebersihan, dan tempat menyimpan barang pribadi.</li>
@@ -1286,9 +1286,9 @@ export const articles: Article[] = [
       <li>Lingkungan dan jarak. Perhatikan keamanan sekitar pesantren dan berapa lama perjalanan dari rumah, karena Ayah dan Bunda akan rutin datang menjenguk.</li>
       </ul>
 
-      <p>Sebagai guru, saya bisa bilang <strong>wajah santri dan cara guru menyapa mereka</strong> sering lebih jujur daripada brosur mana pun.</p>
+      <p>Sebagai guru, saya bisa bilang wajah santri dan cara guru menyapa mereka sering lebih jujur daripada brosur mana pun.</p>
 
-      <h3>Setelah Pulang</h3>
+      <h3>Setelah pulang</h3>
       <p>Di perjalanan pulang, tanyakan kepada anak apa yang ia suka dan apa yang membuatnya ragu. Jangan buru-buru menyimpulkan. Catat kesan Ayah dan Bunda selagi masih segar, lalu bandingkan dengan pesantren lain yang dikunjungi. Setelah itu musyawarahkan bersama dan mohon petunjuk kepada Allah lewat shalat istikharah.</p>
 
       <h3>Berkunjung ke PTQ Amsa001</h3>
@@ -1314,19 +1314,19 @@ export const articles: Article[] = [
     content: `
       <p><em>"Kalau anak saya mondok, ijazahnya nanti bisa dipakai kuliah atau tidak?"</em> Hampir setiap kali menemui calon wali santri, saya mendengar pertanyaan ini. Wajar saja. Orang tua ingin agama anaknya kuat, tapi tidak mau jalannya untuk sekolah lebih tinggi tertutup.</p>
 
-      <p>Saat mencari pesantren, Ayah dan Bunda mungkin sering menemukan istilah <strong>Mu'adalah</strong>. Apa artinya, dan bagaimana status ijazahnya?</p>
+      <p>Saat mencari pesantren, Ayah dan Bunda mungkin sering menemukan istilah Mu'adalah. Apa artinya, dan bagaimana status ijazahnya?</p>
 
-      <h3>Arti Pendidikan Mu'adalah</h3>
+      <h3>Arti pendidikan Mu'adalah</h3>
       <p>Kata <em>mu'adalah</em> berasal dari bahasa Arab yang artinya "penyetaraan". Pendidikan Mu'adalah adalah pendidikan formal yang diselenggarakan pesantren dengan kurikulum khasnya sendiri, misalnya kajian kitab dan ilmu-ilmu keislaman, dengan pola <em>mu'allimin</em> yang berjenjang. Pelajaran umum tetap ada, sehingga lulusannya setara dengan lulusan sekolah formal di jenjang yang sama.</p>
 
       <p>Pola ini sudah lama dikenal di Indonesia. Banyak pesantren besar memakai sistem <em>Kulliyatul Mu'allimin</em> yang menggabungkan ilmu agama, bahasa Arab dan Inggris, serta pelajaran umum dalam satu kurikulum untuk jenjang setara SMP sampai SMA.</p>
 
-      <h3>Dasar Hukumnya</h3>
-      <p>Pengakuan terhadap pendidikan pesantren makin kuat sejak terbitnya <strong>Undang-Undang Nomor 18 Tahun 2019 tentang Pesantren</strong>. Undang-undang ini menempatkan pendidikan Mu'adalah sebagai bagian dari jalur pendidikan formal, dan lulusannya memiliki kesetaraan dengan lulusan pendidikan formal lainnya. Ketentuan pelaksanaannya diatur lebih lanjut dalam <strong>Peraturan Menteri Agama Nomor 31 Tahun 2020 tentang Pendidikan Pesantren</strong>.</p>
+      <h3>Dasar hukumnya</h3>
+      <p>Pengakuan terhadap pendidikan pesantren makin kuat sejak terbitnya Undang-Undang Nomor 18 Tahun 2019 tentang Pesantren. Undang-undang ini menempatkan pendidikan Mu'adalah sebagai bagian dari jalur pendidikan formal, dan lulusannya memiliki kesetaraan dengan lulusan pendidikan formal lainnya. Ketentuan pelaksanaannya diatur lebih lanjut dalam Peraturan Menteri Agama Nomor 31 Tahun 2020 tentang Pendidikan Pesantren.</p>
 
       <p>Jadi, ijazah dari pesantren Mu'adalah yang sudah diakui Kementerian Agama bisa dipakai untuk melanjutkan ke jenjang berikutnya, baik ke perguruan tinggi umum maupun perguruan tinggi keagamaan.</p>
 
-      <h3>Kenapa Banyak Keluarga Memilih Jalur Ini</h3>
+      <h3>Kenapa banyak keluarga memilih jalur ini</h3>
       <p>Alasan yang paling sering saya dengar: anak tidak perlu memilih antara ilmu agama dan ilmu umum, karena keduanya dipelajari bersamaan. Bahasa juga menjadi bekal. Bahasa Arab membuka jalan untuk memahami Al-Qur'an dan kitab, bahasa Inggris membuka pintu ke ilmu yang lebih luas.</p>
 
       <p>Kehidupan asrama melatih disiplin, tanggung jawab, dan kepedulian kepada teman. Dan karena ijazahnya setara, pilihan untuk kuliah tetap terbuka, di dalam maupun luar negeri.</p>
@@ -1335,7 +1335,7 @@ export const articles: Article[] = [
 
       <blockquote>"...Mengapa tidak pergi dari setiap golongan di antara mereka beberapa orang untuk memperdalam pengetahuan agama mereka dan untuk memberi peringatan kepada kaumnya apabila mereka telah kembali kepadanya, supaya mereka itu dapat menjaga dirinya." (QS. At-Taubah: 122)</blockquote>
 
-      <h3>Yang Perlu Ditanyakan ke Pesantren</h3>
+      <h3>Yang perlu ditanyakan ke pesantren</h3>
       <ol>
       <li>Apakah pesantren sudah memiliki izin dan pengakuan dari Kementerian Agama?</li>
       <li>Pelajaran umum apa saja yang diajarkan, dan berapa porsinya?</li>
@@ -1374,35 +1374,35 @@ export const articles: Article[] = [
 
       <p>Berikut urutan yang biasa kami sarankan kepada calon wali santri. Tidak harus persis, sesuaikan saja dengan kondisi anak.</p>
 
-      <h3>Januari: Benahi Bacaan Al-Qur'an</h3>
+      <h3>Januari: benahi bacaan Al-Qur'an</h3>
       <p>Mulai dari dasar. Ajak anak membaca Al-Qur'an setiap hari di depan guru ngaji atau orang tua yang bacaannya baik. Yang dikejar makhraj huruf dan tajwid dasar, bukan jumlah halaman. Bacaan yang benar akan jauh memudahkan saat anak mulai menghafal nanti. Alasannya kami tulis di artikel <a href="/artikel/kenapa-tahsin-sebelum-menghafal-al-quran">kenapa tahsin didahulukan sebelum menghafal</a>.</p>
 
-      <h3>Februari: Shalat Tepat Waktu dan Bangun Sebelum Subuh</h3>
+      <h3>Februari: shalat tepat waktu dan bangun sebelum Subuh</h3>
       <p>Di pesantren, hari dimulai sebelum fajar. Biasakan anak tidur lebih awal supaya bisa bangun sebelum subuh tanpa drama. Insya Allah Ramadhan tahun depan jatuh sekitar Februari sampai Maret 2027. Sahur, tarawih, dan tadarus bersama keluarga bisa jadi latihan yang alami.</p>
 
-      <h3>Maret: Latih Kemandirian</h3>
+      <h3>Maret: latih kemandirian</h3>
       <p>Beri tanggung jawab kecil yang rutin. Mencuci pakaian dalamnya sendiri, merapikan tempat tidur, menyiapkan baju, mengatur uang jajan mingguan.</p>
 
       <p>Biarkan ia sesekali keliru, lalu bimbing untuk memperbaikinya. Anak belajar mandiri karena diberi kesempatan mencoba.</p>
 
-      <h3>April: Mulai Menghafal Surah Pendek</h3>
+      <h3>April: mulai menghafal surah pendek</h3>
       <p>Pilih surah-surah pendek di juz 30 dan hafalkan bersama. Tidak usah memasang target besar. Lebih baik anak merasakan senangnya menghafal dan terbiasa mengulang hafalannya. Kalau ingin tahu target yang wajar, ada tulisan tentang <a href="/artikel/target-hafalan-realistis-anak-sd-smp">target hafalan yang realistis untuk anak SD dan SMP</a>.</p>
 
-      <h3>Mei: Kurangi Gadget Pelan-pelan</h3>
+      <h3>Mei: kurangi gadget pelan-pelan</h3>
       <p>Di PTQ Amsa001, seperti di banyak pesantren lain, santri tidak boleh membawa HP. Supaya anak tidak kaget, kurangi waktu layar sedikit demi sedikit dan ganti dengan kegiatan lain: membaca buku, berolahraga, atau membantu pekerjaan rumah. Tipsnya ada di <a href="/artikel/gadget-saat-liburan-panduan-orang-tua-santri">panduan gadget saat liburan untuk orang tua santri</a>.</p>
 
-      <h3>Juni: Kesehatan, Perlengkapan, dan Hati</h3>
+      <h3>Juni: kesehatan, perlengkapan, dan hati</h3>
       <ul>
       <li>Periksakan kesehatan anak, termasuk gigi dan mata, supaya ia memulai mondok dalam kondisi sehat.</li>
       <li>Siapkan perlengkapan bersama anak. Biarkan ia ikut memilih dan menandai barangnya sendiri. Daftarnya ada di <a href="/artikel/checklist-barang-bawaan-santri-baru">checklist barang bawaan santri baru</a>.</li>
       <li>Ajak bicara soal perasaannya. Gugup menjelang hari pertama itu wajar. Dengarkan, tenangkan, dan doakan. Ada juga tulisan tentang <a href="/artikel/tips-menyiapkan-mental-anak-masuk-pesantren">menyiapkan mental anak sebelum masuk pesantren</a>.</li>
       </ul>
 
-      <h3>Orang Tua Juga Perlu Bersiap</h3>
+      <h3>Orang tua juga perlu bersiap</h3>
       <p>Yang bersiap bukan hanya anak. Ayah dan Bunda perlu menyiapkan hati untuk melepas, merencanakan jadwal menjenguk, dan mengatur keuangan. Lalu jangan lupa doa. Anak yang berangkat dengan doa dan restu orang tuanya insya Allah lebih kuat menjalani minggu-minggu pertama di pondok.</p>
 
-      <h3>Pendaftaran Masih Dibuka</h3>
-      <p>Persiapan di atas juga nyambung dengan tes masuk PTQ Amsa001, yang meliputi bacaan Al-Qur'an, fiqih dasar seperti wudhu dan shalat, pengetahuan dasar agama, tes akademik, dan tes <em>Multiple Intelligence</em>. <strong>Gelombang 1 masih dibuka sampai Februari</strong>, lalu disusul Gelombang 2 (Maret sampai April) dan Gelombang 3 (Mei sampai Juni). Formulirnya ada di halaman <a href="/pendaftaran-santri-baru">Pendaftaran Santri Baru</a>, atau tanyakan dulu ke admin kami lewat WhatsApp.</p>
+      <h3>Pendaftaran masih dibuka</h3>
+      <p>Persiapan di atas juga nyambung dengan tes masuk PTQ Amsa001, yang meliputi bacaan Al-Qur'an, fiqih dasar seperti wudhu dan shalat, pengetahuan dasar agama, tes akademik, dan tes <em>Multiple Intelligence</em>. Gelombang 1 masih dibuka sampai Februari, lalu disusul Gelombang 2 (Maret sampai April) dan Gelombang 3 (Mei sampai Juni). Formulirnya ada di halaman <a href="/pendaftaran-santri-baru">Pendaftaran Santri Baru</a>, atau tanyakan dulu ke admin kami lewat WhatsApp.</p>
 
       <p><em>Foto: Al Hoque / Pexels</em></p>
     `,
