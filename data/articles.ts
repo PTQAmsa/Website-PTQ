@@ -1412,4 +1412,40 @@ export const articles: Article[] = [
     category: 'Parenting',
     tags: ['persiapan mondok', 'santri baru', 'kemandirian', 'tips orang tua', 'tahsin']
   },
+  {
+    id: '24',
+    title: 'Dua Santri PTQ Amsa001 Juara Kejuaraan Pencak Silat Nasional',
+    slug: 'santri-ptq-amsa-juara-pencak-silat-nasional-depok',
+    excerpt: 'Irpan Aidil Faizin meraih juara 2 dan Fayyadh Aghil juara 3 di Indonesia Pencak Silat ON Championship 2, kejuaraan tingkat nasional di GOR Kota Depok.',
+    content: `
+      <p>Kabar ini sebenarnya sudah agak lama, tapi baru sekarang kami tuliskan di website. Pada 19–20 Oktober 2024, dua santri PTQ Amsa001 ikut bertanding di Indonesia Pencak Silat ON Championship 2, kejuaraan pencak silat tingkat nasional yang digelar di GOR Kota Depok. Keduanya pulang membawa medali.</p>
+
+      <h3>Juara 2 dan juara 3 di kelas yang sama</h3>
+      <p>Irpan Aidil Faizin, santri asal Cisarua, Bogor, meraih juara 2 kategori Tanding Pra Remaja Putra Kelas G. Di kategori dan kelas yang sama, Fayyadh Aghil, santri asal Jakarta Selatan, meraih juara 3.</p>
+      <p>Waktu itu keduanya duduk di kelas 3 reguler. Sekarang mereka sudah di kelas 5 reguler dan masih aktif berlatih silat di pesantren.</p>
+      <p>Di kejuaraan ini mereka bertanding atas nama kontingen Perguruan Silat Macan Putih. Ini memang perguruan yang dipakai di PTQ Amsa001, karena pelatih silat kami berasal dari sana. Latihannya berjalan sebagai bagian dari ekstrakurikuler beladiri di pesantren.</p>
+
+      <h3>Tentang kejuaraannya</h3>
+      <p>Nama lengkap acaranya Indonesia Pencak Silat ON Championship 2, disingkat IPSOC-II, dan tercatat sebagai kejuaraan pencak silat tingkat nasional. Sertifikat prestasi yang diterima santri ditandatangani tiga orang: Menteri Pemuda dan Olahraga RI, Ario Bimo Nandito Ariotedjo; Ketua Umum IPSI Kota Depok, H. Hasanuddin; dan Ketua Panitia, Suyitno.</p>
+      <p>Di bagian atas sertifikat ada deretan logo, di antaranya lambang Pemerintah Kota Depok, Ikatan Pencak Silat Indonesia (IPSI), dan Kementerian Pemuda dan Olahraga, serta logo KASIL yang tampil sebagai pihak penyelenggara.</p>
+
+      <h3>Silat di pesantren</h3>
+      <p>Pencak silat lahir dan tumbuh di Nusantara. Sejak 2019, UNESCO mencatatnya sebagai Warisan Budaya Takbenda. Di banyak pesantren, silat sudah lama diajarkan berdampingan dengan mengaji.</p>
+      <p>Bagi santri, latihan silat melatih fisik sekaligus kesabaran. Ada jadwal latihan yang harus ditepati, gerakan yang diulang sampai benar, dan aturan pertandingan yang harus dihormati, termasuk menghormati lawan. Hal-hal ini sejalan dengan adab yang diajarkan di asrama dan di kelas.</p>
+      <p>Rasulullah ﷺ bersabda:</p>
+      <blockquote>"Mukmin yang kuat lebih baik dan lebih dicintai Allah daripada mukmin yang lemah, dan pada keduanya ada kebaikan." (HR. Muslim)</blockquote>
+      <p>Para ulama menjelaskan, kekuatan yang dimaksud terutama kekuatan iman dan tekad dalam kebaikan. Badan yang terlatih membantu santri menjalankan tekad itu, baik saat bangun malam, saat belajar seharian, maupun saat bertanding.</p>
+
+      <h3>Ekstrakurikuler di PTQ Amsa001</h3>
+      <p>Selain beladiri, santri PTQ Amsa001 bisa memilih pramuka, hadrah, futsal, panahan, dan khitobah. Lewat pramuka, santri kami juga pernah mewakili Indonesia di World Moslem Student Jamboree. Kegiatan sore seperti ini membuat santri tetap bugar, dan sesekali membawa pulang prestasi seperti yang diraih Irpan dan Fayyadh.</p>
+      <p>Selamat untuk Irpan dan Fayyadh. Semoga prestasi ini menambah semangat kalian menghafal Al-Qur'an dan menuntut ilmu. Ayah dan Bunda yang ingin tahu lebih banyak tentang kegiatan santri bisa membaca halaman <a href="/tentang-pesantren">Tentang Pesantren</a> atau <a href="/pendaftaran-santri-baru">Pendaftaran Santri Baru</a>.</p>
+
+      <p><em>Foto: Dokumentasi PTQ Amsa001</em></p>
+    `,
+    image: '/artikel/Artikel-24.jpg',
+    author: 'Bez',
+    publishedAt: '2026-11-27',
+    category: 'Kegiatan',
+    tags: ['prestasi santri', 'kegiatan pesantren', 'kehidupan santri', 'pendidikan karakter']
+  },
 ];
