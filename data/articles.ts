@@ -1503,4 +1503,38 @@ export const articles: Article[] = [
     category: 'Kegiatan',
     tags: ['kegiatan pesantren', 'bahasa arab', 'kehidupan santri', 'pendidikan karakter']
   },
+  {
+    id: '26',
+    title: 'Guru PTQ Amsa001 Raih Best Delegate di IYLS 2026 Thailand',
+    slug: 'guru-ptq-amsa-best-delegate-iyls-thailand-2026',
+    excerpt: 'Ustadzah Yuni Permatasari mewakili PTQ Amsa001 di International Youth Leadership Summit 2026 di Bangkok dan pulang dengan gelar Best Delegate.',
+    content: `
+      <p>Pada 16–20 November 2026, salah satu guru kami, Ustadzah Yuni Permatasari, berangkat ke Bangkok, Thailand, sebagai delegasi PTQ Amsa001 di International Youth Leadership Summit (IYLS) 2026. Di akhir rangkaian acara, beliau terpilih sebagai Best Delegate dan menerima hadiah 1.000 baht.</p>
+
+      <h3>Tentang IYLS 2026</h3>
+      <p>IYLS 2026 diselenggarakan oleh Nusa Scholar dan tercatat sebagai International Youth Leadership Summit pertama untuk chapter Thailand. Pesertanya 18 orang dari berbagai daerah di Indonesia, sebagian besar mahasiswa. Ada yang berasal dari Universitas Indonesia, Universitas Diponegoro, Universitas Malikussaleh, Universitas Sriwijaya, Universitas Bosowa Makassar, dan kampus lainnya. Ustadzah Yuni tergabung di Grup 1 bersama Muhammad Alfin Kamil dari SMAIT Al Multazam 2 dan Laila Mahmudah dari UIN Sultan Maulana Hasanuddin Banten, dengan mentor Shima Maharani Onesis dari Nusa Scholar.</p>
+
+      <h3>Apa saja kegiatannya</h3>
+      <p>Rangkaian acara dibuka dengan presentasi proyek internasional dari para peserta. Setelah itu delegasi berkunjung dan berdiskusi di beberapa kampus di Thailand, di antaranya Halal Science Center Chulalongkorn University yang saat itu sedang memperingati ulang tahunnya yang ke-23. Peserta juga berkunjung ke Kedutaan Besar Republik Indonesia di Bangkok.</p>
+      <p>Pada 19 November, delegasi mengikuti pertukaran budaya dan diskusi bersama pelajar Thailand di Santichon School, Bangkok. Kata Ustadzah Yuni, kegiatan ini mempererat silaturahmi antara pemuda Indonesia dan Thailand.</p>
+
+      <h3>Saling mengenal lintas bangsa</h3>
+      <p>Allah SWT berfirman:</p>
+      <blockquote>"Wahai manusia! Sungguh, Kami telah menciptakan kamu dari seorang laki-laki dan seorang perempuan, kemudian Kami jadikan kamu berbangsa-bangsa dan bersuku-suku agar kamu saling mengenal. Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah orang yang paling bertakwa..." (QS. Al-Hujurat: 13)</blockquote>
+      <p>Bertemu pemuda dari negara lain, belajar budayanya, dan berdiskusi tentang masa depan bersama adalah salah satu bentuk saling mengenal yang disebut dalam ayat ini.</p>
+
+      <h3>Harapan untuk santri</h3>
+      <p>Sepulang dari Thailand, Ustadzah Yuni berharap pengalaman ini bisa menginspirasi santri dan santriwati PTQ Amsa001 untuk suatu saat ikut menjadi delegasi Indonesia di acara serupa. Beliau juga berpesan kepada para orang tua agar mendukung penuh ananda bila ada kegiatan positif seperti ini yang bisa membuat mereka berkembang.</p>
+      <p>Kami di PTQ Amsa001 ikut bangga. Guru yang terus belajar dan berani tampil di forum internasional memberi contoh langsung kepada santri bahwa menuntut ilmu tidak berhenti di ruang kelas. Selamat untuk Ustadzah Yuni, dan terima kasih kepada Nusa Scholar yang sudah membuka kesempatan ini.</p>
+      <p>Kabar kegiatan santri lainnya bisa Ayah dan Bunda baca di tulisan tentang <a href="/artikel/santri-ptq-amsa-juara-pencak-silat-nasional-depok">dua santri kami yang juara pencak silat tingkat nasional</a>.</p>
+
+      <p><em>Foto: Dokumentasi IYLS 2026</em></p>
+    `,
+    image: '/artikel/Artikel-26.jpg',
+    gallery: ['/artikel/Artikel-26-2.jpg'],
+    author: 'Bez',
+    publishedAt: '2026-11-28',
+    category: 'Kegiatan',
+    tags: ['kegiatan pesantren', 'pendidikan karakter', 'pendidikan islam']
+  },
 ];
