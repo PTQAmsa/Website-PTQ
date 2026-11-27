@@ -5,6 +5,8 @@ export interface Article {
   excerpt: string;
   content: string;
   image: string;
+  /** Foto tambahan; bila diisi, foto utama tampil sebagai galeri yang bisa digeser. */
+  gallery?: string[];
   author: string;
   /** Tanggal terbit (WIB), format YYYY-MM-DD. Tanggal di masa depan = artikel terjadwal. */
   publishedAt: string;
@@ -1454,10 +1456,10 @@ export const articles: Article[] = [
     slug: 'santri-ptq-amsa-arabic-festival-2026-uai',
     excerpt: 'Delapan santri PTQ Amsa001 ikut lomba ghina arabi, khitobah, kaligrafi kontemporer, dan qiroatul akhbar di Arabic Festival 2026, Universitas Al Azhar Indonesia.',
     content: `
-      <p>Bulan ini delapan santri PTQ Amsa001, lima putra dan tiga putri, berangkat ke Jakarta untuk ikut Arabic Festival 2026. Acara ini diadakan Universitas Al Azhar Indonesia (UAI) di Auditorium UAI lantai 3, dan mempertemukan peserta dari berbagai sekolah, pesantren, dan lembaga lain.</p>
+      <p>Pada Kamis, 26 November 2026, delapan santri PTQ Amsa001, lima putra dan tiga putri, tampil di hari perlombaan Arabic Festival 2026. Acara ini diadakan Universitas Al Azhar Indonesia (UAI) di Auditorium UAI lantai 3, Jakarta, dan mempertemukan peserta dari berbagai sekolah, pesantren, dan lembaga lain. Santri putra berangkat didampingi satu ustadz dan satu pembimbing, sedangkan santri putri didampingi dua ustadzah.</p>
 
       <h3>Tentang Arabic Festival 2026</h3>
-      <p>Arabic Festival, atau ARFEST, adalah rangkaian lomba dan kegiatan seputar bahasa dan budaya Arab. Tahun ini temanya <em>Al Athar Al-Arabi</em>, jejak bahasa dan budaya Arab. Menurut buku panduannya, festival ini ingin mengenalkan bahasa Arab kepada generasi muda dengan cara yang kreatif, karena jejak bahasa Arab di Indonesia ada di banyak tempat: pendidikan, dakwah, sastra, sampai tradisi masyarakat.</p>
+      <p>Arabic Festival, atau ARFEST, adalah rangkaian lomba dan kegiatan seputar bahasa dan budaya Arab. Tahun ini temanya <em>Al Athar Al-Arabi</em>, jejak bahasa dan budaya Arab. Rangkaiannya dibuka bersamaan dengan hari perlombaan, lalu ditutup dengan seminar pada 27 November. Menurut buku panduannya, festival ini ingin mengenalkan bahasa Arab kepada generasi muda dengan cara yang kreatif, karena jejak bahasa Arab di Indonesia ada di banyak tempat: pendidikan, dakwah, sastra, sampai tradisi masyarakat.</p>
       <p>Logo yang tertera di spanduk dan buku panduan acara adalah Direktorat Kemahasiswaan, Karir dan Alumni UAI, Himabara, ARFEST 2026, Yayasan Pesantren Islam Al Azhar, dan Universitas Al Azhar Indonesia.</p>
 
       <h3>Santri yang berangkat</h3>
@@ -1481,10 +1483,6 @@ export const articles: Article[] = [
       <p>Ghina arabi adalah lomba menyanyikan lagu berbahasa Arab. Peserta dinilai dari suara, pelafalan, dan penghayatan lagunya. Khitobah adalah lomba pidato. Di cabang inilah santri kami paling banyak turun, empat orang sekaligus, putra dan putri.</p>
       <p>Kaligrafi kontemporer menggabungkan huruf Arab dengan gaya lukis yang lebih bebas, jadi selain rapi menulis, peserta juga harus pandai menata warna dan komposisi. Qiroatul akhbar adalah lomba membaca berita dalam bahasa Arab, yang menuntut bacaan lancar, intonasi tepat, dan pelafalan yang jelas seperti penyiar berita.</p>
 
-      <figure>
-        <img src="/artikel/Artikel-25b.jpg" alt="Santri putri PTQ Amsa001 di depan gedung Program Pascasarjana Universitas Al Azhar Indonesia" loading="lazy" />
-        <figcaption>Santri putri PTQ Amsa001 di kampus Universitas Al Azhar Indonesia.</figcaption>
-      </figure>
 
       <h3>Yang dibawa pulang</h3>
       <p>Berlomba di luar pesantren memberi pengalaman yang tidak didapat di kelas. Santri belajar menyiapkan penampilan jauh hari, mengatasi gugup di depan juri dan penonton, lalu melihat sendiri bagaimana peserta dari sekolah lain tampil. Dari situ mereka tahu apa yang perlu dilatih lagi.</p>
@@ -1499,6 +1497,7 @@ export const articles: Article[] = [
       <p><em>Foto: Dokumentasi PTQ Amsa001</em></p>
     `,
     image: '/artikel/Artikel-25.jpg',
+    gallery: ['/artikel/Artikel-25-2.jpg'],
     author: 'Bez',
     publishedAt: '2026-12-01',
     category: 'Kegiatan',

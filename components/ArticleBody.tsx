@@ -1,6 +1,7 @@
 import type { Article } from '@/data/articles';
 import { formatArticleDate } from '@/lib/articles';
 import { authorRole } from '@/data/authors';
+import ArticleGallery from '@/components/ArticleGallery';
 
 /**
  * Isi artikel (kategori, tanggal, judul, gambar, konten, tag).
@@ -32,11 +33,15 @@ export default function ArticleBody({ article }: { article: Article }) {
 
       {/* Featured Image */}
       <div className="mb-12 rounded-2xl overflow-hidden shadow-xl">
-        <img
-          src={article.image}
-          alt={article.title}
-          className="w-full h-auto"
-        />
+        {article.gallery?.length ? (
+          <ArticleGallery images={[article.image, ...article.gallery]} alt={article.title} />
+        ) : (
+          <img
+            src={article.image}
+            alt={article.title}
+            className="w-full h-auto"
+          />
+        )}
       </div>
 
       {/* Article Content */}
