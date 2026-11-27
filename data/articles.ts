@@ -1448,4 +1448,60 @@ export const articles: Article[] = [
     category: 'Kegiatan',
     tags: ['prestasi santri', 'kegiatan pesantren', 'kehidupan santri', 'pendidikan karakter']
   },
+  {
+    id: '25',
+    title: 'Delapan Santri PTQ Amsa001 Ikut Arabic Festival 2026 di UAI',
+    slug: 'santri-ptq-amsa-arabic-festival-2026-uai',
+    excerpt: 'Delapan santri PTQ Amsa001 ikut lomba ghina arabi, khitobah, kaligrafi kontemporer, dan qiroatul akhbar di Arabic Festival 2026, Universitas Al Azhar Indonesia.',
+    content: `
+      <p>Bulan ini delapan santri PTQ Amsa001, lima putra dan tiga putri, berangkat ke Jakarta untuk ikut Arabic Festival 2026. Acara ini diadakan Universitas Al Azhar Indonesia (UAI) di Auditorium UAI lantai 3, dan mempertemukan peserta dari berbagai sekolah, pesantren, dan lembaga lain.</p>
+
+      <h3>Tentang Arabic Festival 2026</h3>
+      <p>Arabic Festival, atau ARFEST, adalah rangkaian lomba dan kegiatan seputar bahasa dan budaya Arab. Tahun ini temanya <em>Al Athar Al-Arabi</em>, jejak bahasa dan budaya Arab. Menurut buku panduannya, festival ini ingin mengenalkan bahasa Arab kepada generasi muda dengan cara yang kreatif, karena jejak bahasa Arab di Indonesia ada di banyak tempat: pendidikan, dakwah, sastra, sampai tradisi masyarakat.</p>
+      <p>Logo yang tertera di spanduk dan buku panduan acara adalah Direktorat Kemahasiswaan, Karir dan Alumni UAI, Himabara, ARFEST 2026, Yayasan Pesantren Islam Al Azhar, dan Universitas Al Azhar Indonesia.</p>
+
+      <h3>Santri yang berangkat</h3>
+      <p>Santri putra:</p>
+      <ul>
+      <li>Lukman Nur Hakim, kelas 3 reguler, asal Karawang, lomba ghina arabi</li>
+      <li>Wildan Ahsan, kelas 2 reguler, asal Bogor, lomba ghina arabi</li>
+      <li>Irpan Aidil Faizin, kelas 5 reguler, asal Bogor, lomba khitobah</li>
+      <li>Jevski Fratama, kelas 1 reguler, asal Jakarta Selatan, lomba khitobah</li>
+      <li>Abdul Rasyid Fayyadh, kelas 2 reguler, asal Bogor, lomba khitobah</li>
+      </ul>
+      <p>Santri putri:</p>
+      <ul>
+      <li>Siti Raisyara, kelas 3 reguler, asal Sukabumi, lomba kaligrafi kontemporer</li>
+      <li>Syarah Busrha, kelas 3 reguler, asal Bogor, lomba khitobah</li>
+      <li>Sahla Sahila Rahmadani, kelas 2 reguler, asal Bogor, lomba qiroatul akhbar</li>
+      </ul>
+      <p>Nama Irpan mungkin sudah tidak asing. Ia salah satu dari dua santri kami yang pernah <a href="/artikel/santri-ptq-amsa-juara-pencak-silat-nasional-depok">juara kejuaraan pencak silat tingkat nasional</a>. Kali ini ia naik panggung dengan pidato berbahasa Arab.</p>
+
+      <h3>Empat cabang lomba yang diikuti</h3>
+      <p>Ghina arabi adalah lomba menyanyikan lagu berbahasa Arab. Peserta dinilai dari suara, pelafalan, dan penghayatan lagunya. Khitobah adalah lomba pidato. Di cabang inilah santri kami paling banyak turun, empat orang sekaligus, putra dan putri.</p>
+      <p>Kaligrafi kontemporer menggabungkan huruf Arab dengan gaya lukis yang lebih bebas, jadi selain rapi menulis, peserta juga harus pandai menata warna dan komposisi. Qiroatul akhbar adalah lomba membaca berita dalam bahasa Arab, yang menuntut bacaan lancar, intonasi tepat, dan pelafalan yang jelas seperti penyiar berita.</p>
+
+      <figure>
+        <img src="/artikel/Artikel-25b.jpg" alt="Santri putri PTQ Amsa001 di depan gedung Program Pascasarjana Universitas Al Azhar Indonesia" loading="lazy" />
+        <figcaption>Santri putri PTQ Amsa001 di kampus Universitas Al Azhar Indonesia.</figcaption>
+      </figure>
+
+      <h3>Yang dibawa pulang</h3>
+      <p>Berlomba di luar pesantren memberi pengalaman yang tidak didapat di kelas. Santri belajar menyiapkan penampilan jauh hari, mengatasi gugup di depan juri dan penonton, lalu melihat sendiri bagaimana peserta dari sekolah lain tampil. Dari situ mereka tahu apa yang perlu dilatih lagi.</p>
+      <p>Banyak dari mereka juga pulang dengan teman baru dari berbagai sekolah dan lembaga. Untuk santri yang sehari-hari tinggal di asrama, bertemu dan berkenalan dengan anak-anak dari tempat lain seperti ini cukup berkesan.</p>
+
+      <h3>Bahasa Arab di PTQ Amsa001</h3>
+      <p>Allah SWT berfirman:</p>
+      <blockquote>"Sesungguhnya Kami menurunkannya berupa Al-Qur'an berbahasa Arab, agar kamu mengerti." (QS. Yusuf: 2)</blockquote>
+      <p>Karena itu bahasa Arab mendapat tempat khusus di PTQ Amsa001. Santri mempelajarinya di kelas sebagai bekal memahami Al-Qur'an yang mereka hafal dan tadabburi, dan melatih kemampuan berbicara di depan umum lewat ekstrakurikuler khitobah. Lomba seperti Arabic Festival menjadi tempat mereka mencoba kemampuan itu di luar pesantren.</p>
+      <p>Terima kasih kepada para asatidz yang membimbing persiapan lomba, dan kepada Universitas Al Azhar Indonesia yang sudah menyelenggarakan festival ini. Untuk para santri yang sudah tampil, semoga semangat belajarnya terus terjaga. Ayah dan Bunda yang ingin mengenal pendidikan bahasa Arab di pesantren kami bisa membaca tulisan tentang <a href="/artikel/beda-tahfidz-dan-tadabbur">beda tahfidz dan tadabbur</a> atau halaman <a href="/pendaftaran-santri-baru">Pendaftaran Santri Baru</a>.</p>
+
+      <p><em>Foto: Dokumentasi PTQ Amsa001</em></p>
+    `,
+    image: '/artikel/Artikel-25.jpg',
+    author: 'Bez',
+    publishedAt: '2026-12-01',
+    category: 'Kegiatan',
+    tags: ['kegiatan pesantren', 'bahasa arab', 'kehidupan santri', 'pendidikan karakter']
+  },
 ];
