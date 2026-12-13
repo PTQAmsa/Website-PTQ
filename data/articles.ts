@@ -1608,18 +1608,18 @@ export const articles: Article[] = [
   },
   {
     id: '29',
-    title: 'Eks Guru PTQ Amsa001, Dr. Lamya Hayatina, Raih Gelar Doktor',
+    title: 'PTQ Amsa001 Bahagia, Dr. Lamya Hayatina Raih Gelar Doktor',
     slug: 'dr-lamya-hayatina-doktor-manajemen-pendidikan-islam-umj',
-    excerpt: 'Dr. Lamya Hayatina, M.Pd., yang pernah mengajar di PTQ Amsa001, diwisuda sebagai doktor Manajemen Pendidikan Islam di UMJ pada 29 November 2026.',
+    excerpt: 'PTQ Amsa001 ikut berbahagia atas wisuda doktor Dr. Lamya Hayatina, M.Pd., di program Manajemen Pendidikan Islam UMJ pada 29 November 2026.',
     content: `
-      <p>Alhamdulillah, kabar gembira datang dari salah satu guru yang pernah mengajar di PTQ Amsa001. Dr. Lamya Hayatina, M.Pd., diwisuda sebagai doktor pada Ahad, 29 November 2026.</p>
+      <p>Alhamdulillah, kabar gembira datang untuk keluarga besar PTQ Amsa001. Dr. Lamya Hayatina, M.Pd., diwisuda sebagai doktor pada Ahad, 29 November 2026.</p>
 
       <h3>Doktor Manajemen Pendidikan Islam</h3>
       <p>Beliau menempuh studi doktoral di program studi Manajemen Pendidikan Islam, Universitas Muhammadiyah Jakarta (UMJ). Gelar M.Pd. yang sebelumnya beliau sandang kini bertambah dengan gelar Doktor di depan namanya.</p>
       <p>PTQ Amsa001 ikut berbahagia atas pencapaian ini. Ucapan selamat dari pesantren juga sudah kami bagikan di <a href="https://www.instagram.com/p/DgTpV1JpnAB/" target="_blank" rel="noopener noreferrer">unggahan Instagram PTQ Amsa001</a>.</p>
 
       <h3>Ilmu yang bermanfaat untuk santri</h3>
-      <p>Bagi para santri, kisah seperti ini menunjukkan bahwa belajar tidak berhenti setelah lulus. Seseorang yang pernah mengajar dan mendampingi santri di pesantren masih terus menimba ilmu sampai jenjang tertinggi. Harapan kami, ilmu yang beliau peroleh menjadi keberkahan dan inspirasi bagi para santri serta masyarakat luas.</p>
+      <p>Bagi para santri, kisah seperti ini menunjukkan bahwa belajar tidak berhenti setelah lulus. Seorang pendidik yang terus menimba ilmu sampai jenjang tertinggi memberi contoh nyata kepada mereka. Harapan kami, ilmu yang beliau peroleh menjadi keberkahan dan inspirasi bagi para santri serta masyarakat luas.</p>
       <p>Kabar pencapaian guru kami lainnya bisa dibaca di tulisan tentang <a href="/artikel/ust-naqib-hashief-wisuda-sarjana-ibik">Ust. Naqib Hashief yang diwisuda sebagai sarjana</a>.</p>
 
       <h3>Doa untuk Dr. Lamya</h3>
