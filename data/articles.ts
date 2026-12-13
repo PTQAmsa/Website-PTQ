@@ -1726,4 +1726,44 @@ export const articles: Article[] = [
     category: 'Kegiatan',
     tags: ['kegiatan pesantren', 'pendidikan islam', 'pendidikan karakter']
   },
+  {
+    id: '32',
+    title: 'Hari Ibu dan Pesan Nabi: Ibumu, Ibumu, Ibumu, Lalu Ayahmu',
+    slug: 'hari-ibu-hadits-ibumu-tiga-kali-lalu-ayahmu',
+    excerpt: 'Saat ditanya siapa yang paling berhak dipergauli dengan baik, Nabi ﷺ menyebut ibu tiga kali sebelum ayah. Ini makna hadits itu bagi santri dan orang tua.',
+    content: `
+      <p>Setiap 22 Desember, Indonesia memperingati Hari Ibu. Tanggal itu merujuk pada Kongres Perempuan Indonesia pertama yang berlangsung pada 22–25 Desember 1928 di Yogyakarta, dan ditetapkan sebagai Hari Ibu melalui Keputusan Presiden Nomor 316 Tahun 1959. Bagi seorang muslim, penghormatan kepada ibu tidak menunggu tanggal tertentu. Rasulullah ﷺ sendiri sudah menegaskannya dalam sebuah jawaban yang sangat dikenal.</p>
+
+      <h3>Hadits tentang ibu yang disebut tiga kali</h3>
+      <p>Abu Hurairah radhiyallahu 'anhu menceritakan:</p>
+      <blockquote>"Seorang laki-laki datang kepada Rasulullah ﷺ dan bertanya, 'Wahai Rasulullah, siapakah manusia yang paling berhak aku pergauli dengan baik?' Beliau menjawab, 'Ibumu.' Ia bertanya lagi, 'Kemudian siapa?' Beliau menjawab, 'Ibumu.' Ia bertanya lagi, 'Kemudian siapa?' Beliau menjawab, 'Ibumu.' Ia bertanya lagi, 'Kemudian siapa?' Beliau menjawab, 'Kemudian ayahmu.'" (HR. Bukhari dan Muslim)</blockquote>
+      <p>Penanya mengajukan pertanyaan yang sama sampai empat kali. Tiga kali pertama dijawab dengan kata yang sama, ibu, dan baru pada yang keempat Nabi ﷺ menyebut ayah. Ayah tetap disebut, jadi hadits ini tidak merendahkan peran ayah. Ia menunjukkan urutan hak untuk dihormati, dan ibu berada di urutan pertama.</p>
+
+      <h3>Mengapa ibu disebut tiga kali</h3>
+      <p>Para ulama menjelaskan bahwa ibu menanggung tiga kesulitan yang tidak dialami ayah: mengandung, melahirkan, dan menyusui. Allah SWT juga mengingatkan hal ini dalam Al-Qur'an:</p>
+      <blockquote>"Dan Kami perintahkan kepada manusia (agar berbuat baik) kepada kedua orang tuanya. Ibunya telah mengandungnya dalam keadaan lemah yang bertambah-tambah, dan menyapihnya dalam usia dua tahun. Bersyukurlah kepada-Ku dan kepada kedua orang tuamu. Hanya kepada Aku kembalimu." (QS. Luqman: 14)</blockquote>
+      <p>Ayat ini memerintahkan berbuat baik kepada kedua orang tua, lalu menyebut secara khusus beratnya perjuangan seorang ibu.</p>
+
+      <h3>Berbakti dari jauh: pelajaran untuk santri</h3>
+      <p>Santri tinggal di asrama dan jarang bertemu ibunya setiap hari. Jarak itu tidak menghalangi mereka berbakti. Beberapa hal yang bisa dilakukan santri:</p>
+      <ul>
+        <li>Mendoakan ibu dan ayah setiap selesai shalat. Dalam hadits riwayat Muslim, anak saleh yang mendoakan orang tuanya termasuk amal yang pahalanya tidak terputus.</li>
+        <li>Menghubungi orang tua pada waktu yang diizinkan pesantren, dan bercerita dengan jujur, termasuk saat sedang lelah atau rindu.</li>
+        <li>Belajar dan menjaga hafalan dengan sungguh-sungguh, karena itu yang paling diharapkan orang tua saat melepas anaknya mondok.</li>
+        <li>Menaati nasihat ibu dan menjaga tutur kata, baik lewat telepon maupun saat bertemu.</li>
+        <li>Membantu pekerjaan rumah ketika pulang liburan. Cara menjaga hafalan di rumah bisa dibaca di tulisan <a href="/artikel/menjaga-hafalan-anak-selama-liburan">Cara Menjaga Hafalan Santri Selama Liburan di Rumah</a>.</li>
+      </ul>
+
+      <h3>Untuk para ibu</h3>
+      <p>Melepas anak ke pesantren bukan keputusan yang ringan bagi seorang ibu. Ada rindu yang ditahan dan doa yang dipanjatkan tiap malam. Pada Hari Ibu ini, kami di PTQ Amsa001 mengucapkan terima kasih kepada para Bunda yang mempercayakan anak-anaknya untuk belajar Al-Qur'an bersama kami. Selamat Hari Ibu.</p>
+
+      <p><em>Foto: Werner Pfennig / Pexels</em></p>
+    `,
+    image: '/artikel/Artikel-32.jpg',
+    author: 'Raihan',
+    publishedAt: '2026-12-22',
+    publishedTime: '16:00',
+    category: 'Parenting',
+    tags: ['pendidikan karakter', 'tips orang tua', 'kehidupan santri', 'pendidikan islam']
+  },
 ];
