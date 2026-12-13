@@ -1576,4 +1576,33 @@ export const articles: Article[] = [
     category: 'Kegiatan',
     tags: ['kegiatan pesantren', 'pendidikan karakter', 'kehidupan santri', 'tahfidz']
   },
+  {
+    id: '28',
+    title: 'Ust. Naqib Hashief, Guru PTQ Amsa001, Wisuda Sarjana IBIK',
+    slug: 'ust-naqib-hashief-wisuda-sarjana-ibik',
+    excerpt: 'Ust. Naqib Hashief, guru PTQ Amsa001, diwisuda sebagai sarjana Akuntansi Digital di IBIK Bogor pada 28 November 2026. Kami ikut bersyukur.',
+    content: `
+      <p>Alhamdulillah, salah satu guru kami, Ust. Naqib Hashief, S.Tr.Ak., CAAT., CTT., resmi menyandang gelar sarjana setelah mengikuti wisuda Institut Bisnis dan Informatika Kesatuan (IBIK) Bogor pada Sabtu, 28 November 2026.</p>
+
+      <h3>Wisuda di IBIK Bogor</h3>
+      <p>Ust. Naqib mengikuti wisuda program sarjana dan pascasarjana IBIK tahun 2026. Beliau menempuh studi di jurusan Akuntansi Digital dan lulus dengan gelar S.Tr.Ak. Di belakang namanya juga tercantum CAAT. dan CTT., sebagaimana tertulis pada ucapan selamat dari pesantren.</p>
+      <p>Seluruh keluarga besar PTQ Amsa001 ikut bersyukur atas pencapaian ini. Ucapan selamat juga sudah kami bagikan di <a href="https://www.instagram.com/p/DgTfqXgTDgv/" target="_blank" rel="noopener noreferrer">unggahan Instagram PTQ Amsa001</a>, dan sejumlah pengikut akun kami menuliskan doa untuk beliau di kolom komentar.</p>
+
+      <h3>Guru yang terus belajar</h3>
+      <p>Para santri belajar dari ustadz dan ustadzah setiap hari, bukan hanya lewat pelajaran di kelas, tetapi juga lewat teladan yang mereka lihat. Seorang guru yang tetap menyempatkan diri belajar sambil mengajar menunjukkan kepada santri bahwa menuntut ilmu berlangsung seumur hidup. Kisah serupa bisa Ayah dan Bunda baca pada tulisan tentang <a href="/artikel/guru-ptq-amsa-best-delegate-iyls-thailand-2026">guru kami yang meraih Best Delegate di IYLS 2026 Thailand</a>.</p>
+
+      <h3>Doa untuk Ust. Naqib</h3>
+      <p>Kami mendoakan agar ilmu yang beliau peroleh bermanfaat bagi pesantren, umat, dan bangsa. Dalam bahasa Arab:</p>
+      <blockquote>بارك الله في علمه وعمله</blockquote>
+      <p>Artinya, semoga Allah memberkahi ilmu dan amal beliau. Selamat, Ustadz!</p>
+
+      <p><em>Foto: Dokumentasi PTQ Amsa001</em></p>
+    `,
+    image: '/artikel/Artikel-28.jpg',
+    author: 'Bez',
+    publishedAt: '2026-12-19',
+    publishedTime: '08:00',
+    category: 'Kegiatan',
+    tags: ['kegiatan pesantren', 'adab menuntut ilmu', 'pendidikan karakter']
+  },
 ];
