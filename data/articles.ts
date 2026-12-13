@@ -1636,4 +1636,36 @@ export const articles: Article[] = [
     category: 'Kegiatan',
     tags: ['kegiatan pesantren', 'adab menuntut ilmu', 'pendidikan islam']
   },
+  {
+    id: '30',
+    title: 'PTQ Amsa001 Terima Silaturahmi Rombongan Al-Amien Prenduan',
+    slug: 'silaturahmi-ikbal-bogor-raya-al-amien-prenduan-ptq-amsa',
+    excerpt: 'Pada 15 November 2026, PTQ Amsa001 menerima silaturahmi IKBAL Bogor Raya bersama DR. KH. Ghozi Mubarok Idris dan rombongan Al-Amien Prenduan, Madura.',
+    content: `
+      <p>Alhamdulillah, pada Ahad, 15 November 2026, PTQ Amsa001 menerima kunjungan DR. KH. Ghozi Mubarok Idris, M.A., dan Ny. Hj. Dra. Zahrotul Wardah, B.A., beserta rombongan dari Pondok Pesantren Al-Amien Prenduan, Sumenep, Madura.</p>
+
+      <h3>Tentang acara</h3>
+      <p>Kunjungan ini berlangsung dalam rangka Silaturahmi dan Serasehan bersama Ikatan Keluarga Besar Al-Amien (IKBAL) Bogor Raya.</p>
+      <ul>
+        <li>Hari dan tanggal: Ahad, 15 November 2026</li>
+        <li>Waktu: pukul 13.00 WIB sampai selesai</li>
+        <li>Tempat: PTQ Amsa001, Gadog, Megamendung, Bogor</li>
+      </ul>
+
+      <h3>Ikatan dengan Al-Amien Prenduan</h3>
+      <p>Ketiga kyai yang membina PTQ Amsa001 merupakan alumni Pondok Pesantren Al-Amien Prenduan. Karena itu, kedatangan rombongan dari Madura ini menjadi kesempatan untuk bertemu kembali dengan keluarga besar Al-Amien di Bogor. Profil para kyai kami dapat dibaca di halaman <a href="/majelis-kyai">Majelis Kyai</a>.</p>
+      <p>Dalam ucapan sambutan di <a href="https://www.instagram.com/p/DfyMGEeppCo/" target="_blank" rel="noopener noreferrer">unggahan Instagram PTQ Amsa001</a>, pesantren berharap pertemuan ini mempererat ukhuwah, menyambung tali persaudaraan, dan menghadirkan keberkahan bagi seluruh keluarga besar Al-Amien. Tema acaranya berbunyi "Merajut Silaturahmi, Menguatkan Ukhuwah, Menebar Keberkahan".</p>
+
+      <h3>Terima kasih atas kehadirannya</h3>
+      <p>Kami mengucapkan terima kasih kepada KH. Ghozi Mubarok Idris, Ny. Hj. Zahrotul Wardah, serta seluruh rombongan dan pengurus IKBAL Bogor Raya yang berkenan hadir ke pesantren kami. Semoga silaturahmi ini menjadi jalan keberkahan bagi semua pihak. Kabar kegiatan pesantren lainnya bisa Ayah dan Bunda baca di tulisan tentang <a href="/artikel/guru-ptq-amsa-best-delegate-iyls-thailand-2026">guru kami yang meraih Best Delegate di IYLS 2026 Thailand</a>.</p>
+
+      <p><em>Gambar: poster kegiatan PTQ Amsa001</em></p>
+    `,
+    image: '/artikel/Artikel-30.jpg',
+    author: 'Bez',
+    publishedAt: '2026-12-18',
+    publishedTime: '08:00',
+    category: 'Kegiatan',
+    tags: ['kegiatan pesantren', 'pendidikan islam', 'pendidikan karakter']
+  },
 ];
