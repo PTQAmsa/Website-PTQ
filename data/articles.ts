@@ -1586,6 +1586,7 @@ export const articles: Article[] = [
 
       <h3>Wisuda di IBIK Bogor</h3>
       <p>Ust. Naqib mengikuti wisuda program sarjana dan pascasarjana IBIK tahun 2026. Beliau menempuh studi di jurusan Akuntansi Digital dan lulus dengan gelar S.Tr.Ak. Di belakang namanya juga tercantum CAAT. dan CTT., sebagaimana tertulis pada ucapan selamat dari pesantren.</p>
+      <p>Ust. Naqib adalah putra dari KH. Drs. Zubaidi, MM., Kepala Sekolah PTQ Amsa001 (profil lengkap beliau ada di halaman <a href="/majelis-kyai">Majelis Kyai</a>).</p>
       <p>Seluruh keluarga besar PTQ Amsa001 ikut bersyukur atas pencapaian ini. Ucapan selamat juga sudah kami bagikan di <a href="https://www.instagram.com/p/DgTfqXgTDgv/" target="_blank" rel="noopener noreferrer">unggahan Instagram PTQ Amsa001</a>, dan sejumlah pengikut akun kami menuliskan doa untuk beliau di kolom komentar.</p>
 
       <h3>Guru yang terus belajar</h3>
