@@ -1642,7 +1642,7 @@ export const articles: Article[] = [
     slug: 'silaturahmi-ikbal-bogor-raya-al-amien-prenduan-ptq-amsa',
     excerpt: 'Pada 15 November 2026, PTQ Amsa001 menerima silaturahmi IKBAL Bogor Raya bersama DR. KH. Ghozi Mubarok Idris dan rombongan Al-Amien Prenduan, Madura.',
     content: `
-      <p>Alhamdulillah, pada Ahad, 15 November 2026, PTQ Amsa001 menerima kunjungan DR. KH. Ghozi Mubarok Idris, M.A., dan Ny. Hj. Dra. Zahrotul Wardah, B.A., beserta rombongan dari Pondok Pesantren Al-Amien Prenduan, Sumenep, Madura.</p>
+      <p>Alhamdulillah, pada Ahad, 15 November 2026, PTQ Amsa001 menerima kunjungan DR. KH. Ghozi Mubarok Idris, M.A., Wakil Pimpinan Pondok Pesantren Al-Amien Prenduan, dan Ny. Hj. Dra. Zahrotul Wardah, B.A., istri almarhum KH. Moh. Idris Djauhari, beserta rombongan dari Sumenep, Madura. Kunjungan ini merupakan bagian dari perjalanan beliau ke Bogor pada 14–17 November 2026, yang rinciannya kami tulis di artikel <a href="/artikel/agenda-kunjungan-wakil-pimpinan-al-amien-prenduan-bogor">Agenda Kunjungan Wakil Pimpinan Al-Amien Prenduan ke Bogor</a>.</p>
 
       <h3>Tentang acara</h3>
       <p>Kunjungan ini berlangsung dalam rangka Silaturahmi dan Serasehan bersama Ikatan Keluarga Besar Al-Amien (IKBAL) Bogor Raya.</p>
@@ -1664,6 +1664,64 @@ export const articles: Article[] = [
     image: '/artikel/Artikel-30.jpg',
     author: 'Bez',
     publishedAt: '2026-12-18',
+    publishedTime: '08:00',
+    category: 'Kegiatan',
+    tags: ['kegiatan pesantren', 'pendidikan islam', 'pendidikan karakter']
+  },
+  {
+    id: '31',
+    title: 'Agenda Kunjungan Wakil Pimpinan Al-Amien Prenduan ke Bogor',
+    slug: 'agenda-kunjungan-wakil-pimpinan-al-amien-prenduan-bogor',
+    excerpt: 'Agenda kunjungan Wakil Pimpinan Al-Amien Prenduan, KH. Ghozi Mubarok Idris, ke Bogor pada 14–17 November 2026, dari PTQ Amsa001 hingga Puncak.',
+    content: `
+      <p>Pada 14–17 November 2026, DR. KH. Ghozi Mubarok Idris, M.A., Wakil Pimpinan Pondok Pesantren Al-Amien Prenduan, dan Ny. Hj. Zahrotul Wardah, istri almarhum KH. Moh. Idris Djauhari, berkunjung ke Bogor. Silaturahmi dan Serasehan bersama Ikatan Keluarga Besar Al-Amien (IKBAL) Bogor Raya di PTQ Amsa001 sudah kami tulis di artikel <a href="/artikel/silaturahmi-ikbal-bogor-raya-al-amien-prenduan-ptq-amsa">PTQ Amsa001 Terima Silaturahmi Rombongan Al-Amien Prenduan</a>. Tulisan ini melengkapinya dengan agenda perjalanan selama empat hari, sesuai agenda yang kami publikasikan.</p>
+
+      <h3>Rombongan dari Madura</h3>
+      <p>Rombongan terdiri atas lima orang, ditemani dua sopir:</p>
+      <ul>
+        <li>Ny. Hj. Zahrotul Wardah (istri almarhum KH. Moh. Idris Djauhari)</li>
+        <li>KH. Dr. Ghozi Mubarok, M.A.</li>
+        <li>KH. Bagus Amirullah</li>
+        <li>Ny. Hj. Faiqah Barirah</li>
+        <li>Ny. Hj. Umniatul Istiqlaliyah</li>
+      </ul>
+
+      <h3>Sabtu, 14 November: berangkat dari Madura</h3>
+      <p>Rombongan dijadwalkan berangkat dari Madura menuju Bogor sekitar pukul 16.00–17.00 WIB, dengan tujuan PTQ Amsa001.</p>
+
+      <h3>Ahad, 15 November: silaturahmi di PTQ Amsa001</h3>
+      <ul>
+        <li>11.00–13.00: istirahat</li>
+        <li>13.00–17.00: Silaturahmi dan Sarasehan bersama IKBAL Bogor Raya</li>
+      </ul>
+      <p>Dalam undangannya, pesantren mengajak keluarga besar IKBAL Bogor Raya hadir untuk silaturahmi, sarasehan, dan kumpul bersama. Untuk hidangan bersama, panitia menyiapkan 200 tusuk sate.</p>
+
+      <h3>Senin, 16 November: silaturahmi ke beberapa pesantren</h3>
+      <ul>
+        <li>07.00–09.00: menuju Pondok Pesantren Al Madinah, Jonggol</li>
+        <li>09.00–13.00: silaturahmi dan ziarah ke KH. Moh. Zaeni Zaenuddin di Ponpes Al Madinah, Jonggol, Bogor Timur</li>
+        <li>13.00–14.00: menuju Ponpes Bayt Al Hannan, Cileungsi</li>
+        <li>14.00–16.00: silaturahmi bersama pimpinan dan santri Bayt Al Hannan</li>
+        <li>16.00–17.30: menuju Kota Bogor, ke kediaman kerabat KH. Ghozi</li>
+        <li>17.30–19.00: silaturahmi</li>
+        <li>19.00–20.00: kembali ke PTQ Amsa001</li>
+      </ul>
+
+      <h3>Selasa, 17 November: rihlah dan kunjungan ke Puncak</h3>
+      <ul>
+        <li>08.00–12.00: rihlah tanazuhiyyah di Kebun Teh Puncak Cafetaria</li>
+        <li>13.00–22.00: kunjungan ke Pesantren Wadi Mubarok, Puncak, Bogor, dilanjutkan perjalanan pulang menuju Ponpes Al-Amien Prenduan</li>
+      </ul>
+      <p>Agenda mencatat bahwa waktu kegiatan hari Selasa dapat disesuaikan setelah lokasi kunjungan dan tempat rihlah terkonfirmasi.</p>
+
+      <h3>Ikatan keluarga besar Al-Amien</h3>
+      <p>Ketiga kyai yang membina PTQ Amsa001 merupakan alumni Pondok Pesantren Al-Amien Prenduan, sehingga kunjungan ini menjadi pertemuan yang berarti bagi keluarga besar Al-Amien di Bogor. Kami mengucapkan terima kasih kepada rombongan yang telah berkenan singgah, dan kepada seluruh pengurus serta anggota IKBAL Bogor Raya. Profil para kyai kami dapat dibaca di halaman <a href="/majelis-kyai">Majelis Kyai</a>.</p>
+
+      <p><em>Gambar: poster kegiatan PTQ Amsa001</em></p>
+    `,
+    image: '/artikel/Artikel-31.jpg',
+    author: 'Bez',
+    publishedAt: '2026-12-20',
     publishedTime: '08:00',
     category: 'Kegiatan',
     tags: ['kegiatan pesantren', 'pendidikan islam', 'pendidikan karakter']
