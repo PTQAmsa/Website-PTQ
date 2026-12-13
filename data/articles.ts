@@ -10,6 +10,8 @@ export interface Article {
   author: string;
   /** Tanggal terbit (WIB), format YYYY-MM-DD. Tanggal di masa depan = artikel terjadwal. */
   publishedAt: string;
+  /** Jam terbit (WIB), format HH:MM. Kosong = 00:00. */
+  publishedTime?: string;
   /** Diisi bila artikel direvisi besar, format YYYY-MM-DD. */
   updatedAt?: string;
   category: string;
@@ -1536,5 +1538,42 @@ export const articles: Article[] = [
     publishedAt: '2026-11-28',
     category: 'Kegiatan',
     tags: ['kegiatan pesantren', 'pendidikan karakter', 'pendidikan islam']
+  },
+  {
+    id: '27',
+    title: 'Spiritual Motivation di PTQ Amsa001 bersama Coach Heppy',
+    slug: 'spiritual-motivation-coach-heppy-chandrayana-ptq-amsa',
+    excerpt: 'PTQ Amsa001 mengadakan Spiritual Motivation bersama Coach Heppy Chandrayana pada 22 Desember 2026 untuk menguatkan motivasi dan karakter santri.',
+    content: `
+      <p>Pada Selasa, 22 Desember 2026, PTQ Amsa001 akan mengadakan program penguatan motivasi dan karakter santri bertajuk Spiritual Motivation. Temanya "Pesona Generasi Qur'ani Hiasi Langit Nusantara".</p>
+
+      <h3>Jadwal dan tempat</h3>
+      <ul>
+        <li>Hari dan tanggal: Selasa, 22 Desember 2026</li>
+        <li>Waktu: pukul 19.30 WIB sampai selesai</li>
+        <li>Tempat: Aula PTQ Amsa001</li>
+        <li>Pemateri: Coach Heppy Chandrayana, M.I.Kom.</li>
+      </ul>
+      <p>Kegiatan ini bersifat internal, diikuti oleh santri PTQ Amsa001.</p>
+
+      <h3>Mengapa santri perlu penguatan motivasi</h3>
+      <p>Menghafal dan memahami Al-Qur'an butuh waktu yang panjang. Ada hari ketika semangat sedang tinggi, ada juga hari ketika santri merasa lelah atau ragu dengan kemampuannya sendiri. Karena itu, selain halaqah dan murajaah harian, pesantren rutin mengadakan pembinaan untuk menumbuhkan kepercayaan diri, etos belajar, dan kecintaan santri terhadap Al-Qur'an. Spiritual Motivation termasuk dalam rangkaian pembinaan tersebut.</p>
+
+      <h3>Mengenal Coach Heppy Chandrayana</h3>
+      <p>Coach Heppy Chandrayana, M.I.Kom., dikenal sebagai MC Istana Negara, pengisi suara untuk siaran televisi (TV voice over), dan motivator nasional. Di akun Instagram <a href="https://www.instagram.com/heppy_chandrayana/" target="_blank" rel="noopener noreferrer">@heppy_chandrayana</a>, beliau menuliskan bidangnya: motivasi dan inspirasi, pelatihan public speaking dan MC, spiritual parenting, serta voice over.</p>
+      <p>Per 14 Desember 2026, akun tersebut diikuti sekitar 16,6 ribu orang dan memuat 770 unggahan. Bagi santri yang sedang belajar percaya diri berbicara di depan orang banyak, pengalaman seorang MC dan pelatih public speaking tentu menarik untuk didengarkan.</p>
+
+      <h3>Tentang temanya</h3>
+      <p>"Pesona Generasi Qur'ani Hiasi Langit Nusantara" mengajak santri membayangkan dirinya sebagai bagian dari generasi yang dekat dengan Al-Qur'an dan kelak membawa manfaat bagi bangsanya. Kami berharap sesi malam itu menambah semangat santri untuk menjaga hafalan, rajin belajar, dan berani mengejar cita-citanya.</p>
+      <p>Mohon doa dari Ayah dan Bunda agar acara berjalan lancar dan bermanfaat bagi para santri. Kabar kegiatan santri lainnya bisa dibaca di tulisan tentang <a href="/artikel/guru-ptq-amsa-best-delegate-iyls-thailand-2026">guru kami yang meraih Best Delegate di IYLS 2026 Thailand</a>.</p>
+
+      <p><em>Gambar: poster kegiatan PTQ Amsa001</em></p>
+    `,
+    image: '/artikel/Artikel-27.jpg',
+    author: 'Bez',
+    publishedAt: '2026-12-15',
+    publishedTime: '08:00',
+    category: 'Kegiatan',
+    tags: ['kegiatan pesantren', 'pendidikan karakter', 'kehidupan santri', 'tahfidz']
   },
 ];

@@ -2,18 +2,26 @@ import { articles, type Article } from '@/data/articles';
 
 /**
  * Artikel terjadwal: artikel baru tampil (halaman, daftar, sitemap) mulai
- * pukul 00:00 WIB pada tanggal `publishedAt`. Halaman artikel di-revalidate
- * tiap jam, jadi artikel muncul paling lambat ±1 jam setelahnya tanpa deploy.
+ * jam `publishedTime` (default 00:00) WIB pada tanggal `publishedAt`. Halaman
+ * artikel di-revalidate tiap jam, jadi artikel muncul paling lambat ±1 jam
+ * setelah jam terbit tanpa deploy.
  */
 
 const WIB_OFFSET_MS = 7 * 60 * 60 * 1000;
 
+function wibNow(now: Date): { date: string; time: string } {
+  const iso = new Date(now.getTime() + WIB_OFFSET_MS).toISOString();
+  return { date: iso.slice(0, 10), time: iso.slice(11, 16) };
+}
+
 function todayInWib(now: Date): string {
-  return new Date(now.getTime() + WIB_OFFSET_MS).toISOString().slice(0, 10);
+  return wibNow(now).date;
 }
 
 export function isPublished(article: Article, now = new Date()): boolean {
-  return article.publishedAt <= todayInWib(now);
+  const { date, time } = wibNow(now);
+  if (article.publishedAt !== date) return article.publishedAt < date;
+  return (article.publishedTime ?? '00:00') <= time;
 }
 
 /** Artikel yang sudah terbit, terbaru lebih dulu. */

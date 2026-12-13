@@ -92,6 +92,8 @@ Artikel tampil otomatis mulai pukul 00:00 WIB pada tanggal `publishedAt`
 daftar, halaman artikel, maupun sitemap. Jadi beberapa artikel bisa dimasukkan
 sekaligus dengan tanggal berbeda, misalnya tiap Senin.
 
+- Untuk jam terbit tertentu, tambahkan `publishedTime: '08:00'` (WIB, format
+  HH:MM; kosong = 00:00). Artikel tampil paling lambat ±1 jam setelah jam itu.
 - Jangan memberi tanggal mundur ke masa lalu untuk artikel baru.
 - Bila artikel lama direvisi besar, tambahkan `updatedAt: 'YYYY-MM-DD'`.
 - Sitemap (`/sitemap.xml`) diperbarui otomatis; tidak perlu diedit.
