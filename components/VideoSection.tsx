@@ -2,10 +2,9 @@
 
 import { useEffect, useRef, useState } from 'react';
 
-const VIDEO_ID = 'TX95SRptQBo';
 const YOUTUBE_ORIGIN = 'https://www.youtube.com';
 
-export default function VideoSection() {
+export default function VideoSection({ videoId }: { videoId: string }) {
   const sectionRef = useRef<HTMLElement>(null);
   const iframeRef = useRef<HTMLIFrameElement>(null);
   // iframe baru dimuat saat pertama kali terlihat, lalu tidak pernah dimuat ulang.
@@ -41,7 +40,7 @@ export default function VideoSection() {
       {hasBeenVisible && (
         <iframe
           ref={iframeRef}
-          src={`${YOUTUBE_ORIGIN}/embed/${VIDEO_ID}?autoplay=1&mute=1&loop=1&playlist=${VIDEO_ID}&controls=1&rel=0&modestbranding=1&playsinline=1&enablejsapi=1`}
+          src={`${YOUTUBE_ORIGIN}/embed/${videoId}?autoplay=1&mute=1&loop=1&playlist=${videoId}&controls=1&rel=0&modestbranding=1&playsinline=1&enablejsapi=1`}
           title="Pesantren Tadabbur Al-Qur'an Amsa001"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           allowFullScreen

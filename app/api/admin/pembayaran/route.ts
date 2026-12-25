@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { isAdminRequest } from '@/lib/admin-auth';
-import { BIAYA_PENDAFTARAN, formatRupiah } from '@/lib/config/psb';
+import { ambilPengaturan } from '@/lib/cms/baca';
+import { formatRupiah } from '@/lib/config/psb';
 import { catatLog } from '@/lib/psb/log';
 import { METODE_BAYAR, isOpsi, labelMetodeBayar } from '@/lib/psb/pilihan';
 import { getSupabaseAdmin } from '@/lib/supabase/server';
@@ -38,7 +39,7 @@ export async function PATCH(req: NextRequest) {
   const supabase = getSupabaseAdmin();
   const { data: reg, error: fetchError } = await supabase
     .from('pendaftaran_santri')
-    .select('id, payment_status, payment_method')
+    .select('id, payment_status, payment_method, payment_amount')
     .eq('id', registrationId)
     .maybeSingle();
 
@@ -46,9 +47,11 @@ export async function PATCH(req: NextRequest) {
     return NextResponse.json({ error: 'Pendaftaran tidak ditemukan' }, { status: 404 });
   }
 
+  // Biaya yang berlaku saat mendaftar, walau admin sudah mengubah biaya setelahnya
+  const biaya: number = reg.payment_amount ?? (await ambilPengaturan()).biayaPendaftaran;
   const now = new Date().toISOString();
   const update = lunas
-    ? { payment_status: 'paid', payment_method: metode, payment_date: now, payment_amount: BIAYA_PENDAFTARAN, updated_at: now }
+    ? { payment_status: 'paid', payment_method: metode, payment_date: now, payment_amount: biaya, updated_at: now }
     : { payment_status: 'pending', payment_method: null, payment_date: null, updated_at: now };
 
   const { error } = await supabase.from('pendaftaran_santri').update(update).eq('id', registrationId);
@@ -67,7 +70,7 @@ export async function PATCH(req: NextRequest) {
         { kolom: 'Pembayaran', dari: statusLama, ke: lunas ? 'Lunas' : 'Belum bayar' },
         { kolom: 'Metode', dari: labelMetodeBayar(reg.payment_method), ke: lunas ? labelMetodeBayar(metode as string) : null },
       ].filter((p) => p.dari !== p.ke),
-      catatan: lunas ? `Biaya pendaftaran ${formatRupiah(BIAYA_PENDAFTARAN)}.` : undefined,
+      catatan: lunas ? `Biaya pendaftaran ${formatRupiah(biaya)}.` : undefined,
     },
   });
 

@@ -3,8 +3,12 @@ import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/next';
+import BackToTop from '../components/BackToTop';
 import WhatsAppFloat from '../components/WhatsAppFloat';
 import PemuatHalaman from '../components/PemuatHalaman';
+import { PengaturanProvider } from '../components/PengaturanProvider';
+import { ambilPengaturan } from '../lib/cms/baca';
+import { tampilWhatsApp } from '../lib/cms/pengaturan';
 
 const plusJakartaSans = Plus_Jakarta_Sans({ subsets: ["latin"] });
 
@@ -53,11 +57,14 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const pengaturan = await ambilPengaturan();
+  const telepon = tampilWhatsApp(pengaturan.whatsapp).replaceAll(' ', '-');
+
   return (
     <html lang="id" className="scroll-smooth">
       <head>
@@ -74,8 +81,8 @@ export default function RootLayout({
               "logo": "https://www.ptqamsa.id/Logo-color.png",
               "image": "https://www.ptqamsa.id/hero-bg-1.jpg",
               "description": "Pesantren tahfidz dan tadabbur Al-Qur'an putra-putri di Gadog, Megamendung, Bogor, dengan kurikulum Mu'adalah setara SMP–SMA",
-              "telephone": "+62-856-9225-3516",
-              "email": "pesantrentaddaburquran@gmail.com",
+              "telephone": telepon,
+              "email": pengaturan.email,
               "address": {
                 "@type": "PostalAddress",
                 "streetAddress": "Jl. Cikopo Selatan, Gg. Yulias, Kampung Sukabirus, Desa Gadog",
@@ -90,25 +97,25 @@ export default function RootLayout({
                 "latitude": -6.6629298,
                 "longitude": 106.8781296
               },
-              "hasMap": "https://maps.app.goo.gl/1H7EXzVznGXvpLG7A",
+              "hasMap": pengaturan.maps,
               "contactPoint": {
                 "@type": "ContactPoint",
                 "contactType": "Admissions",
-                "telephone": "+62-856-9225-3516",
-                "email": "pesantrentaddaburquran@gmail.com",
+                "telephone": telepon,
+                "email": pengaturan.email,
                 "availableLanguage": ["Indonesian", "Arabic", "English"]
               },
               "sameAs": [
-                "https://www.instagram.com/ptqamsa001",
-                "https://www.youtube.com/@pesantrentadabburalquranamsa",
-                "https://www.facebook.com/profile.php?id=61595199511907"
+                `https://www.instagram.com/${pengaturan.instagram}`,
+                pengaturan.youtube,
+                pengaturan.facebook
               ],
               "foundingDate": "2021",
               "founder": {
                 "@type": "Person",
                 "name": "KH. Drs. Aminullah Tsamud"
               }
-            })
+            }).replace(/</g, "\\u003c")
           }}
         />
         
@@ -126,8 +133,11 @@ export default function RootLayout({
         />
       </head>
       <body className={plusJakartaSans.className}>
-        {children}
-        <WhatsAppFloat />
+        <PengaturanProvider nilai={pengaturan}>
+          {children}
+          <BackToTop />
+          <WhatsAppFloat />
+        </PengaturanProvider>
         <PemuatHalaman />
         <Analytics />
         <SpeedInsights />

@@ -821,7 +821,7 @@ export const articles: Article[] = [
       <li>Tes <em>Multiple Intelligence</em> (MI)</li>
       </ul>
 
-      <p>Tes MI membantu kami mengenali jenis kecerdasan dan gaya belajar tiap anak, misalnya linguistik, logika-matematika, visual-spasial, kinestetik, atau interpersonal, supaya bimbingannya lebih pas. Penjelasannya ada di halaman <a href="/tes-bakat">Tes MI</a>.</p>
+      <p>Tes Bakat membantu kami mengenali jenis kecerdasan dan gaya belajar tiap anak, misalnya linguistik, logika-matematika, visual-spasial, kinestetik, atau interpersonal, supaya bimbingannya lebih pas. Penjelasannya ada di halaman <a href="/tes-bakat">Tes Bakat</a>.</p>
 
       <h3>Rincian biaya</h3>
       <p>Rincian di bawah ini berlaku saat artikel ini terbit.</p>

@@ -78,6 +78,6 @@ export function isAdminRequest(req: NextRequest): boolean {
 
 /** Tujuan redirect setelah login — hanya halaman admin internal (cegah open redirect). */
 export function safeAdminRedirectPath(next: unknown): string {
-  if (typeof next === 'string' && /^\/admin\/[A-Za-z0-9/_-]*$/.test(next)) return next;
+  if (typeof next === 'string' && /^\/admin(\/[A-Za-z0-9/_-]*)?$/.test(next)) return next;
   return '/admin/pendaftaran';
 }

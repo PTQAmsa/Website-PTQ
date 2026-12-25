@@ -2,6 +2,9 @@ import type { ReactNode } from 'react';
 import type { Metadata } from 'next';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import HeaderHalaman from '@/components/HeaderHalaman';
+import { ambilPengaturan } from '@/lib/cms/baca';
+import { tahunAjaran } from '@/lib/cms/pengaturan';
 import { cariPendaftarDariToken } from '@/lib/psb/lengkapi';
 import { linkWhatsApp } from '@/lib/psb/pilihan';
 import LengkapiForm, { type DataAwal } from './LengkapiForm';
@@ -14,8 +17,6 @@ export const metadata: Metadata = {
   referrer: 'no-referrer', // token di URL tidak ikut terkirim ke situs lain
 };
 
-const WA_ADMIN = '6285692253516';
-
 interface PageProps {
   params: Promise<{ token: string }>;
 }
@@ -23,6 +24,7 @@ interface PageProps {
 export default async function LengkapiPage({ params }: PageProps) {
   const { token } = await params;
   const pendaftar = await cariPendaftarDariToken(token);
+  const pengaturan = await ambilPengaturan();
 
   let isi: ReactNode;
   if (!pendaftar) {
@@ -62,17 +64,17 @@ export default async function LengkapiPage({ params }: PageProps) {
   return (
     <main className="min-h-screen bg-gray-50">
       <Navbar />
-      <section className="bg-gradient-to-br from-blue-800 via-blue-900 to-blue-950 pb-10 pt-24 text-center md:pt-32">
-        <h1 className="px-4 text-3xl font-bold text-white md:text-5xl">Lengkapi Data Pendaftaran</h1>
-        <p className="mt-3 px-4 text-blue-100">Penerimaan Santri Baru PTQ Amsa001 Tahun Ajaran 2027/2028</p>
-      </section>
+      <HeaderHalaman judul="Lengkapi Data Pendaftaran">
+        Penerimaan Santri Baru PTQ Amsa001 Tahun Ajaran {tahunAjaran(pengaturan, '/')}
+      </HeaderHalaman>
       <section className="px-4 py-10">{isi}</section>
       <Footer />
     </main>
   );
 }
 
-function Pesan({ judul, teks, sukses = false }: { judul: string; teks: string; sukses?: boolean }) {
+async function Pesan({ judul, teks, sukses = false }: { judul: string; teks: string; sukses?: boolean }) {
+  const { whatsapp } = await ambilPengaturan();
   return (
     <div className="mx-auto max-w-xl rounded-2xl bg-white p-8 text-center shadow-md">
       <div className={`mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full text-2xl ${sukses ? 'bg-emerald-100' : 'bg-amber-100'}`}>
@@ -81,7 +83,7 @@ function Pesan({ judul, teks, sukses = false }: { judul: string; teks: string; s
       <h2 className="mb-3 text-2xl font-bold text-blue-900">{judul}</h2>
       <p className="mb-6 text-gray-600">{teks}</p>
       <a
-        href={linkWhatsApp(WA_ADMIN)}
+        href={linkWhatsApp(whatsapp)}
         target="_blank"
         rel="noopener noreferrer"
         className="inline-block rounded-full bg-emerald-600 px-6 py-3 font-semibold text-white hover:bg-emerald-700"

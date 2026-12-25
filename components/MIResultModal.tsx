@@ -1,9 +1,8 @@
 'use client';
 
 import { useState } from 'react';
+import { usePengaturan } from '@/components/PengaturanProvider';
 import miQuestions from '../data/miQuestions';
-
-const WA_NUMBER = "6285692253516";
 
 const MI_DESCRIPTIONS: Record<string, string> = {
   Linguistik: "Kamu berbakat dalam bahasa, komunikasi, dan ekspresi verbal. Cocok untuk bidang sastra, jurnalistik, atau dakwah.",
@@ -24,6 +23,7 @@ interface Props {
 }
 
 export default function MIResultModal({ answers, onClose }: Props) {
+  const nomorAdmin = usePengaturan().whatsapp;
   const [step, setStep] = useState<'form' | 'result'>('form');
   const [nama, setNama] = useState('');
   const [whatsapp, setWhatsapp] = useState('');
@@ -168,7 +168,7 @@ export default function MIResultModal({ answers, onClose }: Props) {
 
               {/* CTA WhatsApp */}
               <a
-                href={`https://wa.me/${WA_NUMBER}?text=${waMessage}`}
+                href={`https://wa.me/${nomorAdmin}?text=${waMessage}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-center gap-3 w-full bg-green-500 hover:bg-green-400 text-white py-4 rounded-xl font-bold text-base transition hover:scale-105 shadow-md mb-4"

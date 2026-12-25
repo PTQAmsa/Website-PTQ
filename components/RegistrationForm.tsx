@@ -2,7 +2,9 @@
 
 import React, { ChangeEvent, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
-import { LABEL_AWAL_TAHUN_AJARAN, USIA_MAX, USIA_MIN, hitungUsia } from "@/lib/config/psb";
+import { usePengaturan } from "@/components/PengaturanProvider";
+import { awalTahunAjaran, labelAwalTahunAjaran, rentangUsia } from "@/lib/cms/pengaturan";
+import { hitungUsia } from "@/lib/config/psb";
 import {
   HUBUNGAN_KONTAK,
   JENIS_KELAMIN,
@@ -63,6 +65,7 @@ export default function RegistrationForm() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [errorMessage, setErrorMessage] = useState("");
 
+  const pengaturan = usePengaturan();
   const router = useRouter();
   const topRef = useRef<HTMLDivElement>(null);
 
@@ -84,10 +87,10 @@ export default function RegistrationForm() {
 
   const validate = (): string | null => {
     if (form.namaLengkap.trim().length < 2) return "Nama lengkap minimal 2 karakter.";
-    const usia = hitungUsia(form.tanggalLahir);
+    const usia = hitungUsia(form.tanggalLahir, awalTahunAjaran(pengaturan));
     if (usia === null) return "Tanggal lahir tidak valid.";
-    if (usia < USIA_MIN || usia > USIA_MAX) {
-      return `Usia calon santri harus ${USIA_MIN}–${USIA_MAX} tahun pada awal tahun ajaran (${LABEL_AWAL_TAHUN_AJARAN}). Usia ananda saat itu: ${usia} tahun. Silakan hubungi admin via WhatsApp bila ada pertimbangan khusus.`;
+    if (usia < pengaturan.usiaMin || usia > pengaturan.usiaMax) {
+      return `Usia calon santri harus ${rentangUsia(pengaturan)} tahun pada awal tahun ajaran (${labelAwalTahunAjaran(pengaturan)}). Usia ananda saat itu: ${usia} tahun. Silakan hubungi admin via WhatsApp bila ada pertimbangan khusus.`;
     }
     if (!POLA_WHATSAPP.test(form.noWhatsapp)) return "Nomor WhatsApp tidak valid. Gunakan angka, contoh: 08123456789";
     if (form.email.trim() && !POLA_EMAIL.test(form.email.trim())) return "Format email tidak valid.";
@@ -190,7 +193,7 @@ export default function RegistrationForm() {
             checked={setujuPrivasi}
             onChange={(e) => setSetujuPrivasi(e.target.checked)}
             aria-label="Saya setuju dengan Pemberitahuan Privasi"
-            className="mt-0.5 h-4 w-4 shrink-0 cursor-pointer accent-emerald-600"
+            className="mt-0.5 h-4 w-4 shrink-0 cursor-pointer accent-blue-700"
           />
           <p>
             Saya setuju data yang saya isi digunakan untuk proses penerimaan santri sesuai <PrivasiLink />.
@@ -201,7 +204,7 @@ export default function RegistrationForm() {
         <button
           type="submit"
           disabled={isSubmitting}
-          className="mt-6 w-full rounded-lg bg-emerald-600 px-5 py-3 font-semibold text-white hover:bg-emerald-700 disabled:opacity-50"
+          className="mt-6 w-full rounded-lg bg-blue-700 px-5 py-3 font-semibold text-white transition-colors hover:bg-blue-800 active:bg-blue-950 disabled:opacity-50"
         >
           {isSubmitting ? "Mengirim..." : "Kirim Pendaftaran"}
         </button>

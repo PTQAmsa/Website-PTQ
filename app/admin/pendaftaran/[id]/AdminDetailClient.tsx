@@ -3,7 +3,9 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { BIAYA_PENDAFTARAN, PEMBAYARAN_ONLINE_AKTIF, formatRupiah, hitungUsia } from '@/lib/config/psb';
+import { usePengaturan } from '@/components/PengaturanProvider';
+import { awalTahunAjaran } from '@/lib/cms/pengaturan';
+import { PEMBAYARAN_ONLINE_AKTIF, formatRupiah, hitungUsia } from '@/lib/config/psb';
 import {
   JENIS_KELAMIN,
   JENIS_PENDAFTARAN,
@@ -82,7 +84,7 @@ function formatDate(iso: string | null | undefined) {
   });
 }
 
-function formatTanggalLahir(iso: string | null | undefined) {
+function formatTanggalLahir(iso: string | null | undefined, awalAjaran: string) {
   if (!iso) return '-';
   const [y, m, d] = iso.split('-').map(Number);
   const tanggal = new Date(Date.UTC(y, m - 1, d)).toLocaleDateString('id-ID', {
@@ -91,7 +93,7 @@ function formatTanggalLahir(iso: string | null | undefined) {
     year: 'numeric',
     timeZone: 'UTC',
   });
-  const usia = hitungUsia(iso);
+  const usia = hitungUsia(iso, awalAjaran);
   return usia === null ? tanggal : `${tanggal} (${usia} th saat masuk)`;
 }
 
@@ -120,6 +122,7 @@ export default function AdminDetailClient({
   riwayat,
   riwayatTersedia,
 }: Props) {
+  const pengaturan = usePengaturan();
   const router = useRouter();
   const pasFotoUrl = documents.find((d) => d.key === 'url_pas_foto')?.url;
   const contact = getRegistrantContact(reg);
@@ -447,7 +450,7 @@ export default function AdminDetailClient({
               </div>
               <Field label="Nama Lengkap" value={reg.nama_lengkap} />
               <Field label="Jenis Kelamin" value={labelOpsi(JENIS_KELAMIN, reg.jenis_kelamin)} />
-              <Field label="Tanggal Lahir" value={formatTanggalLahir(reg.tanggal_lahir)} />
+              <Field label="Tanggal Lahir" value={formatTanggalLahir(reg.tanggal_lahir, awalTahunAjaran(pengaturan))} />
               <Field label="Jenis Pendaftaran" value={labelOpsi(JENIS_PENDAFTARAN, reg.jenis_pendaftaran)} />
               <Field label="Lulusan" value={labelOpsi(LULUSAN, reg.lulusan)} />
               <Field label="Asal Sekolah" value={reg.asal_sekolah} />
@@ -538,7 +541,7 @@ export default function AdminDetailClient({
             </span>
           </div>
           <p className="text-xs text-gray-400 mb-4">
-            {formatRupiah(BIAYA_PENDAFTARAN)} — bisa dibayar online (transfer) atau offline (tunai di pesantren).
+            {formatRupiah(reg.payment_amount ?? pengaturan.biayaPendaftaran)} — bisa dibayar online (transfer) atau offline (tunai di pesantren).
           </p>
           {sudahLunas ? (
             <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-gray-700">
@@ -651,7 +654,7 @@ export default function AdminDetailClient({
               </dd>
             </div>
             <Field label="Order ID" value={reg.order_id} />
-            <Field label="Jumlah" value={formatRupiah(reg.payment_amount ?? BIAYA_PENDAFTARAN)} />
+            <Field label="Jumlah" value={formatRupiah(reg.payment_amount ?? pengaturan.biayaPendaftaran)} />
             <Field label="Tanggal Bayar" value={formatDate(reg.payment_date)} />
             <Field label="Metode Bayar" value={reg.payment_method} />
             <div className="sm:col-span-2">

@@ -1,5 +1,8 @@
 # Panduan Mengelola Artikel
 
+> Artikel bisa ditulis dan diubah di `/admin/artikel` (lihat `docs/PANDUAN_CMS.md`).
+> Cara di bawah ini tetap berlaku untuk menambah artikel lewat kode.
+
 ## Struktur Folder
 
 ```

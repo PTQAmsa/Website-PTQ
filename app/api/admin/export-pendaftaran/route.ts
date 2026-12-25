@@ -1,5 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { isAdminRequest } from '@/lib/admin-auth';
+import { ambilPengaturan } from '@/lib/cms/baca';
+import { awalTahunAjaran } from '@/lib/cms/pengaturan';
 import { hitungUsia } from '@/lib/config/psb';
 import {
   JENIS_KELAMIN,
@@ -34,6 +36,7 @@ export async function GET(req: NextRequest) {
     return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
   }
 
+  const awalAjaran = awalTahunAjaran(await ambilPengaturan());
   const { data, error } = await getSupabaseAdmin()
     .from('pendaftaran_santri')
     .select('*')
@@ -70,7 +73,7 @@ export async function GET(req: NextRequest) {
       labelOpsi(JENIS_KELAMIN, r.jenis_kelamin),
       r.tempat_lahir,
       r.tanggal_lahir ? r.tanggal_lahir.split('-').reverse().join('/') : '',
-      r.tanggal_lahir ? hitungUsia(r.tanggal_lahir) : '',
+      r.tanggal_lahir ? hitungUsia(r.tanggal_lahir, awalAjaran) : '',
       labelOpsi(JENIS_PENDAFTARAN, r.jenis_pendaftaran),
       labelOpsi(LULUSAN, r.lulusan),
       r.asal_sekolah,

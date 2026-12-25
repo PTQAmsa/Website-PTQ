@@ -22,6 +22,8 @@ export default function PemuatHalaman() {
       const link = (e.target as Element).closest('a');
       if (!link || link.target === '_blank' || link.hasAttribute('download')) return;
       const url = new URL(link.href, location.href);
+      // Di admin, pindah halaman bisa dibatalkan (perubahan belum disimpan); layar ini akan tertahan
+      if (location.pathname.startsWith('/admin')) return;
       if (url.origin !== location.origin || url.pathname === location.pathname) return;
       setTujuan(url.pathname);
     }

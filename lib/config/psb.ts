@@ -1,9 +1,7 @@
 /**
- * Konfigurasi PSB (Penerimaan Santri Baru) yang dipakai lintas server.
- * Ubah nominal di sini saja — Midtrans, callback, email, admin, dan
- * integrasi keuangan semuanya membaca konstanta ini.
+ * Konfigurasi PSB (Penerimaan Santri Baru) yang diatur lewat kode. Biaya, batas
+ * usia, dan tahun ajaran diatur admin di CMS (lihat lib/cms/pengaturan.ts).
  */
-export const BIAYA_PENDAFTARAN = 200_000;
 
 /**
  * Pembayaran online lewat Midtrans. Dimatikan selama perizinan Midtrans
@@ -13,20 +11,10 @@ export const BIAYA_PENDAFTARAN = 200_000;
  */
 export const PEMBAYARAN_ONLINE_AKTIF = false;
 
-/**
- * Batas usia calon santri, dihitung pada awal tahun ajaran — bukan saat
- * mendaftar. Syarat tertulis di website juga 11–15 tahun
- * (dulu 12–15, dilonggarkan Nov 2026).
- */
-export const USIA_MIN = 11;
-export const USIA_MAX = 15;
-export const AWAL_TAHUN_AJARAN = '2027-07-01';
-export const LABEL_AWAL_TAHUN_AJARAN = 'Juli 2027';
-
 const ISO_DATE = /^(\d{4})-(\d{2})-(\d{2})$/;
 
 /** Usia dalam tahun penuh pada `padaTanggal`; null bila tanggal tidak valid. */
-export function hitungUsia(tanggalLahir: string, padaTanggal: string = AWAL_TAHUN_AJARAN): number | null {
+export function hitungUsia(tanggalLahir: string, padaTanggal: string): number | null {
   const lahir = ISO_DATE.exec(tanggalLahir);
   const acuan = ISO_DATE.exec(padaTanggal);
   if (!lahir || !acuan) return null;

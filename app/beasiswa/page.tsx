@@ -1,10 +1,10 @@
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
-import BackToTop from '@/components/BackToTop';
 import { URL_FORMULIR_PENDAFTARAN } from '@/lib/config/psb';
 import type { Metadata } from 'next';
-import Breadcrumb from '@/components/Breadcrumb';
-import HeaderDecor from '@/components/HeaderDecor';
+import { ambilPengaturan } from '@/lib/cms/baca';
+import { linkWhatsApp } from '@/lib/psb/pilihan';
+import HeaderHalaman from '@/components/HeaderHalaman';
 
 export const metadata: Metadata = {
   title: "Beasiswa Yatim & Dhuafa | PTQ Amsa001",
@@ -12,25 +12,16 @@ export const metadata: Metadata = {
   alternates: { canonical: '/beasiswa' },
 };
 
-export default function Beasiswa() {
+export default async function Beasiswa() {
+  const pengaturan = await ambilPengaturan();
+
   return (
     <main className="min-h-screen">
       <Navbar />
-      <BackToTop />
       
-      {/* Hero Section */}
-      <section className="relative overflow-hidden pt-24 pb-16 bg-gradient-to-br from-blue-800 to-blue-900">
-        <HeaderDecor />
-        <div className="parallax-isi relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <Breadcrumb items={[{ name: 'Beasiswa', path: '/beasiswa' }]} />
-          <h1 className="text-4xl md:text-5xl font-bold text-white text-center mb-6">
-            Program Beasiswa
-          </h1>
-          <p className="text-xl text-blue-100 text-center max-w-3xl mx-auto">
-            Program Khusus Yatim &amp; Dhuafa
-          </p>
-        </div>
-      </section>
+      <HeaderHalaman judul="Program Beasiswa" jejak={{ name: 'Beasiswa', path: '/beasiswa' }}>
+        Program Khusus Yatim &amp; Dhuafa
+      </HeaderHalaman>
 
       {/* Content Section */}
       <section className="py-16 bg-white">
@@ -85,7 +76,7 @@ export default function Beasiswa() {
                 Daftar Santri Baru
               </a>
               <a
-                href="https://wa.me/6285692253516"
+                href={linkWhatsApp(pengaturan.whatsapp)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-white text-blue-900 px-8 py-4 rounded-full font-semibold text-lg hover:bg-gray-100 transition"

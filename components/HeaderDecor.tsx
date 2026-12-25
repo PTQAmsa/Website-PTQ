@@ -1,14 +1,25 @@
+const LEBAR = 120;
+
 /**
- * Hiasan latar header biru (cahaya lembut + motif) yang bergerak lebih lambat
- * dari isi saat halaman digulir (efek parallax, lihat .parallax-bg di
- * globals.css). Pasang sebagai anak pertama <section> yang `relative overflow-hidden`.
+ * Garis deretan lengkung seperti arkade gedung pesantren. Pasang sebagai anak
+ * pertama elemen biru yang `relative overflow-hidden`.
  */
 export default function HeaderDecor() {
   return (
-    <div aria-hidden="true" className="parallax-bg pointer-events-none absolute inset-0">
-      <div className="absolute -top-20 -left-16 h-72 w-72 rounded-full bg-yellow-400/15 blur-3xl" />
-      <div className="absolute -bottom-28 right-[-4rem] h-96 w-96 rounded-full bg-blue-400/25 blur-3xl" />
-      <div className="absolute inset-0 opacity-20 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC4wNSI+PHBhdGggZD0iTTM2IDE0YzMuMzEgMCA2LTIuNjkgNi02cy0yLjY5LTYtNi02LTYgMi42OS02IDYgMi42OSA2IDYgNnptMC00YzEuMSAwIDItLjkgMi0ycy0uOS0yLTItMi0yIC45LTIgMiAuOSAyIDIgMnoiLz48L2c+PC9nPjwvc3ZnPg==')]" />
-    </div>
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 600 260"
+      fill="none"
+      stroke="#fff"
+      strokeWidth="2"
+      className="pointer-events-none absolute hidden md:block bottom-0 right-0 h-full max-h-80 opacity-15"
+    >
+      {[0, 1, 2, 3, 4].map((i) => (
+        <g key={i} transform={`translate(${i * LEBAR} 0)`}>
+          <path d="M8 262V112a52 52 0 0 1 104 0v150" />
+          <path d="M24 262V112a36 36 0 0 1 72 0v150" />
+        </g>
+      ))}
+    </svg>
   );
 }

@@ -1,6 +1,7 @@
 ﻿import { NextRequest, NextResponse } from 'next/server';
 import { isAdminRequest } from '@/lib/admin-auth';
-import { BIAYA_PENDAFTARAN, PEMBAYARAN_ONLINE_AKTIF } from '@/lib/config/psb';
+import { ambilPengaturan } from '@/lib/cms/baca';
+import { PEMBAYARAN_ONLINE_AKTIF } from '@/lib/config/psb';
 import { createPaymentLink } from '@/lib/services/midtrans';
 import { sendPaymentLinkToParent } from '@/lib/services/email';
 import { getSupabaseAdmin } from '@/lib/supabase/server';
@@ -41,7 +42,7 @@ export async function POST(req: NextRequest) {
   const { data: reg, error: fetchError } = await supabase
     .from('pendaftaran_santri')
     .select(
-      'id, nama_lengkap, no_whatsapp_ortu, email_ortu, no_whatsapp_wali, email_wali, payment_status, payment_link, order_id'
+      'id, nama_lengkap, no_whatsapp_ortu, email_ortu, no_whatsapp_wali, email_wali, payment_status, payment_amount, payment_link, order_id'
     )
     .eq('id', registrationId)
     .single();
@@ -70,13 +71,14 @@ export async function POST(req: NextRequest) {
   // pernah dipakai, dan link lama kadaluarsa setelah 24 jam. order_id lama
   // tetap tercatat di payment_logs sehingga callback-nya masih bisa dicocokkan.
   const orderId = generateOrderId();
+  const biaya: number = reg.payment_amount ?? (await ambilPengaturan()).biayaPendaftaran;
 
   // Call Midtrans
   let paymentResponse: { payment_url: string; order_id: string };
   try {
     paymentResponse = await createPaymentLink({
       order_id: orderId,
-      gross_amount: BIAYA_PENDAFTARAN,
+      gross_amount: biaya,
       customer_details: {
         first_name: reg.nama_lengkap,
         phone: sanitizePhone(contact.whatsapp),
@@ -85,7 +87,7 @@ export async function POST(req: NextRequest) {
       item_details: [
         {
           id: 'biaya_pendaftaran',
-          price: BIAYA_PENDAFTARAN,
+          price: biaya,
           quantity: 1,
           name: 'Biaya Pendaftaran Santri Baru',
         },
@@ -106,6 +108,7 @@ export async function POST(req: NextRequest) {
       payment_link: paymentUrl,
       order_id: orderId,
       payment_status: 'pending',
+      payment_amount: biaya, // dicocokkan lagi di callback Midtrans
       updated_at: new Date().toISOString(),
     })
     .eq('id', registrationId);
@@ -137,7 +140,7 @@ export async function POST(req: NextRequest) {
 
   // Send email to parent/guardian (non-blocking)
   sendPaymentLinkToParent(
-    { id: reg.id, nama_lengkap: reg.nama_lengkap, order_id: orderId, email: contact.email },
+    { id: reg.id, nama_lengkap: reg.nama_lengkap, order_id: orderId, payment_amount: biaya, email: contact.email },
     paymentUrl
   ).catch((err) => console.error('[generate-payment-link] Email error:', err));
 

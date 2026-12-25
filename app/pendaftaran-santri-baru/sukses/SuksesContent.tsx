@@ -2,27 +2,27 @@
 
 import { useSearchParams } from "next/navigation";
 import { useState } from "react";
-import { BIAYA_PENDAFTARAN, PEMBAYARAN_ONLINE_AKTIF, formatRupiah } from "@/lib/config/psb";
+import { usePengaturan } from "@/components/PengaturanProvider";
+import { PEMBAYARAN_ONLINE_AKTIF, formatRupiah } from "@/lib/config/psb";
 
-const BIAYA = formatRupiah(BIAYA_PENDAFTARAN);
-
-const NEXT_STEPS = PEMBAYARAN_ONLINE_AKTIF
+const nextSteps = (biaya: string) => PEMBAYARAN_ONLINE_AKTIF
   ? [
       "Simpan Nomor Pendaftaran Anda sebagai referensi",
       "Tunggu link pembayaran dari admin (maks. 24 jam) via WhatsApp/email",
-      `Selesaikan pembayaran biaya pendaftaran ${BIAYA} melalui link tersebut`,
+      `Selesaikan pembayaran biaya pendaftaran ${biaya} melalui link tersebut`,
       "Setelah pembayaran berhasil, Anda akan menerima konfirmasi",
     ]
   : [
       "Simpan Nomor Pendaftaran Anda sebagai referensi",
       "Admin menghubungi Anda melalui WhatsApp dan mengirimkan link pribadi untuk melengkapi data",
       "Lengkapi data dan unggah dokumen (KK, akta kelahiran, ijazah/SKL, KTP orang tua/wali, pas foto) melalui link tersebut",
-      `Membayar biaya pendaftaran ${BIAYA}, bisa online (transfer) atau offline (langsung di pesantren). Info pembayaran dari admin via WhatsApp`,
+      `Membayar biaya pendaftaran ${biaya}, bisa online (transfer) atau offline (langsung di pesantren). Info pembayaran dari admin via WhatsApp`,
       "Calon santri mengikuti tes masuk sesuai jadwal yang disampaikan admin",
       "Hasil seleksi diumumkan oleh admin",
     ];
 
 export default function SuksesContent() {
+  const biaya = formatRupiah(usePengaturan().biayaPendaftaran);
   const searchParams = useSearchParams();
   const id = searchParams.get("id");
   const rawName = searchParams.get("name");
@@ -105,7 +105,7 @@ export default function SuksesContent() {
           </div>
           <p className="text-amber-800 text-sm leading-relaxed">
             <span className="font-semibold">Informasi Pembayaran:</span> Link pembayaran sebesar{" "}
-            <span className="font-semibold">{BIAYA}</span> akan dikirimkan oleh admin ke nomor
+            <span className="font-semibold">{biaya}</span> akan dikirimkan oleh admin ke nomor
             WhatsApp/email Anda dalam <span className="font-semibold">24 jam</span>.
           </p>
         </div>
@@ -116,7 +116,7 @@ export default function SuksesContent() {
       <div>
         <h3 className="text-base font-semibold text-blue-900 mb-4">Langkah Selanjutnya</h3>
         <ol className="space-y-3">
-          {NEXT_STEPS.map((step, i) => (
+          {nextSteps(biaya).map((step, i) => (
             <li key={i} className="flex items-start gap-3">
               <span className="flex-shrink-0 w-6 h-6 rounded-full bg-emerald-100 text-emerald-700 text-xs font-bold flex items-center justify-center mt-0.5">
                 {i + 1}

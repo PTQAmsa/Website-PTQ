@@ -1,9 +1,7 @@
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
-import BackToTop from '@/components/BackToTop';
 import type { Metadata } from 'next';
-import Breadcrumb from '@/components/Breadcrumb';
-import HeaderDecor from '@/components/HeaderDecor';
+import HeaderHalaman from '@/components/HeaderHalaman';
 
 export const metadata: Metadata = {
   title: "Visi & Misi | PTQ Amsa001",
@@ -15,21 +13,10 @@ export default function VisiMisi() {
   return (
     <main className="min-h-screen">
       <Navbar />
-      <BackToTop />
       
-      {/* Hero Section */}
-      <section className="relative overflow-hidden pt-24 pb-16 bg-gradient-to-br from-blue-800 to-blue-900">
-        <HeaderDecor />
-        <div className="parallax-isi relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <Breadcrumb items={[{ name: 'Visi & Misi', path: '/visi-misi' }]} />
-          <h1 className="text-4xl md:text-5xl font-bold text-white text-center mb-6">
-            Visi & Misi
-          </h1>
-          <p className="text-xl text-blue-100 text-center max-w-3xl mx-auto">
-            Pesantren Tadabbur Al-Qur'an Amsa001 Gadog
-          </p>
-        </div>
-      </section>
+      <HeaderHalaman judul="Visi & Misi" jejak={{ name: 'Visi & Misi', path: '/visi-misi' }}>
+        Pesantren Tadabbur Al-Qur&apos;an Amsa001 Gadog
+      </HeaderHalaman>
 
       {/* Content Section */}
       <section className="py-16 bg-white">

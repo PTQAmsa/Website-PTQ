@@ -8,7 +8,7 @@ const INPUT_CLASS =
 
 function Label({ label, optional }: { label: string; optional?: boolean }) {
   return (
-    <span className="mb-1.5 block text-sm font-medium text-gray-700">
+    <span className="mb-1.5 block text-sm font-medium text-gray-900">
       {label}
       {optional ? (
         <span className="ml-2 rounded-full bg-gray-200 px-2 py-0.5 text-xs font-normal text-gray-500">Opsional</span>
@@ -95,7 +95,7 @@ export function RadioCards({
 }) {
   return (
     <fieldset className={`block ${className}`}>
-      <legend className="mb-1.5 block text-sm font-medium text-gray-700">
+      <legend className="mb-1.5 block text-sm font-medium text-gray-900">
         {label}
         <span className="ml-0.5 text-red-500">*</span>
       </legend>

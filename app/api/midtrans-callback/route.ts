@@ -1,14 +1,11 @@
 import { NextRequest, NextResponse } from 'next/server';
 import type { SupabaseClient } from '@supabase/supabase-js';
-import { BIAYA_PENDAFTARAN } from '@/lib/config/psb';
+import { ambilPengaturan } from '@/lib/cms/baca';
 import { verifyCallbackSignature } from '@/lib/services/midtrans';
 import { sendUserPaymentConfirmation } from '@/lib/services/email';
 import { getSupabaseAdmin } from '@/lib/supabase/server';
 import { getRegistrantContact } from '@/lib/utils/registration';
 import type { MidtransCallbackPayload, PaymentStatus } from '@/lib/types/registration';
-
-// Midtrans sends gross_amount as "200000.00"
-const EXPECTED_AMOUNT = BIAYA_PENDAFTARAN.toFixed(2);
 
 const REGISTRATION_COLUMNS =
   'id, nama_lengkap, no_whatsapp_ortu, email_ortu, no_whatsapp_wali, email_wali, order_id, payment_status, payment_amount, payment_date';
@@ -119,15 +116,6 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: 'Invalid signature' }, { status: 401 });
   }
 
-  // ── Validate payment amount ───────────────────────────────────────────────
-  const normalizedAmount = parseFloat(gross_amount).toFixed(2);
-  if (normalizedAmount !== EXPECTED_AMOUNT) {
-    console.warn(
-      `[midtrans-callback] Unexpected amount ${gross_amount} for order_id: ${order_id}`
-    );
-    return NextResponse.json({ error: 'Unexpected payment amount' }, { status: 400 });
-  }
-
   // ── Map transaction status ────────────────────────────────────────────────
   const newStatus = mapTransactionStatus(transaction_status, fraud_status);
   if (newStatus === null) {
@@ -147,6 +135,17 @@ export async function POST(req: NextRequest) {
     console.error('[midtrans-callback] Registration not found for order_id:', order_id);
     // Return 200 to prevent Midtrans from retrying — we can't process this
     return NextResponse.json({ status: 'ok' });
+  }
+
+  // ── Validate payment amount ───────────────────────────────────────────────
+  // Dibandingkan dengan biaya yang tercatat saat link dibuat, bukan biaya terbaru
+  // di Pengaturan. Midtrans mengirim gross_amount seperti "200000.00".
+  const expectedAmount: number = reg.payment_amount ?? (await ambilPengaturan()).biayaPendaftaran;
+  if (parseFloat(gross_amount).toFixed(2) !== Number(expectedAmount).toFixed(2)) {
+    console.warn(
+      `[midtrans-callback] Unexpected amount ${gross_amount} for order_id: ${order_id}`
+    );
+    return NextResponse.json({ error: 'Unexpected payment amount' }, { status: 400 });
   }
 
   // ── Idempotency check ─────────────────────────────────────────────────────

@@ -1,13 +1,13 @@
 ﻿import type { Metadata } from 'next';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
-import BackToTop from '@/components/BackToTop';
 import Link from 'next/link';
 import Image from 'next/image';
-import { formatArticleDate, getPublishedArticles } from '@/lib/articles';
+import { formatArticleDate } from '@/lib/articles';
+import { getPublishedArticles } from '@/lib/cms/artikel';
+import { ambilPengaturan } from '@/lib/cms/baca';
 import { SITE_URL } from '@/lib/site';
-import Breadcrumb from '@/components/Breadcrumb';
-import HeaderDecor from '@/components/HeaderDecor';
+import HeaderHalaman from '@/components/HeaderHalaman';
 
 // Artikel terjadwal muncul tanpa deploy ulang (lihat lib/articles.ts)
 export const revalidate = 3600;
@@ -19,35 +19,52 @@ export const metadata: Metadata = {
   alternates: { canonical: `${SITE_URL}/artikel` },
 };
 
-export default function Artikel() {
-  const articles = getPublishedArticles();
+export default async function Artikel() {
+  const [articles, { instagram }] = await Promise.all([getPublishedArticles(), ambilPengaturan()]);
+  const [terbaru, ...lainnya] = articles;
 
   return (
     <main className="min-h-screen">
       <Navbar />
-      <BackToTop />
       
-      {/* Hero Section */}
-      <section className="relative overflow-hidden pt-24 pb-16 bg-gradient-to-br from-blue-800 to-blue-900">
-        <HeaderDecor />
-        <div className="parallax-isi relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <Breadcrumb items={[{ name: 'Artikel', path: '/artikel' }]} />
-          <h1 className="text-4xl md:text-5xl font-bold text-white text-center mb-6">
-            Artikel & Berita
-          </h1>
-          <p className="text-xl text-blue-100 text-center max-w-3xl mx-auto">
-            Informasi, tips, dan inspirasi seputar dunia pesantren dan pendidikan Islam
-          </p>
-        </div>
-      </section>
+      <HeaderHalaman judul="Artikel & Berita" jejak={{ name: 'Artikel', path: '/artikel' }}>
+        Kabar santri, tips untuk orang tua, dan tulisan seputar tahfidz dan tadabbur Al-Qur&apos;an
+      </HeaderHalaman>
 
       {/* Content Section */}
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
+          {/* Artikel terbaru */}
+          {terbaru && (
+            <Link href={`/artikel/${terbaru.slug}`} className="group mb-12 block items-center gap-10 lg:grid lg:grid-cols-[1.4fr_1fr]">
+              <div className="relative aspect-[16/10] overflow-hidden rounded-xl bg-blue-100">
+                <Image
+                  src={terbaru.image}
+                  alt={terbaru.title}
+                  fill
+                  priority
+                  className="object-cover group-hover:scale-105 transition-transform duration-300"
+                  sizes="(max-width: 1024px) 100vw, 710px"
+                />
+              </div>
+              <div className="mt-4 lg:mt-0">
+                <p className="text-sm text-gray-600">
+                  <span className="font-semibold text-blue-700">{terbaru.category}</span>
+                  <span aria-hidden="true"> · </span>
+                  <time dateTime={terbaru.publishedAt}>{formatArticleDate(terbaru.publishedAt)}</time>
+                </p>
+                <h2 className="mt-2 text-2xl md:text-3xl font-bold leading-snug text-blue-900 group-hover:text-blue-600 transition">
+                  {terbaru.title}
+                </h2>
+                <p className="mt-3 leading-relaxed text-gray-700 line-clamp-3">{terbaru.excerpt}</p>
+              </div>
+            </Link>
+          )}
+
           {/* Articles Grid */}
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
-            {articles.map((article) => (
+            {lainnya.map((article) => (
               <Link 
                 key={article.id}
                 href={`/artikel/${article.slug}`}
@@ -95,12 +112,12 @@ export default function Artikel() {
               </p>
               <div className="flex flex-col md:flex-row gap-4 justify-center">
                 <a
-                  href="https://www.instagram.com/ptqamsa001"
+                  href={`https://www.instagram.com/${instagram}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-blue-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-blue-700 transition"
                 >
-                  Instagram @ptqamsa001
+                  Instagram @{instagram}
                 </a>
               </div>
             </div>

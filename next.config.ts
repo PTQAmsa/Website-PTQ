@@ -34,8 +34,16 @@ const securityHeaders = [
   }
 ]
 
+// Foto yang diunggah lewat CMS (bucket publik media-situs)
+const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL
+
 module.exports = {
   poweredByHeader: false,
+  images: {
+    remotePatterns: supabaseUrl
+      ? [new URL('/storage/v1/object/public/media-situs/**', supabaseUrl)]
+      : [],
+  },
   turbopack: {
     root: __dirname,
   },

@@ -54,20 +54,6 @@ export default function Navbar() {
               Beranda
             </Link>
 
-            {/* Dropdown Pendaftaran */}
-            <div className="relative group">
-              <button className={`font-medium transition-colors hover:text-yellow-400 hover:font-bold ${
-                isScrolled ? 'text-gray-700' : 'text-white'
-              }`}>
-                Pendaftaran <svg className="inline-block w-2.5 h-2.5 ml-1" fill="currentColor" viewBox="0 0 10 6"><path d="M0 0l5 6 5-6z"/></svg>
-              </button>
-              <div className="absolute left-0 mt-2 w-56 bg-white rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200">
-                <a href="/pendaftaran-santri-baru" className="block px-4 py-3 text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded-lg">
-                  Pendaftaran Santri Baru
-                </a>
-              </div>
-            </div>
-
             {/* Dropdown Tentang PTQ Amsa */}
             <div className="relative group">
               <button className={`font-medium transition-colors hover:text-yellow-400 hover:font-bold ${
@@ -79,8 +65,11 @@ export default function Navbar() {
                 <a href="/tentang-pesantren" target="_blank" className="block px-4 py-3 text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded-t-lg">
                   Tentang Pesantren
                 </a>
-                <a href="/majelis-kyai" target="_blank" className="block px-4 py-3 text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded-b-lg">
+                <a href="/majelis-kyai" target="_blank" className="block px-4 py-3 text-gray-700 hover:bg-blue-50 hover:text-blue-600">
                   Majelis Kyai
+                </a>
+                <a href="/dewan-guru" target="_blank" className="block px-4 py-3 text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded-b-lg">
+                  Dewan Guru
                 </a>
               </div>
             </div>
@@ -103,7 +92,7 @@ export default function Navbar() {
             <a href="/tes-bakat" className={`font-medium transition-colors hover:text-yellow-400 hover:font-bold ${
               isScrolled ? 'text-gray-700' : 'text-white'
             }`}>
-              Tes MI
+              Tes Bakat
             </a>
             <a href="/faq" className={`font-medium transition-colors hover:text-yellow-400 hover:font-bold ${
               isScrolled ? 'text-gray-700' : 'text-white'
@@ -150,24 +139,6 @@ export default function Navbar() {
               Beranda
             </Link>
 
-            {/* Mobile Dropdown Pendaftaran */}
-            <div>
-              <button
-                onClick={() => setOpenDropdown(openDropdown === 'pendaftaran' ? null : 'pendaftaran')}
-                className="w-full text-left py-2 text-gray-700 hover:text-yellow-500 hover:font-bold font-medium flex justify-between items-center"
-              >
-                Pendaftaran
-                <svg className={`w-3 h-3 transition-transform ${openDropdown === 'pendaftaran' ? 'rotate-180' : ''}`} fill="currentColor" viewBox="0 0 10 6"><path d="M0 0l5 6 5-6z"/></svg>
-              </button>
-              {openDropdown === 'pendaftaran' && (
-                <div className="pl-4 space-y-2 mt-2">
-                  <a href="/pendaftaran-santri-baru" className="block py-2 text-gray-600 hover:text-blue-600">
-                    Pendaftaran Santri Baru
-                  </a>
-                </div>
-              )}
-            </div>
-
             {/* Mobile Dropdown Tentang */}
             <div>
               <button
@@ -185,6 +156,9 @@ export default function Navbar() {
                   <a href="/majelis-kyai" target="_blank" className="block py-2 text-gray-600 hover:text-blue-600">
                     Majelis Kyai
                   </a>
+                  <a href="/dewan-guru" target="_blank" className="block py-2 text-gray-600 hover:text-blue-600">
+                    Dewan Guru
+                  </a>
                 </div>
               )}
             </div>
@@ -199,7 +173,7 @@ export default function Navbar() {
               Kontak
             </a>
             <a href="/tes-bakat" onClick={() => setIsMobileMenuOpen(false)} className="block py-2 text-gray-700 hover:text-yellow-500 hover:font-bold font-medium">
-              Tes MI
+              Tes Bakat
             </a>
             <a href="/faq" onClick={() => setIsMobileMenuOpen(false)} className="block py-2 text-gray-700 hover:text-yellow-500 hover:font-bold font-medium">
               FAQ

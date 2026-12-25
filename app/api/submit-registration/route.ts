@@ -1,12 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { catatLog } from '@/lib/psb/log';
-import {
-  BIAYA_PENDAFTARAN,
-  LABEL_AWAL_TAHUN_AJARAN,
-  USIA_MAX,
-  USIA_MIN,
-  hitungUsia,
-} from '@/lib/config/psb';
+import { ambilKontenAdmin } from '@/lib/cms/baca';
+import { awalTahunAjaran, labelAwalTahunAjaran, rentangUsia } from '@/lib/cms/pengaturan';
+import { hitungUsia } from '@/lib/config/psb';
 import {
   HUBUNGAN_KONTAK,
   JENIS_KELAMIN,
@@ -60,6 +56,10 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ success: true, registrationId: crypto.randomUUID(), studentName: '' });
   }
 
+  // Langsung dari database: pendaftaran yang baru ditutup admin harus segera berlaku
+  const { nilai: pengaturan } = await ambilKontenAdmin('pengaturan');
+  if (!pengaturan.psbDibuka) return bad(pengaturan.pesanTutup, 403);
+
   const f = {
     jenisPendaftaran: text(body, 'jenisPendaftaran'),
     lulusan: text(body, 'lulusan'),
@@ -92,10 +92,10 @@ export async function POST(req: NextRequest) {
   if (!isOpsi(SUMBER_INFO, f.sumberInfo)) return bad('Pilih dari mana Anda tahu PTQ Amsa.');
   if (f.sumberInfo === SUMBER_INFO_LAINNYA && !f.sumberInfoLainnya) return bad('Sebutkan dari mana Anda tahu PTQ Amsa.');
 
-  const usia = hitungUsia(f.tanggalLahir);
+  const usia = hitungUsia(f.tanggalLahir, awalTahunAjaran(pengaturan));
   if (usia === null) return bad('Tanggal lahir tidak valid.');
-  if (usia < USIA_MIN || usia > USIA_MAX) {
-    return bad(`Usia calon santri harus ${USIA_MIN}–${USIA_MAX} tahun pada awal tahun ajaran (${LABEL_AWAL_TAHUN_AJARAN}).`);
+  if (usia < pengaturan.usiaMin || usia > pengaturan.usiaMax) {
+    return bad(`Usia calon santri harus ${rentangUsia(pengaturan)} tahun pada awal tahun ajaran (${labelAwalTahunAjaran(pengaturan)}).`);
   }
 
   const registrationId = crypto.randomUUID();
@@ -115,7 +115,7 @@ export async function POST(req: NextRequest) {
       f.sumberInfo === SUMBER_INFO_LAINNYA ? `${SUMBER_INFO_LAINNYA}: ${f.sumberInfoLainnya}` : f.sumberInfo,
     status_pendaftaran: 'baru',
     payment_status: 'pending',
-    payment_amount: BIAYA_PENDAFTARAN,
+    payment_amount: pengaturan.biayaPendaftaran,
     order_id: orderId,
   };
 

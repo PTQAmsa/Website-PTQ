@@ -1,9 +1,17 @@
 'use client';
 
 import { useState } from 'react';
+import { usePathname } from 'next/navigation';
+import { usePengaturan } from '@/components/PengaturanProvider';
+import { linkWhatsApp } from '@/lib/psb/pilihan';
 
 export default function WhatsAppFloat() {
   const [hovered, setHovered] = useState(false);
+  const pengaturan = usePengaturan();
+  const pathname = usePathname();
+
+  // Di halaman admin tombol ini menutupi tombol Simpan
+  if (pathname.startsWith('/admin')) return null;
 
   return (
     <div className="fixed bottom-6 right-2 z-50 flex flex-col items-center gap-2">
@@ -17,7 +25,7 @@ export default function WhatsAppFloat() {
 
       {/* WhatsApp Button */}
       <a
-        href="https://wa.me/6285692253516"
+        href={linkWhatsApp(pengaturan.whatsapp)}
         target="_blank"
         rel="noopener noreferrer"
         onMouseEnter={() => setHovered(true)}

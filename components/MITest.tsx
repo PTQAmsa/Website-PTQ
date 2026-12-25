@@ -1,7 +1,6 @@
 'use client';
 
-import { useState, type ReactNode } from 'react';
-import Image from 'next/image';
+import { useState } from 'react';
 import miQuestions from '../data/miQuestions';
 import MIResultModal from './MIResultModal';
 
@@ -12,7 +11,7 @@ const SCALE = [
   { value: 4, label: "Sangat Sesuai" },
 ];
 
-export default function MITest({ breadcrumb }: { breadcrumb?: ReactNode }) {
+export default function MITest() {
   const [answers, setAnswers] = useState<Record<number, number>>({});
   const [showModal, setShowModal] = useState(false);
   const [error, setError] = useState('');
@@ -36,33 +35,6 @@ export default function MITest({ breadcrumb }: { breadcrumb?: ReactNode }) {
 
   return (
     <>
-      {/* Banner */}
-      <div className="relative w-full h-[400px] overflow-hidden">
-        <div className="parallax-bg absolute inset-0">
-          <Image
-            src="/banner-tes-MI.webp"
-            alt="Tes Bakat Multiple Intelligence PTQ Amsa001"
-            fill
-            priority
-            className="object-cover object-center"
-            sizes="100vw"
-          />
-        </div>
-        <div className="absolute inset-0 bg-blue-900/50 flex flex-col items-center justify-center text-white text-center px-4">
-          {breadcrumb}
-          <span className="bg-yellow-400 text-blue-900 text-m font-bold px-3 py-1 rounded-full mb-4 uppercase tracking-wide">
-            Gratis · Hanya 2 Menit
-          </span>
-          <br />
-          <h1 className="text-3xl md:text-6xl font-bold mb-3 drop-shadow-md">
-            Mau tahu potensi bakat<br />putra-putri bapak/ibu?
-          </h1>
-          {/*<p className="bg-blue-800 text-white text-xl max-w-xl px-4 py-2 rounded-full inline-block">
-           Coba mini tes Multiple Intelligence disini gratis!
-          </p>*/}
-        </div>
-      </div>
-
       {/* Progress Bar - sticky */}
       <div className="sticky top-16 z-40 bg-white/95 backdrop-blur-sm shadow-sm px-4 py-3">
         <div className="max-w-3xl mx-auto">
@@ -84,7 +56,7 @@ export default function MITest({ breadcrumb }: { breadcrumb?: ReactNode }) {
 
         {/* Deskripsi */}
         <p className="text-gray-600 text-sm leading-relaxed mb-8 bg-blue-50 border border-blue-100 rounded-2xl px-5 py-4">
-          Ini adalah contoh tes Potensi Minat dan Bakat yang bisa kamu coba. Sebelum bergabung, setiap calon santri akan mengisi tes Potensi Minat dan Bakat versi lengkap. Hasil tes ini kami gunakan untuk memahami gaya belajar dan bakat unik setiap santri, sehingga kami dapat memberikan pendampingan yang tepat dan personal selama mereka nyantri di pesantren. Tes akan dilakukan berkala setahun sekali.
+          Ini contoh singkat. Sebelum bergabung, setiap calon santri mengisi tes Potensi Minat dan Bakat versi lengkap. Hasilnya kami pakai untuk memahami gaya belajar dan bakat santri, supaya pendampingannya sesuai. Tes diulang setahun sekali.
         </p>
 
         <div className="space-y-6">

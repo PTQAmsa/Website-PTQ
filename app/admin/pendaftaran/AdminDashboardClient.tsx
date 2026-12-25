@@ -146,14 +146,6 @@ export default function AdminDashboardClient({ registrations }: Props) {
           >
             ⬇️ Unduh Excel
           </a>
-          <Link href="/admin/artikel" className="text-sm text-gray-500 hover:text-emerald-700 transition-colors">
-            Artikel
-          </Link>
-          <form method="POST" action="/api/admin/logout">
-            <button type="submit" className="text-sm text-gray-500 hover:text-red-600 transition-colors">
-              Keluar
-            </button>
-          </form>
         </div>
       </div>
 

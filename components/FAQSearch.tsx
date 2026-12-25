@@ -1,144 +1,29 @@
 'use client';
 
 import { useState, useMemo } from 'react';
-import faqData from '../data/faqData';
+import type { FaqCategory } from '../data/faqData';
+import { TeksCms, teksPolos } from '../lib/cms/teks';
 import FAQAccordion from './FAQAccordion';
+import { usePengaturan } from './PengaturanProvider';
 
-import { URL_FORMULIR_PENDAFTARAN as DAFTAR_LINK } from '@/lib/config/psb';
-
-const LOKASI_ANSWER = (
-  <>
-    Kami berlokasi di{' '}
-    <a href="https://maps.app.goo.gl/wRXtbTF7QazFSKWH6" target="_blank" rel="noopener noreferrer" className="text-blue-600 underline hover:text-blue-800 font-medium">
-      Jl. Cikopo Selatan (Pasirmuncang), Gg. Yulias, Desa Gadog, Kec. Megamendung, Kab. Bogor, Jawa Barat.
-    </a>{' '}
-    Akses mudah dari Jakarta via keluar tol Puncak Gadog (Vimala Hills) belok kanan ke arah alternatif Taman Safari Cisarua.
-  </>
-);
-
-const MI_ANSWER = (
-  <>
-    Tes Multiple Intelligence (MI) adalah tes untuk mengidentifikasi kekuatan dan potensi unik setiap santri di berbagai bidang seperti:
-    <ol className="list-decimal list-inside mt-2 mb-2 space-y-1">
-      <li>Linguistik</li>
-      <li>Logika-Matematika</li>
-      <li>Visual-Spasial</li>
-      <li>Musik</li>
-      <li>Kinestetik</li>
-      <li>Interpersonal</li>
-      <li>Intrapersonal</li>
-      <li>Naturalis</li>
-    </ol>
-    Kami menggunakan tes ini untuk memahami gaya belajar dan bakat setiap santri sehingga kami bisa memberikan bimbingan yang tepat sasaran dan membantu santri mengembangkan potensi mereka secara optimal. Bukan hanya fokus pada akademik umum saja.
-  </>
-);
-
-const SYARAT_PENDAFTARAN_ANSWER = (
-  <>
-    Syarat Pendaftaran:
-    <ul className="list-none mt-2 mb-2 space-y-1">
-      <li>✓ Muslim/muslimah, berusia 11 - 15 tahun</li>
-      <li>✓ Berijazah SD/MI atau SMP/MTs</li>
-      <li>✓ Mampu membaca Al-Qur&apos;an dengan baik dan benar</li>
-      <li>✓ Latar belakang pribadi, keluarga dan sosial yang baik</li>
-      <li>✓ Memiliki motivasi dan semangat untuk menuntut ilmu, menghafal Al-Qur&apos;an, dan belajar</li>
-    </ul>
-  </>
-);
-
-const DOKUMEN_DIPERLUKAN_ANSWER = (
-  <>
-    Dokumen yang Diperlukan:
-    <ul className="list-none mt-2 mb-2 space-y-1">
-      <li>✓ Fotocopy Kartu Keluarga (KK)</li>
-      <li>✓ Fotocopy Akta Kelahiran</li>
-      <li>✓ Fotocopy Ijazah/SKHUN terakhir</li>
-      <li>✓ Pas foto 3x4 (3 lembar)</li>
-      <li>✓ Surat keterangan sehat dari dokter (opsional)</li>
-    </ul>
-  </>
-);
-
-const BIAYA_PENDAFTARAN_ANSWER = (
-  <>
-    <p className="font-semibold text-blue-900 mb-2">Pembiayaan Awal:</p>
-    <table className="w-full text-sm mb-4">
-      <tbody>
-        <tr className="border-b border-gray-100">
-          <td className="py-1.5">1. Biaya Pendaftaran <span className="text-gray-500 font-normal">(bayar online/transfer atau langsung di pesantren)</span></td>
-          <td className="py-1.5 text-right font-semibold">Rp 200.000,-</td>
-        </tr>
-        <tr className="border-b border-gray-100">
-          <td className="py-1.5">2. Lemari, kasur, bantal, selimut dan sprei</td>
-          <td className="py-1.5 text-right font-semibold">Rp 1.000.000,-</td>
-        </tr>
-        <tr>
-          <td className="py-1.5">3. Wakaf Pembangunan <span className="text-gray-500 font-normal">(bisa dicicil 2x)</span></td>
-          <td className="py-1.5 text-right font-semibold">Rp 5.000.000,-</td>
-        </tr>
-      </tbody>
-    </table>
-    <p className="font-semibold text-blue-900 mb-2">Iuran Bulanan:</p>
-    <table className="w-full text-sm">
-      <tbody>
-        <tr className="border-b border-gray-100">
-          <td className="py-1.5">1. SPP</td>
-          <td className="py-1.5 text-right">Rp 600.000,-</td>
-        </tr>
-        <tr className="border-b border-gray-100">
-          <td className="py-1.5">2. Makan</td>
-          <td className="py-1.5 text-right">Rp 550.000,-</td>
-        </tr>
-        <tr className="border-b border-gray-200">
-          <td className="py-1.5">3. Laundry</td>
-          <td className="py-1.5 text-right">Rp 200.000,-</td>
-        </tr>
-        <tr className="bg-blue-50 rounded">
-          <td className="py-2 font-bold text-blue-900">Total Iuran Bulanan</td>
-          <td className="py-2 text-right font-bold text-blue-900">Rp 1.350.000,-</td>
-        </tr>
-      </tbody>
-    </table>
-  </>
-);
-
-function renderAnswer(q: string, a: string): React.ReactNode {
-  if (a === "MI_TEST") return MI_ANSWER;
-  if (a === "LOKASI_AKSES") return LOKASI_ANSWER;
-  if (a === "SYARAT_PENDAFTARAN") return SYARAT_PENDAFTARAN_ANSWER;
-  if (a === "DOKUMEN_DIPERLUKAN") return DOKUMEN_DIPERLUKAN_ANSWER;
-  if (a === "BIAYA_PENDAFTARAN") return BIAYA_PENDAFTARAN_ANSWER;
-  if (q === "Bagaimana cara mendaftar?") {
-    return (
-      <>
-        Daftar bisa melalui online (bisa{' '}
-        <a href={DAFTAR_LINK} className="text-blue-600 underline hover:text-blue-800 font-medium">
-          klik disini
-        </a>
-        ) ataupun datang langsung ke pesantren (offline). Bisa hubungi admin via WhatsApp untuk jadwalkan waktu survei lokasi.
-      </>
-    );
-  }
-  return a;
-}
-
-export default function FAQSearch() {
+export default function FAQSearch({ faq }: { faq: FaqCategory[] }) {
+  const pengaturan = usePengaturan();
   const [query, setQuery] = useState('');
 
   const filtered = useMemo(() => {
-    if (!query.trim()) return faqData;
+    if (!query.trim()) return faq;
     const lower = query.toLowerCase();
-    return faqData
+    return faq
       .map((cat) => ({
         ...cat,
         questions: cat.questions.filter(
           (item) =>
             item.q.toLowerCase().includes(lower) ||
-            item.a.toLowerCase().includes(lower)
+            teksPolos(item.a, pengaturan).toLowerCase().includes(lower)
         ),
       }))
       .filter((cat) => cat.questions.length > 0);
-  }, [query]);
+  }, [query, faq, pengaturan]);
 
   return (
     <>
@@ -193,7 +78,7 @@ export default function FAQSearch() {
                 </h2>
                 <div className="flex flex-col gap-3">
                   {cat.questions.map((item) => (
-                    <FAQAccordion key={item.q} question={item.q} answer={renderAnswer(item.q, item.a)} />
+                    <FAQAccordion key={item.q} question={item.q} answer={<TeksCms teks={item.a} pengaturan={pengaturan} />} />
                   ))}
                 </div>
               </div>

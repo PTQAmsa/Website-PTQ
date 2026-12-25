@@ -1,9 +1,20 @@
+/**
+ * Isi bawaan FAQ. Setelah admin menyimpan lewat CMS, isi CMS yang dipakai.
+ * Format jawaban (daftar, tautan, tag seperti {usia}) dijelaskan di lib/cms/teks.tsx.
+ */
 export interface FaqItem {
+  /** Diisi CMS; penanda baris di halaman admin. */
+  id?: string;
   q: string;
   a: string;
+  /** Tampilkan juga di bagian FAQ beranda. */
+  beranda?: boolean;
+  /** Jawaban singkat khusus beranda; kosong = pakai jawaban lengkap. */
+  aBeranda?: string;
 }
 
 export interface FaqCategory {
+  id?: string;
   category: string;
   questions: FaqItem[];
 }
@@ -15,6 +26,7 @@ const faqData: FaqCategory[] = [
       {
         q: "Kurikulum apa yang digunakan?",
         a: "Kami menggunakan kombinasi Kurikulum Mu'adalah seperti Gontor, (bahasa Arab-Inggris dan diakui Kemenag) dengan sistem pembelajaran berbasis project dan juga pelajaran umum (Matematika, Biologi, Fisika, Geografi, dll).",
+        beranda: true,
       },
       {
         q: "Berapa target hafalan santri per tahun?",
@@ -40,6 +52,7 @@ const faqData: FaqCategory[] = [
       {
         q: "Apakah ijazah PTQ Amsa diakui negara?",
         a: "Ya. PTQ Amsa menggunakan Kurikulum Mu'adalah yang setara dengan SMP/SMA dan diakui oleh Kementerian Agama. Lulusan kami bisa melanjutkan ke perguruan tinggi manapun di dalam dan luar negeri. Umum maupun keagamaan.",
+        beranda: true,
       },
     ],
   },
@@ -62,6 +75,7 @@ const faqData: FaqCategory[] = [
       {
         q: "Apakah santri boleh bawa HP/gadget?",
         a: "Tidak boleh. Aturan tegas untuk santri PTQ Amsa yang menerapkan no-electronics policy agar santri fokus pada pembelajaran dan menghindari distraksi digital & dunia maya.",
+        beranda: true,
       },
       {
         q: "Bagaimana pengawasan santri 24 jam?",
@@ -91,11 +105,14 @@ const faqData: FaqCategory[] = [
     questions: [
       {
         q: "Berapa biaya masuk dan SPP bulanan?",
-        a: "BIAYA_PENDAFTARAN",
+        a: "{tabel_biaya}",
+        beranda: true,
+        aBeranda: "Biaya terdiri dari pendaftaran, peralatan kamar, wakaf pembangunan (bisa dicicil), dan SPP bulanan. Untuk detail lengkap, bisa hubungi admin via WhatsApp.",
       },
       {
         q: "Apakah ada program beasiswa?",
         a: "Ya. PTQ Amsa memiliki program khusus untuk anak yatim/dhuafa berupa potongan SPP 50% + bebas wakaf. Keringanan lainnya dapat didiskusikan langsung dengan Kyai saat berkunjung ke pesantren. Silakan konsultasi dengan admin untuk detail persyaratan.",
+        beranda: true,
       },
     ],
   },
@@ -108,7 +125,8 @@ const faqData: FaqCategory[] = [
       },
       {
         q: "Bagaimana cara mendaftar?",
-        a: "Daftar bisa secara online lewat formulir di halaman Pendaftaran Santri Baru (www.ptqamsa.id/pendaftaran-santri-baru) ataupun datang langsung ke pesantren (offline). Bisa hubungi admin via WhatsApp +62 856-9225-3516 untuk jadwalkan waktu survei lokasi.",
+        a: "Daftar bisa secara online lewat [formulir pendaftaran](/pendaftaran-santri-baru#formulir) ataupun datang langsung ke pesantren (offline). Bisa hubungi admin via WhatsApp {whatsapp} untuk jadwalkan waktu survei lokasi.",
+        beranda: true,
       },
       {
         q: "Apa saja tes masuk pesantren PTQ Amsa?",
@@ -125,7 +143,12 @@ const faqData: FaqCategory[] = [
     questions: [
       {
         q: "Apa saja syarat pendaftaran?",
-        a: "SYARAT_PENDAFTARAN",
+        a: `Syarat Pendaftaran:
+- Muslim/muslimah, berusia {usia} tahun
+- Berijazah SD/MI atau SMP/MTs
+- Mampu membaca Al-Qur'an dengan baik dan benar
+- Latar belakang pribadi, keluarga dan sosial yang baik
+- Memiliki motivasi dan semangat untuk menuntut ilmu, menghafal Al-Qur'an, dan belajar`,
       },
     ],
   },
@@ -134,7 +157,12 @@ const faqData: FaqCategory[] = [
     questions: [
       {
         q: "Dokumen apa saja yang perlu disiapkan?",
-        a: "DOKUMEN_DIPERLUKAN",
+        a: `Dokumen yang Diperlukan:
+- Fotocopy Kartu Keluarga (KK)
+- Fotocopy Akta Kelahiran
+- Fotocopy Ijazah/SKHUN terakhir
+- Pas foto 3x4 (3 lembar)
+- Surat keterangan sehat dari dokter (opsional)`,
       },
     ],
   },
@@ -143,7 +171,7 @@ const faqData: FaqCategory[] = [
     questions: [
       {
         q: "Di mana lokasi PTQ Amsa dan akses jalannya?",
-        a: "LOKASI_AKSES",
+        a: "Kami berlokasi di [Jl. Cikopo Selatan (Pasirmuncang), Gg. Yulias, Desa Gadog, Kec. Megamendung, Kab. Bogor, Jawa Barat.](https://maps.app.goo.gl/wRXtbTF7QazFSKWH6) Akses mudah dari Jakarta via keluar tol Puncak Gadog (Vimala Hills) belok kanan ke arah alternatif Taman Safari Cisarua.",
       },
     ],
   },
@@ -169,7 +197,7 @@ const faqData: FaqCategory[] = [
     questions: [
       {
         q: "Apakah ada usia minimal untuk masuk?",
-        a: "Usia calon santri 11–15 tahun pada awal tahun ajaran (Juli), untuk lulusan SD/MI maupun SMP/MTs.",
+        a: "Usia calon santri {usia} tahun pada awal tahun ajaran (Juli), untuk lulusan SD/MI maupun SMP/MTs.",
       },
       {
         q: "Apakah ada batasan asal daerah?",
@@ -181,33 +209,19 @@ const faqData: FaqCategory[] = [
       },
       {
         q: "Apa itu tes Multiple Intelligence dan mengapa PTQ Amsa menggunakannya?",
-        a: "MI_TEST",
+        a: `Tes Multiple Intelligence (MI) adalah tes untuk mengidentifikasi kekuatan dan potensi unik setiap santri di berbagai bidang seperti:
+1. Linguistik
+2. Logika-Matematika
+3. Visual-Spasial
+4. Musik
+5. Kinestetik
+6. Interpersonal
+7. Intrapersonal
+8. Naturalis
+Kami menggunakan tes ini untuk memahami gaya belajar dan bakat setiap santri sehingga kami bisa memberikan bimbingan yang tepat sasaran dan membantu santri mengembangkan potensi mereka secara optimal. Bukan hanya fokus pada akademik umum saja.`,
       },
     ],
   },
 ];
-
-/**
- * Versi teks dari jawaban yang di halaman FAQ ditampilkan sebagai tabel/daftar
- * (lihat components/FAQSearch.tsx). Dipakai untuk data FAQ bagi Google dan AI
- * serta llms.txt, jadi isinya harus sama dengan tampilan di halaman.
- */
-const JAWABAN_TEKS: Record<string, string> = {
-  BIAYA_PENDAFTARAN:
-    "Pembiayaan awal: biaya pendaftaran Rp200.000 (bayar online/transfer atau langsung di pesantren), lemari, kasur, bantal, selimut dan sprei Rp1.000.000, wakaf pembangunan Rp5.000.000 (bisa dicicil 2x). Iuran bulanan: SPP Rp600.000, makan Rp550.000, laundry Rp200.000, total Rp1.350.000 per bulan.",
-  SYARAT_PENDAFTARAN:
-    "Muslim/muslimah berusia 11–15 tahun; berijazah SD/MI atau SMP/MTs; mampu membaca Al-Qur'an dengan baik dan benar; latar belakang pribadi, keluarga dan sosial yang baik; memiliki motivasi untuk menuntut ilmu, menghafal Al-Qur'an, dan belajar.",
-  DOKUMEN_DIPERLUKAN:
-    "Fotokopi Kartu Keluarga (KK), fotokopi akta kelahiran, fotokopi ijazah/SKHUN terakhir, pas foto 3x4 (3 lembar), dan surat keterangan sehat dari dokter (opsional).",
-  LOKASI_AKSES:
-    "Jl. Cikopo Selatan (Pasirmuncang), Gg. Yulias, Desa Gadog, Kec. Megamendung, Kab. Bogor, Jawa Barat. Dari Jakarta, keluar tol Puncak Gadog (Vimala Hills), lalu belok kanan ke arah jalur alternatif Taman Safari Cisarua.",
-  MI_TEST:
-    "Tes Multiple Intelligence (MI) mengenali kekuatan dan potensi setiap santri di delapan bidang: linguistik, logika-matematika, visual-spasial, musik, kinestetik, interpersonal, intrapersonal, dan naturalis. Hasilnya kami pakai untuk memahami gaya belajar dan bakat santri, sehingga bimbingan bisa lebih tepat sasaran dan tidak hanya berfokus pada akademik umum.",
-};
-
-/** Jawaban dalam bentuk teks biasa (tanpa tabel/tautan). */
-export function jawabanTeks(item: FaqItem): string {
-  return JAWABAN_TEKS[item.a] ?? item.a;
-}
 
 export default faqData;

@@ -31,6 +31,8 @@ Halaman untuk orang tua mendaftarkan santri baru.
 ---
 
 ### 3. Admin Dashboard (YANG ANDA CARI!)
+Menu lengkap (pendaftar dan isi website) ada di `/admin`. Panduannya: `docs/PANDUAN_CMS.md`.
+
 ```
 http://localhost:3000/admin/pendaftaran
 ```

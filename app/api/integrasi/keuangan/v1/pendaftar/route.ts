@@ -8,6 +8,7 @@ import {
   toPsbApplicantV1,
   type ExportRow,
 } from '@/lib/integrations/keuangan/contract';
+import { ambilPengaturan } from '@/lib/cms/baca';
 import { getSupabaseAdmin } from '@/lib/supabase/server';
 import type { PaymentStatus } from '@/lib/types/registration';
 import { hasValidBearerToken } from '@/lib/utils/secure-compare';
@@ -98,10 +99,11 @@ export async function GET(req: NextRequest) {
   const page = hasMore ? rows.slice(0, limit) : rows;
   const lastRow = page[page.length - 1];
 
+  const { biayaPendaftaran } = await ambilPengaturan();
   return NextResponse.json(
     {
       version: KEUANGAN_CONTRACT_VERSION,
-      data: page.map(toPsbApplicantV1),
+      data: page.map((reg) => toPsbApplicantV1(reg, biayaPendaftaran)),
       has_more: hasMore,
       // Simpan nilai ini di SIKA dan kirim lagi pada sinkronisasi berikutnya.
       // Halaman kosong → kursor lama dikembalikan agar posisi tidak hilang.

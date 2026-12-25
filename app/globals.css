@@ -6,11 +6,11 @@
   }
   
   .animate-scroll-left-seamless {
-    animation: scrollLeftSeamless 60s linear infinite;
+    animation: scrollLeftSeamless calc(6s * var(--jumlah-foto, 10)) linear infinite;
   }
   
   .animate-scroll-right-seamless {
-    animation: scrollRightSeamless 60s linear infinite;
+    animation: scrollRightSeamless calc(6s * var(--jumlah-foto, 10)) linear infinite;
   }
 }
 
@@ -30,13 +30,13 @@
     transform: translateX(0);
   }
   100% {
-    transform: translateX(calc(-344px * 10));
+    transform: translateX(calc(-344px * var(--jumlah-foto, 10)));
   }
 }
 
 @keyframes scrollRightSeamless {
   0% {
-    transform: translateX(calc(-344px * 10));
+    transform: translateX(calc(-344px * var(--jumlah-foto, 10)));
   }
   100% {
     transform: translateX(0);
@@ -95,6 +95,19 @@
   list-style: decimal;
 }
 
+/* Editor CMS membungkus isi daftar & kutipan dengan <p> */
+.prose li > p,
+.prose blockquote > p:last-child {
+  margin-bottom: 0;
+}
+
+.prose img {
+  width: 100%;
+  height: auto;
+  margin: 2rem 0;
+  border-radius: 0.75rem;
+}
+
 .prose li {
   margin-bottom: 0.75rem;
   line-height: 1.7;
@@ -135,8 +148,8 @@
    terlihat (banner PSB di /pendaftaran-santri-baru). Murni CSS, tidak menunggu
    JavaScript, jadi tampilan utama di mata Google hanya tertunda sesaat. */
 @media (prefers-reduced-motion: no-preference) {
-  .muncul-naik {
-    animation: muncul-naik 0.8s ease-out both;
+  .muncul-melayang {
+    animation: muncul-naik 0.8s ease-out both, melayang 5s ease-in-out 0.9s infinite;
   }
 }
 
@@ -174,6 +187,117 @@
 
 @keyframes parallax-isi {
   to { transform: translateY(70px); opacity: 0.4; }
+}
+
+/* ===== Halaman Dewan Guru: bingkai mihrab ===== */
+.mihrab {
+  position: relative;
+  aspect-ratio: 4 / 3.5;
+}
+
+.mihrab::before,
+.mihrab::after,
+.mihrab-foto {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50% 50% 1rem 1rem / 57% 57% 1rem 1rem;
+}
+
+.mihrab::before {
+  border: 2px solid #facc15;
+  transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.mihrab::after {
+  background: var(--warna-mihrab);
+}
+
+.mihrab-foto {
+  z-index: 1;
+  overflow: hidden;
+}
+
+/* Bagian atas lebih tinggi dari bingkai supaya kepala boleh keluar sedikit */
+.mihrab-figur {
+  position: absolute;
+  inset: -32% 0 0;
+  z-index: 1;
+  clip-path: inset(0 0 0 0 round 0 0 1rem 1rem);
+}
+
+.mihrab-gerak {
+  transform: translateY(6px);
+  transform-origin: 50% 100%;
+  transition: scale 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.group:hover > .mihrab::before {
+  transform: translate(8px, -8px);
+}
+
+.group:hover .mihrab-gerak {
+  scale: 1.06;
+}
+
+/* Nama kelompok berukuran besar di belakang judul */
+.nama-latar {
+  position: absolute;
+  top: 1.5rem;
+  left: 4%;
+  font-size: clamp(4.5rem, 13vw, 10rem);
+  font-weight: 800;
+  line-height: 1;
+  white-space: nowrap;
+  color: #eff6ff;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Kelompok ke-2, ke-4, dst. bergerak dari kiri ke kanan */
+.nama-latar-balik {
+  left: auto;
+  right: 4%;
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .mihrab-gerak {
+      animation: mihrab-gerak linear both;
+      animation-timeline: view();
+    }
+
+    .nama-latar {
+      animation: nama-latar linear both;
+      animation-timeline: view();
+    }
+
+    .nama-latar-balik {
+      animation-name: nama-latar-balik;
+    }
+  }
+}
+
+@keyframes mihrab-gerak {
+  from { transform: translateY(28px); }
+  to { transform: translateY(0); }
+}
+
+@keyframes nama-latar {
+  from { transform: translateX(14%); }
+  to { transform: translateX(-26%); }
+}
+
+@keyframes nama-latar-balik {
+  from { transform: translateX(-14%); }
+  to { transform: translateX(26%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mihrab::before,
+  .mihrab-gerak {
+    transition: none;
+  }
 }
 
 /* Layar tunggu (components/PemuatHalaman.tsx): muncul setelah jeda singkat supaya tidak

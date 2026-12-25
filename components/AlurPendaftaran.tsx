@@ -1,12 +1,17 @@
 'use client';
 
 import { useState } from 'react';
-import { URL_FORMULIR_PENDAFTARAN } from '@/lib/config/psb';
+import { usePengaturan } from '@/components/PengaturanProvider';
+import { URL_FORMULIR_PENDAFTARAN, formatRupiah } from '@/lib/config/psb';
+import type { Pengaturan } from '@/lib/cms/pengaturan';
 import Reveal from './Reveal';
 
 type Mode = 'online' | 'offline';
 
-const stepsOnline = [
+const teksBiaya = (p: Pengaturan) =>
+  `Membayar formulir pendaftaran ${formatRupiah(p.biayaPendaftaran)}, bisa secara online (transfer) maupun offline (langsung di pesantren). Info pembayaran dikirim admin via WhatsApp`;
+
+const stepsOnline = (p: Pengaturan) => [
   {
     number: 1,
     title: 'Daftar Online',
@@ -26,7 +31,7 @@ const stepsOnline = [
   {
     number: 2,
     title: 'Biaya Pendaftaran',
-    description: 'Membayar formulir pendaftaran Rp 200.000, bisa secara online (transfer) maupun offline (langsung di pesantren). Info pembayaran dikirim admin via WhatsApp',
+    description: teksBiaya(p),
   },
   {
     number: 3,
@@ -46,7 +51,7 @@ const stepsOnline = [
   },
 ];
 
-const stepsOffline = [
+const stepsOffline = (p: Pengaturan) => [
   {
     number: 1,
     title: 'Datang ke Pesantren',
@@ -54,7 +59,7 @@ const stepsOffline = [
       <>
         Kami berlokasi di{' '}
         <a
-          href="https://maps.app.goo.gl/1H7EXzVznGXvpLG7A"
+          href={p.maps}
           target="_blank"
           rel="noopener noreferrer"
           className="text-blue-600 underline hover:text-blue-800 font-medium"
@@ -67,7 +72,7 @@ const stepsOffline = [
   {
     number: 2,
     title: 'Biaya Pendaftaran',
-    description: 'Membayar formulir pendaftaran Rp 200.000, bisa secara online (transfer) maupun offline (langsung di pesantren). Info pembayaran dikirim admin via WhatsApp',
+    description: teksBiaya(p),
   },
   {
     number: 3,
@@ -89,7 +94,8 @@ const stepsOffline = [
 
 export default function AlurPendaftaran({ hideCTA = false }: { hideCTA?: boolean }) {
   const [mode, setMode] = useState<Mode>('online');
-  const steps = mode === 'online' ? stepsOnline : stepsOffline;
+  const pengaturan = usePengaturan();
+  const steps = (mode === 'online' ? stepsOnline : stepsOffline)(pengaturan);
 
   return (
     <section className="py-10 px-4 bg-gray-50">
@@ -148,7 +154,7 @@ export default function AlurPendaftaran({ hideCTA = false }: { hideCTA?: boolean
             href={URL_FORMULIR_PENDAFTARAN}
             className="inline-block bg-blue-600 text-white px-10 py-3 rounded-full font-bold hover:bg-blue-700 transition shadow-md"
           >
-            Daftar Sekarang →
+            Isi Formulir Pendaftaran
           </a>
         </div>
         )}

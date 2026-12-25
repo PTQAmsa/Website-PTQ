@@ -90,20 +90,26 @@ export default function About() {
           </div>
           <div>
             <p className="text-lg text-gray-700 mb-6 leading-relaxed">
-              Pesantren ini dibangun untuk menyiapkan kader-kader bangsa yang siap terjun ke masyarakat dengan berbagai tantangan yang harus dihadapi.
+              Pesantren ini dibangun untuk menyiapkan kader bangsa yang siap terjun ke masyarakat dan menghadapi tantangannya.
             </p>
             <p className="text-lg text-gray-700 mb-6 leading-relaxed">
-              Para santri/wati tidak hanya disiapkan dengan penguasaan akhlaqul karimah, ilmu-ilmu agama umum, serta kesehatan fisik & mental. Tapi juga dibekali dengan berbagai keterampilan untuk hidup sukses ditengah era disrupsi global di masa depan.
+              Santri belajar akhlaqul karimah, ilmu agama dan umum, serta menjaga kesehatan fisik dan mental. Mereka juga dibekali keterampilan hidup untuk masa depannya.
             </p>
             <p className="text-lg text-gray-700 mb-6 leading-relaxed">
-              Selain menghafal Al-Qur'an, santri juga dibiasakan untuk memahami arti ayat-ayat Al-Qur'an yang dibaca serta mentadabburinya.
+              Selain menghafal Al-Qur&apos;an, santri dibiasakan memahami arti ayat yang dibaca dan mentadabburinya.
             </p>
             <div className="bg-blue-50 border-l-4 border-blue-600 p-6 rounded-lg mt-8">
-              <h3 className="text-xl font-bold text-blue-800 mb-3">Mengapa Pilih Kami?</h3>
+              <h3 className="text-xl font-bold text-blue-800 mb-3">Mengapa pilih kami?</h3>
               <p className="text-gray-700">
-                Kami menggali potensi dan bakat kecerdasan setiap santri sedari awal melalui asesmen digital yang terpercaya. Hasil tes ini menjadi dasar kami untuk memberikan pendidikan, pengajaran dan pengasuhan yang terbaik untuk setiap santri.
+                Sejak awal kami mengenali potensi dan bakat setiap santri lewat asesmen digital. Hasilnya menjadi dasar kami dalam mendidik, mengajar, dan mengasuh setiap santri.
               </p>
             </div>
+            <a
+              href="/tentang-pesantren"
+              className="mt-6 inline-block border-2 border-blue-700 text-blue-700 px-6 py-2.5 rounded-full font-semibold hover:bg-blue-700 hover:text-white transition"
+            >
+              Buka Profil Pesantren
+            </a>
           </div>
         </div>
       </div>

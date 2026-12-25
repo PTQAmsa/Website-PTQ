@@ -1,4 +1,3 @@
-import { BIAYA_PENDAFTARAN } from '@/lib/config/psb';
 import type { PaymentStatus, RegistrationRecord } from '@/lib/types/registration';
 
 /**
@@ -156,7 +155,7 @@ function mapGuardian(reg: ExportRow): PsbApplicantV1['guardian'] {
   };
 }
 
-export function toPsbApplicantV1(reg: ExportRow): PsbApplicantV1 {
+export function toPsbApplicantV1(reg: ExportRow, biayaPendaftaran: number): PsbApplicantV1 {
   const isPutri = reg.jenis_kelamin === 'P';
   return {
     registration_id: reg.id,
@@ -178,7 +177,7 @@ export function toPsbApplicantV1(reg: ExportRow): PsbApplicantV1 {
     guardian: mapGuardian(reg),
     registration_fee: {
       status: reg.payment_status,
-      amount: reg.payment_amount ?? BIAYA_PENDAFTARAN,
+      amount: reg.payment_amount ?? biayaPendaftaran,
       paid_at: reg.payment_status === 'paid' ? reg.payment_date ?? null : null,
       method: reg.payment_method ?? null,
       order_id: reg.order_id ?? null,

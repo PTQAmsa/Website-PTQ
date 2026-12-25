@@ -32,7 +32,7 @@ npm install
 npm run dev
 ```
 
-Buka [http://localhost:3000](http://localhost:3000) di browser Anda.
+Buka [http://localhost:3001](http://localhost:3001) di browser Anda.
 
 ## Cara Build untuk Production
 

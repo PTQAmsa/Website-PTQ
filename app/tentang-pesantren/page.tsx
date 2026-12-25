@@ -1,10 +1,8 @@
 import Image from 'next/image';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
-import BackToTop from '@/components/BackToTop';
 import type { Metadata } from 'next';
-import Breadcrumb from '@/components/Breadcrumb';
-import HeaderDecor from '@/components/HeaderDecor';
+import HeaderHalaman from '@/components/HeaderHalaman';
 
 export const metadata: Metadata = {
   title: "Tentang Pesantren | PTQ Amsa001",
@@ -38,26 +36,15 @@ export default function TentangPesantren() {
   return (
     <main className="min-h-screen">
       <Navbar />
-      <BackToTop />
 
-      {/* Hero Section */}
-      <section className="relative overflow-hidden pt-24 pb-16 bg-gradient-to-br from-blue-800 to-blue-900">
-        <HeaderDecor />
-        <div className="parallax-isi relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <Breadcrumb items={[{ name: 'Tentang Pesantren', path: '/tentang-pesantren' }]} />
-          <h1 className="text-4xl md:text-5xl font-bold text-white text-center mb-6">
-            Tentang Pesantren
-          </h1>
-          <p className="text-xl text-blue-100 text-center max-w-3xl mx-auto">
-            Pesantren tahfidz dan tadabbur Al-Qur&apos;an putra-putri di Gadog, Bogor
-          </p>
-        </div>
-      </section>
+      <HeaderHalaman judul="Tentang Pesantren" jejak={{ name: 'Tentang Pesantren', path: '/tentang-pesantren' }}>
+        Pesantren tahfidz dan tadabbur Al-Qur&apos;an putra-putri di Gadog, Bogor
+      </HeaderHalaman>
 
       {/* Content Section */}
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
+          <div className="grid gap-12 mb-16 lg:grid-cols-[1.4fr_1fr] lg:gap-16">
             <div>
               <h2 className="text-3xl font-bold text-blue-900 mb-6">Sekilas PTQ Amsa001</h2>
               <p className="text-gray-700 mb-4 leading-relaxed">
@@ -74,38 +61,36 @@ export default function TentangPesantren() {
                 Lokasinya tidak jauh dari keluar tol Puncak Gadog, dengan udara sejuk khas kaki
                 kawasan Puncak.
               </p>
-            </div>
-            <div>
               <Image
                 src="/about-1.jpg"
                 alt="Lingkungan Pesantren Tadabbur Al-Qur'an Amsa001 Gadog"
-                width={600}
-                height={400}
-                className="rounded-lg shadow-xl w-full h-auto"
+                width={3280}
+                height={1845}
+                sizes="(max-width: 1024px) 100vw, 700px"
+                className="mt-8 rounded-lg shadow-xl w-full h-auto"
               />
             </div>
-          </div>
-
-          {/* Fakta singkat */}
-          <div className="bg-blue-50 rounded-lg p-8 md:p-12 mb-16">
-            <h2 className="text-3xl font-bold text-blue-900 mb-8 text-center">Data Singkat</h2>
-            <dl className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-              {SEKILAS.map((item) => (
-                <div key={item.label} className="bg-white rounded-lg p-5 shadow-sm">
-                  <dt className="text-sm font-semibold uppercase tracking-wide text-blue-600">{item.label}</dt>
-                  <dd className="mt-1 text-lg font-semibold text-blue-900">{item.isi}</dd>
-                </div>
-              ))}
-            </dl>
+            <div>
+              <h2 className="text-2xl font-bold text-blue-900">Data singkat</h2>
+              <dl className="mt-4 divide-y divide-gray-300 border-y border-gray-300">
+                {SEKILAS.map((item) => (
+                  <div key={item.label} className="py-4">
+                    <dt className="text-sm text-gray-600">{item.label}</dt>
+                    <dd className="mt-0.5 text-lg font-semibold text-blue-900">{item.isi}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
           </div>
 
           <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
             <div className="order-2 md:order-1">
               <Image
-                src="/about-2.jpg"
-                alt="Kegiatan belajar santri PTQ Amsa001"
-                width={600}
-                height={400}
+                src="/galeri/galeri-10.jpg"
+                alt="Santri mengerjakan ujian di kelas"
+                width={4160}
+                height={2773}
+                sizes="(max-width: 768px) 100vw, 600px"
                 className="rounded-lg shadow-xl w-full h-auto"
               />
             </div>

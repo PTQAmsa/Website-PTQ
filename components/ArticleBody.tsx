@@ -35,13 +35,13 @@ export default function ArticleBody({ article }: { article: Article }) {
       <div className="mb-12 rounded-2xl overflow-hidden shadow-xl">
         {article.gallery?.length ? (
           <ArticleGallery images={[article.image, ...article.gallery]} alt={article.title} />
-        ) : (
+        ) : article.image ? (
           <img
             src={article.image}
             alt={article.title}
             className="w-full h-auto"
           />
-        )}
+        ) : null}
       </div>
 
       {/* Article Content */}

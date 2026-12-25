@@ -2,11 +2,10 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
-import BackToTop from '@/components/BackToTop';
 import ArticleBody from '@/components/ArticleBody';
 import Breadcrumb from '@/components/Breadcrumb';
-import { getPublishedArticle, getPublishedArticles } from '@/lib/articles';
-import { SITE_URL } from '@/lib/site';
+import { getPublishedArticle, getPublishedArticles } from '@/lib/cms/artikel';
+import { SITE_URL, urlLengkap } from '@/lib/site';
 import { authorRole } from '@/data/authors';
 
 // Artikel terjadwal muncul tanpa deploy ulang (lihat lib/articles.ts)
@@ -16,17 +15,17 @@ interface PageProps {
   params: Promise<{ slug: string }>;
 }
 
-export function generateStaticParams() {
-  return getPublishedArticles().map((article) => ({ slug: article.slug }));
+export async function generateStaticParams() {
+  return (await getPublishedArticles()).map((article) => ({ slug: article.slug }));
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
-  const article = getPublishedArticle(slug);
+  const article = await getPublishedArticle(slug);
   if (!article) return { title: 'Artikel Tidak Ditemukan | PTQ Amsa001' };
 
   const url = `${SITE_URL}/artikel/${article.slug}`;
-  const image = `${SITE_URL}${article.image}`;
+  const image = urlLengkap(article.image);
   return {
     title: `${article.title} | PTQ Amsa001`,
     description: article.excerpt,
@@ -57,7 +56,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
 export default async function ArtikelDetail({ params }: PageProps) {
   const { slug } = await params;
-  const article = getPublishedArticle(slug);
+  const article = await getPublishedArticle(slug);
   if (!article) notFound();
 
   const articleUrl = `${SITE_URL}/artikel/${article.slug}`;
@@ -67,15 +66,15 @@ export default async function ArtikelDetail({ params }: PageProps) {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": article.title,
-    "image": `${SITE_URL}${article.image}`,
-    "author": authorRole(article.author)
-      ? {
+    "image": urlLengkap(article.image),
+    "author": /^(admin|tim|ptq)\b/i.test(article.author)
+      ? { "@type": "Organization", "name": article.author }
+      : {
           "@type": "Person",
           "name": article.author,
           "jobTitle": authorRole(article.author),
           "worksFor": { "@type": "EducationalOrganization", "name": "Pesantren Tadabbur Al-Qur'an Amsa001", "url": SITE_URL }
-        }
-      : { "@type": "Organization", "name": article.author },
+        },
     "publisher": {
       "@type": "Organization",
       "name": "PTQ Amsa001",
@@ -98,12 +97,11 @@ export default async function ArtikelDetail({ params }: PageProps) {
   return (
     <main className="min-h-screen bg-gray-50">
       <Navbar />
-      <BackToTop />
 
       {/* Article Schema */}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema).replace(/</g, '\\u003c') }}
       />
 
       {/* Article Header */}

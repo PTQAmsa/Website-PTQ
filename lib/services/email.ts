@@ -1,4 +1,5 @@
-import { BIAYA_PENDAFTARAN, PEMBAYARAN_ONLINE_AKTIF, formatRupiah } from '@/lib/config/psb';
+import { ambilPengaturan } from '@/lib/cms/baca';
+import { PEMBAYARAN_ONLINE_AKTIF, formatRupiah } from '@/lib/config/psb';
 import type { RegistrationRecord } from '@/lib/types/registration';
 
 // Google Apps Script URL — same service used by Tes Multiple Intelligence
@@ -85,7 +86,7 @@ export async function sendUserPaymentConfirmation(
     return;
   }
 
-  const formattedAmount = formatRupiah(data.payment_amount ?? BIAYA_PENDAFTARAN);
+  const formattedAmount = formatRupiah(data.payment_amount ?? (await ambilPengaturan()).biayaPendaftaran);
 
   const paymentDate = data.payment_date
     ? new Date(data.payment_date).toLocaleString('id-ID', {
@@ -110,7 +111,7 @@ export async function sendUserPaymentConfirmation(
  * Sends the payment link to the parent after admin generates it.
  */
 export async function sendPaymentLinkToParent(
-  data: Pick<RegistrationRecord, 'id' | 'nama_lengkap' | 'order_id'> & {
+  data: Pick<RegistrationRecord, 'id' | 'nama_lengkap' | 'order_id' | 'payment_amount'> & {
     // Email orang tua ATAU wali (lihat getRegistrantContact)
     email: string | null;
   },
@@ -124,7 +125,7 @@ export async function sendPaymentLinkToParent(
     return;
   }
 
-  const formattedAmount = formatRupiah(BIAYA_PENDAFTARAN);
+  const formattedAmount = formatRupiah(data.payment_amount ?? (await ambilPengaturan()).biayaPendaftaran);
 
   await sendEmail({
     type: 'payment_link_notification',

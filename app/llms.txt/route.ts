@@ -1,5 +1,8 @@
-import faqData, { jawabanTeks } from '@/data/faqData';
-import { getPublishedArticles } from '@/lib/articles';
+import { getPublishedArticles } from '@/lib/cms/artikel';
+import { ambilKonten } from '@/lib/cms/baca';
+import { tahunAjaran, tampilWhatsApp, totalIuranBulanan } from '@/lib/cms/pengaturan';
+import { teksPolos } from '@/lib/cms/teks';
+import { formatRupiah } from '@/lib/config/psb';
 import { SITE_URL } from '@/lib/site';
 
 /**
@@ -11,19 +14,25 @@ import { SITE_URL } from '@/lib/site';
 // Dibuat per permintaan (seperti sitemap) supaya artikel terjadwal langsung masuk
 export const dynamic = 'force-dynamic';
 
-const HALAMAN = [
-  ['Pendaftaran Santri Baru 2027/2028', '/pendaftaran-santri-baru', 'syarat, dokumen, alur, dan formulir pendaftaran online'],
+const halaman = (tahun: string) => [
+  [`Pendaftaran Santri Baru ${tahun}`, '/pendaftaran-santri-baru', 'syarat, dokumen, alur, dan formulir pendaftaran online'],
   ['Tentang Pesantren', '/tentang-pesantren', 'profil, pendiri, program pendidikan, kehidupan asrama, fasilitas'],
   ['Tanya Jawab (FAQ)', '/faq', 'kurikulum, ijazah, fasilitas, peraturan, biaya, pendaftaran, lokasi'],
   ['Beasiswa Yatim & Dhuafa', '/beasiswa', 'potongan SPP 50% dan bebas wakaf pembangunan'],
   ['Majelis Kyai', '/majelis-kyai', 'para kyai pengasuh dan pembimbing'],
+  ['Dewan Guru', '/dewan-guru', 'nama dan tugas ustadz dan ustadzah'],
   ['Visi & Misi', '/visi-misi', 'visi, misi, dan nilai-nilai pesantren'],
   ['Tes Bakat Multiple Intelligence', '/tes-bakat', 'tes minat dan bakat gratis untuk calon santri'],
   ['Artikel', '/artikel', 'tulisan guru PTQ Amsa001 untuk orang tua dan santri'],
 ];
 
-export function GET() {
-  const artikel = getPublishedArticles();
+export async function GET() {
+  const [artikel, faq, p] = await Promise.all([
+    getPublishedArticles(),
+    ambilKonten('faq'),
+    ambilKonten('pengaturan'),
+  ]);
+  const rp = formatRupiah;
 
   const teks = `# Pesantren Tadabbur Al-Qur'an Amsa001 (PTQ Amsa001)
 
@@ -39,22 +48,22 @@ export function GET() {
 - Kurikulum: Mu'adalah Mu'allimien (kurikulum Gontor) dipadukan dengan Kurikulum Merdeka, pembelajaran berbasis proyek, bahasa Arab dan Inggris, serta pelajaran umum
 - Al-Qur'an: target hafalan 1 juz per tahun dengan penekanan pada kualitas bacaan dan pemahaman makna (tadabbur); setoran harian dan murajaah terjadwal
 - Aturan: santri tidak membawa HP/gadget; pengawasan 24 jam oleh asatidz yang tinggal di pesantren; penjengukan minimal 2 minggu sekali
-- Biaya masuk: pendaftaran Rp200.000, perlengkapan asrama Rp1.000.000, wakaf pembangunan Rp5.000.000 (bisa dicicil 2x)
-- Iuran bulanan: Rp1.350.000 (SPP Rp600.000, makan Rp550.000, laundry Rp200.000)
+- Biaya masuk: pendaftaran ${rp(p.biayaPendaftaran)}, perlengkapan asrama ${rp(p.biayaPerlengkapan)}, wakaf pembangunan ${rp(p.biayaWakaf)} (bisa dicicil 2x)
+- Iuran bulanan: ${rp(totalIuranBulanan(p))} (SPP ${rp(p.biayaSpp)}, makan ${rp(p.biayaMakan)}, laundry ${rp(p.biayaLaundry)})
 - Beasiswa: santri yatim/dhuafa mendapat potongan SPP 50% dan bebas wakaf pembangunan
-- Pendaftaran: Gelombang 1 Desember–Februari, Gelombang 2 Maret–April, Gelombang 3 Mei–Juni; online di ${SITE_URL}/pendaftaran-santri-baru atau datang langsung
-- Kontak: WhatsApp +62 856-9225-3516, email pesantrentaddaburquran@gmail.com
-- Media sosial: Instagram @ptqamsa001, YouTube @pesantrentadabburalquranamsa
+- Pendaftaran: ${p.psbDibuka ? `online di ${SITE_URL}/pendaftaran-santri-baru atau datang langsung; jadwal gelombang ada di bagian Tanya jawab` : p.pesanTutup}
+- Kontak: WhatsApp ${tampilWhatsApp(p.whatsapp)}, email ${p.email}
+- Media sosial: Instagram @${p.instagram}, YouTube ${p.youtube}
 
 ## Halaman utama
 
-${HALAMAN.map(([nama, path, isi]) => `- [${nama}](${SITE_URL}${path}): ${isi}`).join('\n')}
+${halaman(tahunAjaran(p, '/')).map(([nama, path, isi]) => `- [${nama}](${SITE_URL}${path}): ${isi}`).join('\n')}
 
 ## Tanya jawab
 
-${faqData
+${faq
   .flatMap((cat) => cat.questions)
-  .map((item) => `- ${item.q} ${jawabanTeks(item)}`)
+  .map((item) => `- ${item.q} ${teksPolos(item.a, p)}`)
   .join('\n')}
 
 ## Artikel
