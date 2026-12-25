@@ -49,7 +49,7 @@ export const GURU_BAWAAN: Guru[] = [
   guru('achmad-alfarisi', 'Achmad Alfarisi', 'ustadz', 'pengasuhan', 'Keamanan Putra', 'Humas & Dokumentasi'),
   guru('rini-hidayah', 'Rini Hidayah, S.Ag.', 'ustadzah', 'pengasuhan', 'Keamanan Putri', 'Humas & Dokumentasi, Sarana & Prasarana'),
   guru('ilham-kurniawan', 'Ilham Kurniawan', 'ustadz', 'pengasuhan', 'Peribadatan Putra'),
-  guru('andi-hisma-hilda', 'Andi Hisma Hilda, S.Pd.', 'ustadzah', 'pengasuhan', 'Kebersihan & Kesehatan', 'Ekstrakurikuler, PSB'),
+  guru('andi-hismahilda', 'Andi Hismahilda, S.Pd.', 'ustadzah', 'pengasuhan', 'Kebersihan & Kesehatan Putri', 'Ekstrakurikuler Putri, PSB'),
   guru('azmi-najat-daraini', 'Azmi Najat Daraini', 'ustadz', 'pengasuhan', 'Peribadatan Putra', 'Koperasi, Dapur'),
   guru('arif-ainul-yaqin', 'Arif Ainul Yaqin', 'ustadz', 'pengasuhan', 'Kebersihan & Kesehatan Putra', 'Ekstrakurikuler, Sarana & Prasarana'),
   guru('ihsan-mujahidin', 'M. Ihsan Mujahidin', 'ustadz', 'pengasuhan', 'Ekstrakurikuler Putra', 'Himpunan Walisantri, Penerimaan Tamu'),
