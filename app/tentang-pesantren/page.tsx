@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import Link from 'next/link';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import type { Metadata } from 'next';
@@ -138,6 +139,25 @@ export default function TentangPesantren() {
                   </li>
                 ))}
               </ul>
+            </div>
+          </div>
+
+          {/* Tautan ke Majelis Kyai dan Dewan Guru */}
+          <div className="pt-14 text-center">
+            <p className="text-gray-600">Kenali juga para kyai, ustadz, dan ustadzah yang membimbing santri.</p>
+            <div className="mt-4 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
+              <Link
+                href="/majelis-kyai"
+                className="inline-block rounded-full bg-blue-600 px-8 py-3 font-semibold text-white transition hover:bg-blue-700"
+              >
+                Lihat Majelis Kyai
+              </Link>
+              <Link
+                href="/dewan-guru"
+                className="inline-block rounded-full bg-blue-600 px-8 py-3 font-semibold text-white transition hover:bg-blue-700"
+              >
+                Lihat Dewan Guru
+              </Link>
             </div>
           </div>
         </div>
