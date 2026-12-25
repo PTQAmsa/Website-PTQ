@@ -57,8 +57,9 @@ export default function MajelisKyai() {
               <h2 className="text-3xl md:text-4xl font-bold leading-tight text-blue-900">KH. Drs. Aminullah Tsamud</h2>
               <p className="mt-2 text-lg font-semibold text-blue-700">Pengasuh & Pendiri</p>
               <p className="mt-4 max-w-xl text-lg leading-relaxed text-gray-700">
-                Pendiri dan pengasuh utama pesantren. Beliau ingin melahirkan generasi Qur&apos;ani yang berakhlak mulia dan
-                berwawasan luas.
+                {/* Perbarui jumlah santri setiap awal tahun ajaran */}
+                Beliau mendirikan pesantren ini pada 2021 di Desa Gadog. Sekarang ada sekitar 80 santri putra dan putri yang
+                beliau asuh.
               </p>
             </div>
           </article>
